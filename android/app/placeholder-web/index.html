@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regenboogland (testpagina)</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { font-family: sans-serif; background: linear-gradient(#8fd3ff, #ffd9ee); color: #3b2a5a; text-align: center; }
+  h1 { font-size: 56px; margin: 12vh 0 8px; }
+  p { font-size: 24px; margin: 6px 0; }
+  #status { font-family: monospace; font-size: 20px; }
+</style>
+</head>
+<body>
+<h1>Regenboogland</h1>
+<p>Testpagina voor de Android-schil (het echte spel staat in web/).</p>
+<p id="status">laden...</p>
+<script>
+/* Plain ES5 on purpose; used by instrumented tests and the update test (see android/ci). */
+(function () {
+  var statusEl = document.getElementById('status');
+  function log(msg) { try { console.log(msg); } catch (e) {} }
+  var info = {};
+  try { info = JSON.parse(window.RegenboogNative.appInfo()); } catch (e) { info = { error: String(e) }; }
+
+  var KEY = 'rb_progress';
+  var ls = null;
+  try {
+    ls = window.localStorage.getItem(KEY);
+    if (!ls) { ls = 'seed-' + Date.now(); window.localStorage.setItem(KEY, ls); }
+  } catch (e) { ls = 'error'; }
+
+  function withDb(cb) {
+    var req = window.indexedDB.open('rbtest', 1);
+    req.onupgradeneeded = function () { req.result.createObjectStore('kv'); };
+    req.onerror = function () { cb(null); };
+    req.onsuccess = function () { cb(req.result); };
+  }
+  function report(idbValue) {
+    var line = 'STATE name=' + info.versionName + ' code=' + info.versionCode + ' ls=' + ls + ' idb=' + idbValue;
+    statusEl.textContent = line;
+    log(line);
+    if (/[?&]autoupdate=1/.test(window.location.search)) {
+      // Wait so DOM storage has time to reach the disk before the update replaces the app.
+      setTimeout(startUpdateFlow, 8000);
+    }
+  }
+  withDb(function (db) {
+    if (!db) { report('error'); return; }
+    var tx = db.transaction('kv', 'readwrite');
+    var store = tx.objectStore('kv');
+    var get = store.get('progress');
+    get.onsuccess = function () {
+      var v = get.result;
+      if (!v) { v = ls; store.put(v, 'progress'); }
+      tx.oncomplete = function () { report(v); };
+    };
+    tx.onerror = function () { report('error'); };
+  });
+
+  window.addEventListener('native', function (e) { log('NATIVE ' + JSON.stringify(e.detail)); });
+
+  function startUpdateFlow() {
+    var installing = false;
+    window.addEventListener('native', function (e) {
+      var d = e.detail || {};
+      if (d.type !== 'update') return;
+      if (d.state === 'available') { window.RegenboogNative.downloadUpdate(); }
+      if (d.state === 'ready' && !installing && !d.needsPermission && !d.message) {
+        installing = true;
+        window.RegenboogNative.installUpdate();
+      }
+    });
+    window.RegenboogNative.checkUpdate();
+  }
+})();
+</script>
+</body>
+</html>

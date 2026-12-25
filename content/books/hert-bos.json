@@ -1,0 +1,17 @@
+{
+  "id": "hert-bos",
+  "title": "Het hert en de kip",
+  "group": 3,
+  "cover": "hert",
+  "pages": [
+    { "t": "Het hert staat bij de den.", "pics": ["hert", "boom"], "scene": "bos" },
+    { "t": "Het hert is sip. Ik mis mijn kers!", "pics": ["hert"], "scene": "bos" },
+    { "t": "De kip zoekt bij de doos en bij het hek.", "pics": ["kip", "doos", "hek"], "scene": "bos" },
+    { "t": "De kip roept naar het hert. De kers is bij het hek!", "pics": ["kip", "kers", "hek"], "scene": "bos" },
+    { "t": "Het hert eet de kers met de kip op.", "pics": ["hert", "kip", "kers"], "scene": "bos" }
+  ],
+  "questions": [
+    { "q": "Wat was het hert kwijt?", "right": "kers", "wrong": ["boek", "zeep"] },
+    { "q": "Wie vond de kers bij het hek?", "right": "kip", "wrong": ["vis", "koe"] }
+  ]
+}

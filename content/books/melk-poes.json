@@ -1,0 +1,18 @@
+{
+  "id": "melk-poes",
+  "title": "De poes en de melk",
+  "group": 5,
+  "cover": "melk",
+  "pages": [
+    { "t": "De poes lust veel melk.", "pics": ["poes", "melk"], "scene": "keuken" },
+    { "t": "De mok staat op de stoel.", "pics": ["mok", "stoel"], "scene": "keuken" },
+    { "t": "De poes hopt op de stoel.", "pics": ["poes", "stoel"], "scene": "keuken" },
+    { "t": "Pats! De mok valt op de vloer.", "pics": ["mok"], "scene": "keuken" },
+    { "t": "Mama pakt een doek voor de vloer.", "pics": ["doek"], "scene": "keuken" },
+    { "t": "De poes smult van een slok melk.", "pics": ["poes", "melk"], "scene": "keuken" }
+  ],
+  "questions": [
+    { "q": "Wat wilde de poes drinken?", "right": "melk", "wrong": ["soep", "ijs"] },
+    { "q": "Waar stond de mok op?", "right": "stoel", "wrong": ["lamp", "muur"] }
+  ]
+}

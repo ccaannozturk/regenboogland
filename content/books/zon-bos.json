@@ -1,0 +1,17 @@
+{
+  "id": "zon-bos",
+  "title": "Sparky in het bos",
+  "group": 4,
+  "cover": "eenhoorn",
+  "pages": [
+    { "t": "De zon is warm in het bos.", "pics": ["zon"], "scene": "bos" },
+    { "t": "Een vos zit in het mos. De vos is sip.", "pics": ["vos"], "scene": "bos" },
+    { "t": "Sparky stapt naar de vos toe.", "pics": ["eenhoorn", "vos"], "scene": "bos" },
+    { "t": "Sparky eet een peer en de vos ook.", "pics": ["eenhoorn", "vos", "peer"], "scene": "bos" },
+    { "t": "De vos doet een dut in de zon.", "pics": ["vos", "zon"], "scene": "bos" }
+  ],
+  "questions": [
+    { "q": "Wie kwam Sparky tegen in het bos?", "right": "vos", "wrong": ["koe", "vis"] },
+    { "q": "Wat aten Sparky en de vos?", "right": "peer", "wrong": ["sok", "pot"] }
+  ]
+}

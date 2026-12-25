@@ -1,0 +1,115 @@
+{
+ "id": "kat-boom",
+ "title": "De kat in de boom",
+ "group": 8,
+ "cover": "kat",
+ "pages": [
+  {
+   "t": "De kleine kat ziet een vlinder in de tuin.",
+   "pics": [
+    "kat",
+    "vlinder"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "De vlinder fladdert hoog naar de top van de boom.",
+   "pics": [
+    "vlinder",
+    "boom"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "De kat klimt snel achter de vlinder aan.",
+   "pics": [
+    "kat",
+    "boom"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Opeens zit de kat hoog tussen de groene bladeren.",
+   "pics": [
+    "kat",
+    "boom"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Hij durft niet meer terug naar beneden.",
+   "pics": [
+    "kat"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Miauw! roept hij heel zielig vanaf de dikke tak.",
+   "pics": [
+    "kat"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Mila hoort hem en roept meteen mama en papa.",
+   "pics": [
+    "meisje"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Papa zet de lange ladder tegen de stam aan.",
+   "pics": [
+    "boom"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Mama houdt een schaaltje met lekkere vis omhoog.",
+   "pics": [
+    "vis"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Voorzichtig tilt papa de kat van de tak.",
+   "pics": [
+    "kat"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Binnen spint de kat tevreden op een zacht kussen.",
+   "pics": [
+    "kat"
+   ],
+   "scene": "kamer"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Waarom klom de kat in de boom?",
+   "right": "vlinder",
+   "wrong": [
+    "bij",
+    "vogel"
+   ]
+  },
+  {
+   "q": "Wat hield mama omhoog om de kat te lokken?",
+   "right": "vis",
+   "wrong": [
+    "kaas",
+    "peer"
+   ]
+  },
+  {
+   "q": "Waar zat de kat hoog in vast?",
+   "right": "boom",
+   "wrong": [
+    "tent",
+    "boot"
+   ]
+  }
+ ]
+}

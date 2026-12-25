@@ -1,0 +1,23 @@
+{
+  "id": "feest-taart",
+  "title": "De verjaardag van Mila",
+  "group": 8,
+  "cover": "cadeau",
+  "pages": [
+    { "t": "Vandaag is Mila jarig en de kamer hangt vol ballonnen.", "pics": ["meisje", "ballon"], "scene": "kamer" },
+    { "t": "Mama en papa bakken een grote taart met aardbeien.", "pics": ["taart"], "scene": "keuken" },
+    { "t": "Oei! De rode ballon knapt boven de keuken.", "pics": ["ballon"], "scene": "keuken" },
+    { "t": "Oma lacht en blaast meteen een gele ballon op.", "pics": ["oma", "ballon"], "scene": "kamer" },
+    { "t": "Opa speelt een vrolijk liedje op zijn xylofoon.", "pics": ["opa", "xylofoon"], "scene": "kamer" },
+    { "t": "Sparky komt binnen met een glimmend cadeau.", "pics": ["eenhoorn", "cadeau"], "scene": "kamer" },
+    { "t": "Wat zit er in het mooie papier?", "pics": ["cadeau"], "scene": "kamer" },
+    { "t": "Een zachte knuffel met een kleine kroon op!", "pics": ["kroon"], "scene": "kamer" },
+    { "t": "Mila blaast alle kaarsjes op de taart uit.", "pics": ["taart", "kaars"], "scene": "kamer" },
+    { "t": "Iedereen zingt en eet een heerlijk stuk taart.", "pics": ["taart", "meisje"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Wat hing er overal in de kamer?", "right": "ballon", "wrong": ["muts", "sok"] },
+    { "q": "Waar speelde opa een liedje op?", "right": "xylofoon", "wrong": ["piano", "fluit"] },
+    { "q": "Wat bracht Sparky mee voor Mila?", "right": "cadeau", "wrong": ["appel", "fiets"] }
+  ]
+}

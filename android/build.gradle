@@ -1,0 +1,4 @@
+// Versions are pinned on purpose: this project builds on GitHub's runners, not on a developer PC.
+plugins {
+    id 'com.android.application' version '9.5.3' apply false
+}

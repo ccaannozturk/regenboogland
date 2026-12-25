@@ -1,0 +1,17 @@
+{
+  "id": "sparky-boek",
+  "title": "Het boek van Sparky",
+  "group": 3,
+  "cover": "boek",
+  "pages": [
+    { "t": "Sparky zoekt zijn boek.", "pics": ["eenhoorn", "boek"], "scene": "kamer" },
+    { "t": "Hij zoekt bij het hek.", "pics": ["eenhoorn", "hek"], "scene": "tuin" },
+    { "t": "Hij zoekt in de kist.", "pics": ["eenhoorn", "kist"], "scene": "kamer" },
+    { "t": "Een doek is in de kist. Het boek is er ook!", "pics": ["doek", "boek"], "scene": "kamer" },
+    { "t": "Sparky zet het boek op het rek.", "pics": ["eenhoorn", "boek"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Wat was Sparky kwijt?", "right": "boek", "wrong": ["koek", "broek"] },
+    { "q": "Waar vond Sparky het boek?", "right": "kist", "wrong": ["boot", "boom"] }
+  ]
+}

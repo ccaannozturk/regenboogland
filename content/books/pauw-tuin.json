@@ -1,0 +1,19 @@
+{
+  "id": "pauw-tuin",
+  "title": "De pauw in de tuin",
+  "group": 6,
+  "cover": "pauw",
+  "pages": [
+    { "t": "Een pauw loopt in de tuin van oma.", "pics": ["pauw", "oma"], "scene": "tuin" },
+    { "t": "Zijn staart is groen en blauw.", "pics": ["pauw"], "scene": "tuin" },
+    { "t": "De pauw stapt op een tak.", "pics": ["pauw"], "scene": "tuin" },
+    { "t": "Een veer valt in het gras.", "pics": ["veer", "gras"], "scene": "tuin" },
+    { "t": "Mila raapt de veer op.", "pics": ["meisje", "veer"], "scene": "tuin" },
+    { "t": "Zij zet de veer in een glas op de kast.", "pics": ["veer", "glas"], "scene": "kamer" },
+    { "t": "De pauw roept blij en loopt naar het hek.", "pics": ["pauw", "hek"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Welke vogel liep in de tuin van oma?", "right": "pauw", "wrong": ["duif", "kip"] },
+    { "q": "Wat vond Mila in het gras?", "right": "veer", "wrong": ["ei", "ui"] }
+  ]
+}

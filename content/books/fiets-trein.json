@@ -1,0 +1,19 @@
+{
+  "id": "fiets-trein",
+  "title": "Op de fiets naar de trein",
+  "group": 6,
+  "cover": "fiets",
+  "pages": [
+    { "t": "Oma gaat op de fiets met Mila.", "pics": ["oma", "fiets", "meisje"], "scene": "straat" },
+    { "t": "Wij gaan vlug naar de trein toe.", "pics": ["trein"], "scene": "straat" },
+    { "t": "Op de brug staat een geit!", "pics": ["brug", "geit"], "scene": "straat" },
+    { "t": "De geit eet groen gras en blijft staan.", "pics": ["geit", "gras"], "scene": "straat" },
+    { "t": "Oma belt met de bel van haar fiets.", "pics": ["oma", "fiets", "bel"], "scene": "straat" },
+    { "t": "De geit loopt gauw van de brug af.", "pics": ["geit", "brug"], "scene": "wei" },
+    { "t": "Oma en Mila zien de trein!", "pics": ["oma", "meisje", "trein"], "scene": "straat" }
+  ],
+  "questions": [
+    { "q": "Waarop gaan oma en Mila naar de trein?", "right": "fiets", "wrong": ["boot", "bus"] },
+    { "q": "Welk dier stond er op de brug?", "right": "geit", "wrong": ["wolf", "pauw"] }
+  ]
+}

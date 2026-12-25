@@ -1,0 +1,17 @@
+{
+  "id": "kat-op-dak",
+  "title": "De kat op het dak",
+  "group": 4,
+  "cover": "kat",
+  "pages": [
+    { "t": "De kat rent door het park.", "pics": ["kat"], "scene": "tuin" },
+    { "t": "De kat stapt op het dak!", "pics": ["kat", "huis"], "scene": "huis" },
+    { "t": "Mila roept naar de kat.", "pics": ["meisje", "kat"], "scene": "tuin" },
+    { "t": "Papa zet een kist bij het dak.", "pics": ["kist"], "scene": "tuin" },
+    { "t": "De kat stapt op de kist. Papa pakt de kat!", "pics": ["kat", "kist"], "scene": "huis" }
+  ],
+  "questions": [
+    { "q": "Waar zat de kat op?", "right": "huis", "wrong": ["boot", "bus"] },
+    { "q": "Wat zette papa bij het dak?", "right": "kist", "wrong": ["tas", "pot"] }
+  ]
+}

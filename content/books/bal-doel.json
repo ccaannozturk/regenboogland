@@ -1,0 +1,18 @@
+{
+  "id": "bal-doel",
+  "title": "De bal in het doel",
+  "group": 5,
+  "cover": "bal",
+  "pages": [
+    { "t": "Mila speelt met een bal.", "pics": ["meisje", "bal"], "scene": "wei" },
+    { "t": "De bal rolt snel naar het doel.", "pics": ["bal"], "scene": "wei" },
+    { "t": "De bal rolt in een hol!", "pics": ["bal"], "scene": "wei" },
+    { "t": "Wie woont er in dat hol?", "pics": ["mol"], "scene": "wei" },
+    { "t": "De mol tikt de bal weer naar het doel!", "pics": ["mol", "bal"], "scene": "wei" },
+    { "t": "Mila is blij en deelt een peer met de mol.", "pics": ["meisje", "mol", "peer"], "scene": "wei" }
+  ],
+  "questions": [
+    { "q": "Waarmee speelt Mila in de wei?", "right": "bal", "wrong": ["klok", "tol"] },
+    { "q": "Welk dier duwt de bal terug?", "right": "mol", "wrong": ["slak", "mier"] }
+  ]
+}

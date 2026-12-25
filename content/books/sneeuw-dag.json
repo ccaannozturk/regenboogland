@@ -1,0 +1,23 @@
+{
+  "id": "sneeuw-dag",
+  "title": "Een dag in de sneeuw",
+  "group": 8,
+  "cover": "sneeuwpop",
+  "pages": [
+    { "t": "Als Mila wakker wordt, is de hele straat wit!", "pics": ["sneeuw", "straat"], "scene": "sneeuw" },
+    { "t": "Zij trekt gauw haar warme jas en dikke muts aan.", "pics": ["jas", "muts"], "scene": "kamer" },
+    { "t": "Buiten rollen Mila en Sparky drie grote sneeuwballen.", "pics": ["meisje", "eenhoorn", "sneeuw"], "scene": "sneeuw" },
+    { "t": "Ze zetten de ballen op elkaar voor een sneeuwpop.", "pics": ["sneeuwpop"], "scene": "sneeuw" },
+    { "t": "De sneeuwpop krijgt een oranje wortel als neus.", "pics": ["sneeuwpop", "wortel"], "scene": "sneeuw" },
+    { "t": "Opeens waait de muts van de sneeuwpop weg.", "pics": ["muts", "wind"], "scene": "sneeuw" },
+    { "t": "De hond rent erachteraan en brengt de muts terug.", "pics": ["hond", "muts"], "scene": "sneeuw" },
+    { "t": "Mila waggelt als een grappige pinguïn door de tuin.", "pics": ["pinguin"], "scene": "sneeuw" },
+    { "t": "Dan gaan ze naar binnen met rode wangen.", "pics": ["huis"], "scene": "huis" },
+    { "t": "Mama schenkt voor iedereen warme chocolademelk in.", "pics": ["mok"], "scene": "keuken" }
+  ],
+  "questions": [
+    { "q": "Wat kreeg de sneeuwpop als neus?", "right": "wortel", "wrong": ["appel", "banaan"] },
+    { "q": "Wie bracht de weggewaaide muts terug?", "right": "hond", "wrong": ["kat", "beer"] },
+    { "q": "Welk dier deed Mila na in de sneeuw?", "right": "pinguin", "wrong": ["zebra", "giraf"] }
+  ]
+}

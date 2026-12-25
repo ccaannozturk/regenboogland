@@ -1,0 +1,19 @@
+{
+  "id": "fluit-feest",
+  "title": "De fluit op het feest",
+  "group": 6,
+  "cover": "fluit",
+  "pages": [
+    { "t": "Mila viert feest in de tuin.", "pics": ["meisje", "taart"], "scene": "tuin" },
+    { "t": "Er is friet en saus en zoet fruit.", "pics": ["friet", "appel"], "scene": "tuin" },
+    { "t": "Mila pakt haar fluit uit de tas.", "pics": ["meisje", "fluit", "tas"], "scene": "tuin" },
+    { "t": "Zij blaast een deun op de fluit.", "pics": ["fluit"], "scene": "tuin" },
+    { "t": "Een vlieg zit op haar neus!", "pics": ["vlieg", "neus"], "scene": "tuin" },
+    { "t": "Mila blaast snel. De vlieg vliegt weg.", "pics": ["vlieg"], "scene": "tuin" },
+    { "t": "Mila deelt de taart uit.", "pics": ["taart"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Op welk instrument speelde Mila?", "right": "fluit", "wrong": ["bel", "klok"] },
+    { "q": "Wat landde er op haar neus?", "right": "vlieg", "wrong": ["duif", "muis"] }
+  ]
+}

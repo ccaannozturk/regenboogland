@@ -1,0 +1,19 @@
+{
+  "id": "duif-ei",
+  "title": "Het ei van de duif",
+  "group": 6,
+  "cover": "ei",
+  "pages": [
+    { "t": "De duif maakt een nest in de eik.", "pics": ["duif", "nest", "boom"], "scene": "bos" },
+    { "t": "Er ligt een wit ei in het nest.", "pics": ["ei", "nest"], "scene": "bos" },
+    { "t": "Een bui maakt het nest nat.", "pics": ["regen", "nest"], "scene": "bos" },
+    { "t": "Het ei rolt uit het nest in het gras.", "pics": ["ei", "gras"], "scene": "bos" },
+    { "t": "De duif vliegt hoog en zoekt haar ei.", "pics": ["duif"], "scene": "lucht" },
+    { "t": "Sparky ziet het ei in het gras.", "pics": ["eenhoorn", "ei"], "scene": "bos" },
+    { "t": "Hij legt het ei weer heel in het nest.", "pics": ["ei", "nest", "duif"], "scene": "bos" }
+  ],
+  "questions": [
+    { "q": "Van welke vogel was het ei?", "right": "duif", "wrong": ["pauw", "gans"] },
+    { "q": "Wie vond het ei in het gras terug?", "right": "eenhoorn", "wrong": ["wolf", "muis"] }
+  ]
+}

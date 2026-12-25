@@ -1,0 +1,19 @@
+{
+  "id": "opa-tas",
+  "title": "De tas van opa",
+  "group": 4,
+  "cover": "tas",
+  "pages": [
+    { "t": "Opa komt naar het park met een tas.", "pics": ["opa", "tas"], "scene": "tuin" },
+    { "t": "De tas is zwaar! Opa zet de tas neer.", "pics": ["opa", "tas"], "scene": "tuin" },
+    { "t": "Opa zoekt zijn pet. Zijn pet is kwijt!", "pics": ["opa"], "scene": "tuin" },
+    { "t": "Mila kijkt in de tas. Daar zit de pet!", "pics": ["meisje", "pet", "tas"], "scene": "tuin" },
+    { "t": "En ook een taart! Mila danst met opa.", "pics": ["taart", "meisje", "opa"], "scene": "tuin" },
+    { "t": "Opa zet zijn pet op. Mila eet taart met opa!", "pics": ["opa", "pet", "taart"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Van wie is de zware tas?", "right": "opa", "wrong": ["oma", "meisje"] },
+    { "q": "Wat was opa kwijt?", "right": "pet", "wrong": ["sok", "tas"] },
+    { "q": "Wat zat er samen met de pet in de tas?", "right": "taart", "wrong": ["kat", "beer"] }
+  ]
+}

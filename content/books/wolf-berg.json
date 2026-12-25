@@ -1,0 +1,19 @@
+{
+  "id": "wolf-berg",
+  "title": "De wolf op de berg",
+  "group": 6,
+  "cover": "wolf",
+  "pages": [
+    { "t": "De wolf staat op de berg.", "pics": ["wolf"], "scene": "bos" },
+    { "t": "Hij huilt naar de maan.", "pics": ["wolf", "maan"], "scene": "nacht" },
+    { "t": "Dan hoort hij een fluit uit het dal.", "pics": ["fluit"], "scene": "nacht" },
+    { "t": "De wolf loopt vlug naar het vuur toe.", "pics": ["wolf", "vuur"], "scene": "bos" },
+    { "t": "Bij het vuur zit opa met een fles sap.", "pics": ["opa", "fles"], "scene": "bos" },
+    { "t": "Opa geeft de wolf een stuk koek.", "pics": ["opa", "wolf"], "scene": "bos" },
+    { "t": "De wolf slaapt stil bij het vuur.", "pics": ["wolf", "vuur"], "scene": "nacht" }
+  ],
+  "questions": [
+    { "q": "Welk dier huilde naar de maan?", "right": "wolf", "wrong": ["geit", "pauw"] },
+    { "q": "Wat hoorde de wolf uit het dal komen?", "right": "fluit", "wrong": ["trein", "fiets"] }
+  ]
+}

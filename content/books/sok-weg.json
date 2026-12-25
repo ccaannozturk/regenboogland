@@ -1,0 +1,18 @@
+{
+  "id": "sok-weg",
+  "title": "De sok is zoek",
+  "group": 4,
+  "cover": "sok",
+  "pages": [
+    { "t": "Mila is een sok kwijt.", "pics": ["meisje", "sok"], "scene": "kamer" },
+    { "t": "Mama zoekt in de kast.", "pics": ["kast"], "scene": "kamer" },
+    { "t": "Papa zoekt in de tas.", "pics": ["tas"], "scene": "huis" },
+    { "t": "Oma zoekt in de pot.", "pics": ["oma", "pot"], "scene": "keuken" },
+    { "t": "Opa zoekt bij de mat. De kat zit op de sok!", "pics": ["opa", "kat", "sok"], "scene": "kamer" },
+    { "t": "Mila doet haar sok aan.", "pics": ["meisje", "sok"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Wat was Mila kwijt?", "right": "sok", "wrong": ["muts", "jas"] },
+    { "q": "Wie zat er op de sok?", "right": "kat", "wrong": ["vos", "kip"] }
+  ]
+}

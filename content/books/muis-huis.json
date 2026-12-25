@@ -1,0 +1,19 @@
+{
+  "id": "muis-huis",
+  "title": "De muis in het huis",
+  "group": 6,
+  "cover": "muis",
+  "pages": [
+    { "t": "Er woont een muis in het huis.", "pics": ["muis", "huis"], "scene": "keuken" },
+    { "t": "De muis ruikt de kaas al gauw.", "pics": ["muis", "kaas"], "scene": "keuken" },
+    { "t": "Hij loopt vlug naar de kast toe.", "pics": ["muis", "kast"], "scene": "keuken" },
+    { "t": "Mama ziet de muis op de vloer!", "pics": ["muis"], "scene": "keuken" },
+    { "t": "De muis rent snel weg.", "pics": ["muis"], "scene": "keuken" },
+    { "t": "Hij duikt door het gat naar de tuin.", "pics": ["muis"], "scene": "tuin" },
+    { "t": "In het gras eet hij een stuk fruit.", "pics": ["muis", "appel"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Welk dier liep er door het huis?", "right": "muis", "wrong": ["geit", "duif"] },
+    { "q": "Wat rook de muis in de keuken?", "right": "kaas", "wrong": ["ui", "fles"] }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bus-park",
+  "title": "Met de bus naar het park",
+  "group": 4,
+  "cover": "bus",
+  "pages": [
+    { "t": "Opa en Mila staan bij de bus.", "pics": ["opa", "meisje", "bus"], "scene": "straat" },
+    { "t": "De bus stopt bij het park.", "pics": ["bus"], "scene": "straat" },
+    { "t": "Mila zet de tas op de mat.", "pics": ["meisje", "tas"], "scene": "wei" },
+    { "t": "De koek in de tas is kwijt!", "pics": ["tas"], "scene": "wei" },
+    { "t": "Een zwaan kijkt in de tas. De koek is daar!", "pics": ["zwaan", "koek"], "scene": "wei" },
+    { "t": "Mila eet de koek. Opa eet de peer.", "pics": ["meisje", "opa", "peer"], "scene": "wei" }
+  ],
+  "questions": [
+    { "q": "Waarmee gaan opa en Mila naar het park?", "right": "bus", "wrong": ["boot", "kar"] },
+    { "q": "Welk dier keek in de tas?", "right": "zwaan", "wrong": ["kat", "vos"] },
+    { "q": "Wat at opa op in het park?", "right": "peer", "wrong": ["soep", "kaas"] }
+  ]
+}

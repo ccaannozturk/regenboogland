@@ -1,0 +1,84 @@
+{
+ "id": "zee-boot",
+ "title": "Op zee met de boot",
+ "group": 3,
+ "cover": "zee",
+ "pages": [
+  {
+   "t": "Mila en Sparky zijn op de boot op zee.",
+   "pics": [
+    "meisje",
+    "eenhoorn",
+    "boot"
+   ],
+   "scene": "zee"
+  },
+  {
+   "t": "De boot vaart ver van de dijk.",
+   "pics": [
+    "boot",
+    "zee"
+   ],
+   "scene": "zee"
+  },
+  {
+   "t": "De doek van Sparky is in de zee!",
+   "pics": [
+    "doek",
+    "zee"
+   ],
+   "scene": "zee"
+  },
+  {
+   "t": "Een vis is naast de doek in de zee.",
+   "pics": [
+    "vis",
+    "doek"
+   ],
+   "scene": "zee"
+  },
+  {
+   "t": "Sparky raapt de doek op met een net.",
+   "pics": [
+    "eenhoorn",
+    "doek"
+   ],
+   "scene": "zee"
+  },
+  {
+   "t": "De boot vaart naar de dijk. Mila eet een ijs.",
+   "pics": [
+    "boot",
+    "meisje",
+    "ijs"
+   ],
+   "scene": "strand"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Waarmee varen Mila en Sparky?",
+   "right": "boot",
+   "wrong": [
+    "boek",
+    "kist"
+   ]
+  },
+  {
+   "q": "Wat viel er in de zee?",
+   "right": "doek",
+   "wrong": [
+    "roos",
+    "koek"
+   ]
+  },
+  {
+   "q": "Wat eet Mila als ze weer bij de dijk zijn?",
+   "right": "ijs",
+   "wrong": [
+    "soep",
+    "peer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "beer-taart",
+  "title": "De beer en de taart",
+  "group": 2,
+  "cover": "taart",
+  "pages": [
+    { "t": "De beer maakt een taart.", "pics": ["beer", "taart"], "scene": "keuken" },
+    { "t": "Een kers en een peer op de taart.", "pics": ["kers", "peer", "taart"], "scene": "keuken" },
+    { "t": "De aap neemt een kers.", "pics": ["aap", "kers"], "scene": "keuken" },
+    { "t": "De beer is boos op de aap.", "pics": ["beer", "aap"], "scene": "keuken" },
+    { "t": "De aap eet een peer met de beer.", "pics": ["aap", "beer", "peer"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Wat maakte de beer?", "right": "taart", "wrong": ["boot", "pet"] },
+    { "q": "Wie pakte er stiekem een kers?", "right": "aap", "wrong": ["kip", "vis"] },
+    { "q": "Welk fruit aten ze samen op?", "right": "peer", "wrong": ["kaas", "noot"] }
+  ]
+}

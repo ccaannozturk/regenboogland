@@ -1,0 +1,72 @@
+{
+ "id": "pop-hut",
+ "title": "De pop in de hut",
+ "group": 4,
+ "cover": "pop",
+ "pages": [
+  {
+   "t": "Mila maakt een hut van mos.",
+   "pics": [
+    "meisje"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Haar pop zit in de hut.",
+   "pics": [
+    "pop"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Dan is haar pop kwijt! Mila zoekt bij de boom.",
+   "pics": [
+    "meisje",
+    "boom"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Een rat zit in de hut met haar pop.",
+   "pics": [
+    "rat",
+    "pop"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Sparky stapt naar de hut. De rat rent door het bos.",
+   "pics": [
+    "eenhoorn",
+    "rat"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Mila pakt haar pop en danst!",
+   "pics": [
+    "meisje",
+    "pop"
+   ],
+   "scene": "bos"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Wat zat er in de hut, naast de rat?",
+   "right": "pop",
+   "wrong": [
+    "kat",
+    "vos"
+   ]
+  },
+  {
+   "q": "Welk dier zat met de pop in de hut?",
+   "right": "rat",
+   "wrong": [
+    "beer",
+    "kip"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "school-ring",
+  "title": "De ring op school",
+  "group": 7,
+  "cover": "ring",
+  "pages": [
+    { "t": "Mila loopt blij naar school.", "pics": ["meisje", "school"], "scene": "school" },
+    { "t": "Zij neemt een ring van oma mee in haar tas.", "pics": ["ring", "tas"], "scene": "school" },
+    { "t": "Op school speelt zij in het zand.", "pics": ["meisje", "schep"], "scene": "school" },
+    { "t": "Dan kijkt zij in haar tas. De ring is weg!", "pics": ["tas", "meisje"], "scene": "school" },
+    { "t": "Mila schrikt. Waar is de ring?", "pics": ["meisje"], "scene": "school" },
+    { "t": "Een vriend pakt een schep en zoekt mee in het zand.", "pics": ["schep"], "scene": "school" },
+    { "t": "Wat blinkt daar? De ring ligt in het zand!", "pics": ["ring"], "scene": "school" },
+    { "t": "Mila lacht en stopt de ring weer vlug in haar tas.", "pics": ["meisje", "ring", "tas"], "scene": "school" }
+  ],
+  "questions": [
+    { "q": "Van wie was de ring die Mila meenam naar school?", "right": "oma", "wrong": ["opa", "jongen"] },
+    { "q": "Waarmee zochten de kinderen in het zand?", "right": "schep", "wrong": ["bord", "mand"] },
+    { "q": "Waar stopte Mila de ring weer veilig in?", "right": "tas", "wrong": ["hoed", "schoen"] }
+  ]
+}

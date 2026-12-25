@@ -1,0 +1,19 @@
+{
+  "id": "muur-slak",
+  "title": "De slak op de muur",
+  "group": 5,
+  "cover": "slak",
+  "pages": [
+    { "t": "Een slak staat bij de muur.", "pics": ["slak", "muur"], "scene": "tuin" },
+    { "t": "Op de top van de muur staat een tulp.", "pics": ["muur", "tulp"], "scene": "tuin" },
+    { "t": "De slak loopt, maar het duurt een uur!", "pics": ["slak", "klok"], "scene": "tuin" },
+    { "t": "Een mier loopt naast de slak. Zij wijst een tak aan!", "pics": ["mier", "slak"], "scene": "tuin" },
+    { "t": "De slak loopt op de tak naar de top!", "pics": ["slak", "tulp"], "scene": "tuin" },
+    { "t": "Bij de tulp smult de slak van een bloem. De mier smult ook mee!", "pics": ["slak", "mier", "bloem"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Welk dier wil naar de tulp toe?", "right": "slak", "wrong": ["kat", "beer"] },
+    { "q": "Welke bloem staat boven op de muur?", "right": "tulp", "wrong": ["roos", "boom"] },
+    { "q": "Welk dier wijst de slak een tak aan?", "right": "mier", "wrong": ["mol", "poes"] }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "boer-soep",
+  "title": "De soep van de boer",
+  "group": 3,
+  "cover": "soep",
+  "pages": [
+    { "t": "De boer maakt soep.", "pics": ["soep"], "scene": "keuken" },
+    { "t": "Er zit een boon en een peen in.", "pics": ["wortel", "soep"], "scene": "keuken" },
+    { "t": "Bij het raam staat een taart.", "pics": ["taart", "raam"], "scene": "keuken" },
+    { "t": "De koe staat bij het raam.", "pics": ["koe", "raam"], "scene": "wei" },
+    { "t": "De koe eet de taart van de boer op!", "pics": ["koe", "taart"], "scene": "wei" },
+    { "t": "De boer eet zijn soep op. De taart is voor de koe!", "pics": ["soep", "koe"], "scene": "keuken" }
+  ],
+  "questions": [
+    { "q": "Wat maakt de boer klaar?", "right": "soep", "wrong": ["zeep", "ijs"] },
+    { "q": "Wie eet de taart van de boer op?", "right": "koe", "wrong": ["poes", "bij"] }
+  ]
+}

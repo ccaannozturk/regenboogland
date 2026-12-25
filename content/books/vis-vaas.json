@@ -1,0 +1,16 @@
+{
+  "id": "vis-vaas",
+  "title": "De vis in de vaas",
+  "group": 1,
+  "cover": "vis",
+  "pages": [
+    { "t": "Mila is sip.", "pics": ["meisje"], "scene": "kamer" },
+    { "t": "Ik mis de vis.", "pics": ["vis"], "scene": "kamer" },
+    { "t": "Een vis in een vaas.", "pics": ["vis", "vaas"], "scene": "kamer" },
+    { "t": "De vis is van Mila.", "pics": ["vis", "meisje"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Welk dier was Mila kwijt?", "right": "vis", "wrong": ["kip", "aap"] },
+    { "q": "Waar zat de vis in?", "right": "vaas", "wrong": ["kaas", "kers"] }
+  ]
+}

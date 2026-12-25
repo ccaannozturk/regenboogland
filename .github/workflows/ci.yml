@@ -1,0 +1,225 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+# Read-only token. Nothing here uses repository secrets; CI signs with a throwaway key.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: "24"
+  JAVA_VERSION: "21"
+
+jobs:
+  web:
+    name: Web (unit tests, build)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: web-dist
+          path: web/dist
+          retention-days: 7
+          if-no-files-found: error
+
+  e2e:
+    name: E2E (${{ matrix.island }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        island: [letters, writing, reading, music, numbers, words]
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      # playwright.config.ts uses the installed Google Chrome channel
+      - run: npx playwright install --with-deps chrome
+      - name: Run the island's end-to-end tests
+        env:
+          E2E_WORKERS: "2"
+        run: npm run e2e -- --grep "${{ matrix.island }}" --pass-with-no-tests
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: e2e-${{ matrix.island }}
+          path: |
+            web/test-results
+            web/playwright-report
+          retention-days: 7
+          if-no-files-found: ignore
+
+  android:
+    name: Android (build, unit tests, lint)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+      - name: Build the web app (the APK bundles web/dist)
+        id: web
+        working-directory: web
+        run: |
+          if [ -f package.json ]; then
+            npm ci
+            npm run build
+            echo "require=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "web/package.json is missing: the APK gets the placeholder page"
+            echo "require=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Throwaway signing key
+        run: bash ci/make-ci-key.sh
+      - name: JVM unit tests
+        run: chmod +x ./gradlew && ./gradlew testDebugUnitTest --stacktrace
+      - name: Lint
+        run: ./gradlew lintDebug lintRelease --stacktrace
+      - name: Assemble debug and release
+        run: ./gradlew assembleDebug assembleRelease -PrequireWeb=${{ steps.web.outputs.require }} -PversionName=0.0.0-ci -PversionCode=1 --stacktrace
+      - name: Verify the release APK signature (v1, v2, v3)
+        run: |
+          APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
+          OUT="$("$APKSIGNER" verify --verbose --min-sdk-version 24 app/build/outputs/apk/release/app-release.apk)"
+          echo "$OUT"
+          for v in v1 v2 v3; do grep -q "Verified using $v scheme.*: true" <<< "$OUT" || { echo "missing $v signature"; exit 1; }; done
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: android-build
+          path: |
+            android/app/build/outputs/apk/debug/*.apk
+            android/app/build/outputs/apk/release/*.apk
+            android/app/build/reports/lint-results-*.html
+            android/app/build/reports/tests
+          retention-days: 7
+          if-no-files-found: ignore
+
+  emulator:
+    name: Emulator (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # The real tablet is Android 16 (API 36). Two tablet screens, since the exact model is unknown.
+          - name: api36-1920x1200
+            api: 36
+            size: 1920x1200
+            density: 240
+            update: "1"
+          - name: api36-1340x800
+            api: 36
+            size: 1340x800
+            density: 213
+            update: "0"
+          # Older Android as a second start test.
+          - name: api30-1920x1200
+            api: 30
+            size: 1920x1200
+            density: 240
+            update: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+      - name: Throwaway signing key
+        run: bash android/ci/make-ci-key.sh
+      - name: Build test APKs (placeholder page; the real web app needs a newer WebView than some images have)
+        working-directory: android
+        run: |
+          chmod +x ./gradlew
+          ./gradlew assembleDebug assembleDebugAndroidTest -PwebPlaceholder=true --stacktrace
+          if [ "${{ matrix.update }}" = "1" ]; then
+            ./gradlew assembleQa -PwebPlaceholder=true -PversionName=1.1.0 -PversionCode=10100 --stacktrace
+            cp app/build/outputs/apk/qa/app-qa.apk "$RUNNER_TEMP/qa-n.apk"
+            ./gradlew assembleQa -PwebPlaceholder=true -PversionName=1.1.1 -PversionCode=10101 --stacktrace
+            cp app/build/outputs/apk/qa/app-qa.apk "$RUNNER_TEMP/qa-n1.apk"
+          fi
+      - name: Run on the emulator
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        env:
+          WM_SIZE: ${{ matrix.size }}
+          WM_DENSITY: ${{ matrix.density }}
+          RUN_UPDATE_TEST: ${{ matrix.update }}
+          QA_N: ${{ runner.temp }}/qa-n.apk
+          QA_N1: ${{ runner.temp }}/qa-n1.apk
+          QA_N1_CODE: "10101"
+          QA_N1_NAME: "1.1.1"
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: 10.1in WXGA (Tablet)
+          ram-size: 3072M
+          heap-size: 576M
+          disk-size: 6144M
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
+          script: bash android/ci/emulator-job.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: emulator-${{ matrix.name }}
+          path: android/build/ci-artifacts
+          retention-days: 14
+          if-no-files-found: ignore

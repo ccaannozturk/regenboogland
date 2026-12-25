@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.gradle/
+local.properties
+*.apk
+*.jks
+*.keystore
+*.log
+.env*
+__pycache__/
+tools/.cache/
+test-results/
+playwright-report/

@@ -1,0 +1,16 @@
+{
+  "id": "kip-perk",
+  "title": "De kip in het perk",
+  "group": 1,
+  "cover": "kip",
+  "pages": [
+    { "t": "De kip is van Mila.", "pics": ["kip", "meisje"], "scene": "tuin" },
+    { "t": "Mila is sip. Ik mis de kip!", "pics": ["meisje"], "scene": "tuin" },
+    { "t": "Sparky is in het perk.", "pics": ["eenhoorn", "bloem"], "scene": "tuin" },
+    { "t": "De kip is er! De kip is in het perk.", "pics": ["kip", "eenhoorn"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Welk dier was Mila kwijt?", "right": "kip", "wrong": ["vis", "aap"] },
+    { "q": "Wie vond de kip in het perk?", "right": "eenhoorn", "wrong": ["vis", "kaas"] }
+  ]
+}

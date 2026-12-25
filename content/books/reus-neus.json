@@ -1,0 +1,18 @@
+{
+  "id": "reus-neus",
+  "title": "De reus en de bel",
+  "group": 5,
+  "cover": "bel",
+  "pages": [
+    { "t": "De reus staat bij de deur.", "pics": ["deur"], "scene": "kasteel" },
+    { "t": "Hij zoekt zijn bel in het bos.", "pics": ["bel"], "scene": "bos" },
+    { "t": "De reus zoekt in een hol. Zijn riem valt van zijn broek!", "pics": ["riem", "broek"], "scene": "bos" },
+    { "t": "Mila ziet de bel bij een boom.", "pics": ["meisje", "bel", "boom"], "scene": "bos" },
+    { "t": "Bim bom! Daar is de bel.", "pics": ["bel"], "scene": "kasteel" },
+    { "t": "De reus is blij en zet een helm op.", "pics": ["helm"], "scene": "kasteel" }
+  ],
+  "questions": [
+    { "q": "Wat zocht de reus in het bos?", "right": "bel", "wrong": ["bal", "klok"] },
+    { "q": "Wat zette de reus blij op zijn hoofd?", "right": "helm", "wrong": ["muts", "pet"] }
+  ]
+}

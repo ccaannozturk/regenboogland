@@ -1,0 +1,17 @@
+{
+  "id": "poes-koek",
+  "title": "De poes en de koek",
+  "group": 3,
+  "cover": "poes",
+  "pages": [
+    { "t": "Mila zet een koek neer op het rek.", "pics": ["meisje", "koek"], "scene": "keuken" },
+    { "t": "De poes staat bij het raam.", "pics": ["poes", "raam"], "scene": "keuken" },
+    { "t": "Mila zoekt de koek. Ik mis de koek!", "pics": ["meisje"], "scene": "keuken" },
+    { "t": "De poes zit bij de kist. De poes eet de koek op!", "pics": ["poes", "kist", "koek"], "scene": "keuken" },
+    { "t": "Mila eet een peer met de poes. Een zoen voor de poes!", "pics": ["meisje", "poes", "peer"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Welk dier at de koek op?", "right": "poes", "wrong": ["koe", "bij"] },
+    { "q": "Waar zat de poes toen Mila haar vond?", "right": "kist", "wrong": ["boom", "boot"] }
+  ]
+}

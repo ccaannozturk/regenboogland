@@ -1,0 +1,19 @@
+{
+  "id": "roos-vaas",
+  "title": "Een roos voor Mila",
+  "group": 2,
+  "cover": "roos",
+  "pages": [
+    { "t": "Een roos staat in het perk.", "pics": ["roos"], "scene": "tuin" },
+    { "t": "Een aap neemt de roos mee.", "pics": ["aap", "roos"], "scene": "tuin" },
+    { "t": "Mila is sip. Ik mis de roos!", "pics": ["meisje"], "scene": "tuin" },
+    { "t": "Mila neemt een kers mee naar de aap.", "pics": ["meisje", "kers", "aap"], "scene": "tuin" },
+    { "t": "De aap eet de kers op. Mila neemt de roos mee.", "pics": ["aap", "kers", "roos"], "scene": "tuin" },
+    { "t": "De roos staat in de vaas!", "pics": ["roos", "vaas"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Welk dier nam de roos mee?", "right": "aap", "wrong": ["kip", "vis"] },
+    { "q": "Wat gaf Mila aan de aap?", "right": "kers", "wrong": ["steen", "pen"] },
+    { "q": "Waar zet Mila de roos in?", "right": "vaas", "wrong": ["boot", "pet"] }
+  ]
+}

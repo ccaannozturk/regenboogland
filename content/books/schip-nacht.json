@@ -1,0 +1,21 @@
+{
+  "id": "schip-nacht",
+  "title": "Het schip in de nacht",
+  "group": 7,
+  "cover": "schip",
+  "pages": [
+    { "t": "Mila vaart met een schip op de zee.", "pics": ["meisje", "schip", "zee"], "scene": "zee" },
+    { "t": "De zon zakt in de zee. Het is laat.", "pics": ["zon", "zee"], "scene": "strand" },
+    { "t": "De wind wordt koud en er komt een wolk.", "pics": ["wind", "wolk"], "scene": "nacht" },
+    { "t": "Het is zwart op zee. Mila ziet het strand niet.", "pics": ["zee", "schip"], "scene": "nacht" },
+    { "t": "Dan schijnt de maan! Haar licht valt op het schip.", "pics": ["maan", "schip"], "scene": "nacht" },
+    { "t": "De maan wijst de weg naar het strand.", "pics": ["maan", "strand"], "scene": "nacht" },
+    { "t": "Het schip vaart rustig naar het zand.", "pics": ["schip", "strand"], "scene": "strand" },
+    { "t": "Sparky staat op het strand met een lamp in zijn hand!", "pics": ["eenhoorn", "lamp", "strand"], "scene": "strand" }
+  ],
+  "questions": [
+    { "q": "Waarmee vaart Mila over de zee?", "right": "schip", "wrong": ["trein", "fiets"] },
+    { "q": "Wat geeft licht en wijst de weg naar het strand?", "right": "maan", "wrong": ["wolk", "wind"] },
+    { "q": "Wat houdt Sparky op het strand in zijn hand?", "right": "lamp", "wrong": ["schep", "hoed"] }
+  ]
+}

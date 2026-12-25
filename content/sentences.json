@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "s001",
+  "t": "Een vis.",
+  "group": 1,
+  "pic": "vis",
+  "wrongPics": [
+   "kip",
+   "aap",
+   "kers"
+  ]
+ },
+ {
+  "id": "s002",
+  "t": "Een kip.",
+  "group": 1,
+  "pic": "kip",
+  "wrongPics": [
+   "vis",
+   "kaas",
+   "raam"
+  ]
+ },
+ {
+  "id": "s003",
+  "t": "Een aap.",
+  "group": 1,
+  "pic": "aap",
+  "wrongPics": [
+   "mes",
+   "vaas",
+   "kaars"
+  ]
+ },
+ {
+  "id": "s004",
+  "t": "Een kers.",
+  "group": 1,
+  "pic": "kers",
+  "wrongPics": [
+   "aap",
+   "kip",
+   "mes"
+  ]
+ },
+ {
+  "id": "s005",
+  "t": "Een kaars.",
+  "group": 1,
+  "pic": "kaars",
+  "wrongPics": [
+   "vis",
+   "kers",
+   "kaas"
+  ]
+ },
+ {
+  "id": "s006",
+  "t": "De vis is paars.",
+  "group": 1,
+  "pic": "vis",
+  "wrongPics": [
+   "kip",
+   "aap",
+   "kaars"
+  ]
+ },
+ {
+  "id": "s007",
+  "t": "De kip is raar.",
+  "group": 1,
+  "pic": "kip",
+  "wrongPics": [
+   "vis",
+   "vaas",
+   "mes"
+  ]
+ },
+ {
+  "id": "s008",
+  "t": "De aap is sip.",
+  "group": 1,
+  "pic": "aap",
+  "wrongPics": [
+   "kers",
+   "kaas",
+   "raam"
+  ]
+ },
+ {
+  "id": "s009",
+  "t": "De kaas is vers.",
+  "group": 1,
+  "pic": "kaas",
+  "wrongPics": [
+   "kip",
+   "aap",
+   "kaars"
+  ]
+ },
+ {
+  "id": "s010",
+  "t": "De kers is vers.",
+  "group": 1,
+  "pic": "kers",
+  "wrongPics": [
+   "vis",
+   "raam",
+   "mes"
+  ]
+ },
+ {
+  "id": "s011",
+  "t": "Een vis in een vaas.",
+  "group": 1,
+  "pic": "vis",
+  "wrongPics": [
+   "kip",
+   "kaas",
+   "kers"
+  ]
+ },
+ {
+  "id": "s012",
+  "t": "Ik mis de kip.",
+  "group": 1,
+  "pic": "kip",
+  "wrongPics": [
+   "vis",
+   "aap",
+   "vaas"
+  ]
+ },
+ {
+  "id": "s013",
+  "t": "Een aap in het perk.",
+  "group": 1,
+  "pic": "aap",
+  "wrongPics": [
+   "kers",
+   "kaars",
+   "mes"
+  ]
+ },
+ {
+  "id": "s014",
+  "t": "Een kaars op het rek.",
+  "group": 1,
+  "pic": "kaars",
+  "wrongPics": [
+   "aap",
+   "vis",
+   "kaas"
+  ]
+ },
+ {
+  "id": "s015",
+  "t": "Een mes op de kaas.",
+  "group": 1,
+  "pic": "mes",
+  "wrongPics": [
+   "kip",
+   "kers",
+   "vaas"
+  ]
+ },
+ {
+  "id": "s016",
+  "t": "De vaas is paars.",
+  "group": 1,
+  "pic": "vaas",
+  "wrongPics": [
+   "kaas",
+   "vis",
+   "kip"
+  ]
+ },
+ {
+  "id": "s017",
+  "t": "De kaars is paars.",
+  "group": 1,
+  "pic": "kaars",
+  "wrongPics": [
+   "aap",
+   "mes",
+   "kers"
+  ]
+ },
+ {
+  "id": "s018",
+  "t": "De kaas is op.",
+  "group": 1,
+  "pic": "kaas",
+  "wrongPics": [
+   "raam",
+   "vaas",
+   "kip"
+  ]
+ },
+ {
+  "id": "s019",
+  "t": "De kip is van Mila.",
+  "group": 1,
+  "pic": "kip",
+  "wrongPics": [
+   "kaas",
+   "mes",
+   "kaars"
+  ]
+ },
+ {
+  "id": "s020",
+  "t": "Sparky is in het perk.",
+  "group": 1,
+  "pic": "eenhoorn",
+  "wrongPics": [
+   "vis",
+   "mes",
+   "raam"
+  ]
+ },
+ {
+  "id": "s021",
+  "t": "Mila eet een peer.",
+  "group": 2,
+  "pic": "peer",
+  "wrongPics": [
+   "boot",
+   "boom",
+   "steen"
+  ]
+ },
+ {
+  "id": "s022",
+  "t": "De beer eet een taart.",
+  "group": 2,
+  "pic": "beer",
+  "wrongPics": [
+   "kip",
+   "roos",
+   "pet"
+  ]
+ },
+ {
+  "id": "s023",
+  "t": "Een roos staat in de vaas.",
+  "group": 2,
+  "pic": "roos",
+  "wrongPics": [
+   "beer",
+   "vis",
+   "boot"
+  ]
+ },
+ {
+  "id": "s024",
+  "t": "De boot vaart op een meer.",
+  "group": 2,
+  "pic": "boot",
+  "wrongPics": [
+   "taart",
+   "boom",
+   "peer"
+  ]
+ },
+ {
+  "id": "s025",
+  "t": "Het nest is in de boom.",
+  "group": 2,
+  "pic": "nest",
+  "wrongPics": [
+   "kaas",
+   "boot",
+   "pet"
+  ]
+ },
+ {
+  "id": "s026",
+  "t": "De ster staat naast de maan.",
+  "group": 2,
+  "pic": "ster",
+  "wrongPics": [
+   "kip",
+   "taart",
+   "pen"
+  ]
+ },
+ {
+  "id": "s027",
+  "t": "De aap eet een peen.",
+  "group": 2,
+  "pic": "aap",
+  "wrongPics": [
+   "boot",
+   "tent",
+   "roos"
+  ]
+ },
+ {
+  "id": "s028",
+  "t": "Een pet op de beer.",
+  "group": 2,
+  "pic": "pet",
+  "wrongPics": [
+   "vis",
+   "taart",
+   "boom"
+  ]
+ },
+ {
+  "id": "s029",
+  "t": "De kip rent naar het nest.",
+  "group": 2,
+  "pic": "kip",
+  "wrongPics": [
+   "beer",
+   "maan",
+   "pen"
+  ]
+ },
+ {
+  "id": "s030",
+  "t": "Mila maakt een taart.",
+  "group": 2,
+  "pic": "taart",
+  "wrongPics": [
+   "steen",
+   "boot",
+   "aap"
+  ]
+ },
+ {
+  "id": "s031",
+  "t": "De vis is in het net.",
+  "group": 2,
+  "pic": "vis",
+  "wrongPics": [
+   "roos",
+   "kers",
+   "taart"
+  ]
+ },
+ {
+  "id": "s032",
+  "t": "Sparky staat naast de boom.",
+  "group": 2,
+  "pic": "eenhoorn",
+  "wrongPics": [
+   "kaas",
+   "boot",
+   "pen"
+  ]
+ },
+ {
+  "id": "s033",
+  "t": "Mila is in de tent.",
+  "group": 2,
+  "pic": "tent",
+  "wrongPics": [
+   "vis",
+   "peer",
+   "maan"
+  ]
+ },
+ {
+  "id": "s034",
+  "t": "Ik eet een boon en een peen.",
+  "group": 2,
+  "pic": "wortel",
+  "wrongPics": [
+   "pet",
+   "ster",
+   "beer"
+  ]
+ },
+ {
+  "id": "s035",
+  "t": "De pen is op de kaart.",
+  "group": 2,
+  "pic": "pen",
+  "wrongPics": [
+   "aap",
+   "taart",
+   "boom"
+  ]
+ },
+ {
+  "id": "s036",
+  "t": "Een beer op een boot.",
+  "group": 2,
+  "pic": "beer",
+  "wrongPics": [
+   "kers",
+   "vaas",
+   "nest"
+  ]
+ },
+ {
+  "id": "s037",
+  "t": "Een noot op een steen.",
+  "group": 2,
+  "pic": "noot",
+  "wrongPics": [
+   "boot",
+   "roos",
+   "kip"
+  ]
+ },
+ {
+  "id": "s038",
+  "t": "De maan staat voor het raam.",
+  "group": 2,
+  "pic": "maan",
+  "wrongPics": [
+   "kaas",
+   "peer",
+   "pet"
+  ]
+ },
+ {
+  "id": "s039",
+  "t": "De kip pikt een bes.",
+  "group": 2,
+  "pic": "kip",
+  "wrongPics": [
+   "boot",
+   "tent",
+   "steen"
+  ]
+ },
+ {
+  "id": "s040",
+  "t": "Ik raap een peer op.",
+  "group": 2,
+  "pic": "peer",
+  "wrongPics": [
+   "ster",
+   "mes",
+   "aap"
+  ]
+ },
+ {
+  "id": "s041",
+  "t": "Een roos voor Mila.",
+  "group": 2,
+  "pic": "roos",
+  "wrongPics": [
+   "vis",
+   "boot",
+   "kaas"
+  ]
+ },
+ {
+  "id": "s042",
+  "t": "De beer is boos op de aap.",
+  "group": 2,
+  "pic": "beer",
+  "wrongPics": [
+   "roos",
+   "pen",
+   "taart"
+  ]
+ },
+ {
+  "id": "s043",
+  "t": "De taart staat naast de roos.",
+  "group": 2,
+  "pic": "taart",
+  "wrongPics": [
+   "steen",
+   "nest",
+   "boot"
+  ]
+ },
+ {
+  "id": "s044",
+  "t": "Een boom staat naast de tent.",
+  "group": 2,
+  "pic": "boom",
+  "wrongPics": [
+   "kers",
+   "vis",
+   "pet"
+  ]
+ },
+ {
+  "id": "s045",
+  "t": "De kist staat op de straat.",
+  "group": 2,
+  "pic": "kist",
+  "wrongPics": [
+   "aap",
+   "peer",
+   "ster"
+  ]
+ },
+ {
+  "id": "s046",
+  "t": "Mila neemt een noot mee.",
+  "group": 2,
+  "pic": "noot",
+  "wrongPics": [
+   "boot",
+   "beer",
+   "roos"
+  ]
+ },
+ {
+  "id": "s047",
+  "t": "Een ster is op de kaart.",
+  "group": 2,
+  "pic": "ster",
+  "wrongPics": [
+   "kip",
+   "kaas",
+   "vaas"
+  ]
+ },
+ {
+  "id": "s048",
+  "t": "Een veer op een pet.",
+  "group": 2,
+  "pic": "veer",
+  "wrongPics": [
+   "taart",
+   "boot",
+   "beer"
+  ]
+ },
+ {
+  "id": "s049",
+  "t": "De poes eet een koek.",
+  "group": 3,
+  "pic": "poes",
+  "wrongPics": [
+   "boot",
+   "roos",
+   "hert"
+  ]
+ },
+ {
+  "id": "s050",
+  "t": "De koe staat bij de boom.",
+  "group": 3,
+  "pic": "koe",
+  "wrongPics": [
+   "boek",
+   "ijs",
+   "kaars"
+  ]
+ },
+ {
+  "id": "s051",
+  "t": "Een bij zit op een roos.",
+  "group": 3,
+  "pic": "bij",
+  "wrongPics": [
+   "soep",
+   "beer",
+   "boot"
+  ]
+ },
+ {
+  "id": "s052",
+  "t": "Ik eet een ijs.",
+  "group": 3,
+  "pic": "ijs",
+  "wrongPics": [
+   "poes",
+   "steen",
+   "hek"
+  ]
+ },
+ {
+  "id": "s053",
+  "t": "Het boek is voor Mila.",
+  "group": 3,
+  "pic": "boek",
+  "wrongPics": [
+   "soep",
+   "koe",
+   "bij"
+  ]
+ },
+ {
+  "id": "s054",
+  "t": "De boer eet de soep op.",
+  "group": 3,
+  "pic": "soep",
+  "wrongPics": [
+   "poes",
+   "taart",
+   "ster"
+  ]
+ },
+ {
+  "id": "s055",
+  "t": "Een hert rent door het perk.",
+  "group": 3,
+  "pic": "hert",
+  "wrongPics": [
+   "koek",
+   "boot",
+   "vaas"
+  ]
+ },
+ {
+  "id": "s056",
+  "t": "De poes zit op de stoep.",
+  "group": 3,
+  "pic": "poes",
+  "wrongPics": [
+   "maan",
+   "ijs",
+   "hert"
+  ]
+ },
+ {
+  "id": "s057",
+  "t": "Een doos met zeep.",
+  "group": 3,
+  "pic": "zeep",
+  "wrongPics": [
+   "koe",
+   "boom",
+   "kers"
+  ]
+ },
+ {
+  "id": "s058",
+  "t": "De broek is op het hek.",
+  "group": 3,
+  "pic": "broek",
+  "wrongPics": [
+   "soep",
+   "bij",
+   "taart"
+  ]
+ },
+ {
+  "id": "s059",
+  "t": "Sparky zoekt de poes.",
+  "group": 3,
+  "pic": "eenhoorn",
+  "wrongPics": [
+   "koek",
+   "vis",
+   "pen"
+  ]
+ },
+ {
+  "id": "s060",
+  "t": "De vis is in de zee.",
+  "group": 3,
+  "pic": "vis",
+  "wrongPics": [
+   "boek",
+   "roos",
+   "pet"
+  ]
+ },
+ {
+  "id": "s061",
+  "t": "De koe eet een peer.",
+  "group": 3,
+  "pic": "koe",
+  "wrongPics": [
+   "ster",
+   "mes",
+   "zeep"
+  ]
+ },
+ {
+  "id": "s062",
+  "t": "Mila zoekt een koek.",
+  "group": 3,
+  "pic": "koek",
+  "wrongPics": [
+   "boot",
+   "bij",
+   "hert"
+  ]
+ },
+ {
+  "id": "s063",
+  "t": "De boot vaart door de zee.",
+  "group": 3,
+  "pic": "boot",
+  "wrongPics": [
+   "ijs",
+   "poes",
+   "roos"
+  ]
+ },
+ {
+  "id": "s064",
+  "t": "De bij zoemt naast de taart.",
+  "group": 3,
+  "pic": "bij",
+  "wrongPics": [
+   "boek",
+   "broek",
+   "koe"
+  ]
+ },
+ {
+  "id": "s065",
+  "t": "De poes zit op mijn voet.",
+  "group": 3,
+  "pic": "voet",
+  "wrongPics": [
+   "soep",
+   "kers",
+   "maan"
+  ]
+ },
+ {
+  "id": "s066",
+  "t": "De beer eet zijn koek op.",
+  "group": 3,
+  "pic": "beer",
+  "wrongPics": [
+   "zeep",
+   "bij",
+   "hek"
+  ]
+ },
+ {
+  "id": "s067",
+  "t": "Een den staat bij het hek.",
+  "group": 3,
+  "pic": "boom",
+  "wrongPics": [
+   "ijs",
+   "vis",
+   "koek"
+  ]
+ },
+ {
+  "id": "s068",
+  "t": "Een zoen voor de poes.",
+  "group": 3,
+  "pic": "poes",
+  "wrongPics": [
+   "boot",
+   "soep",
+   "steen"
+  ]
+ },
+ {
+  "id": "s069",
+  "t": "Het hert eet een peer op.",
+  "group": 3,
+  "pic": "hert",
+  "wrongPics": [
+   "zeep",
+   "kaars",
+   "pen"
+  ]
+ },
+ {
+  "id": "s070",
+  "t": "De doek is in de kist.",
+  "group": 3,
+  "pic": "doek",
+  "wrongPics": [
+   "koe",
+   "bij",
+   "taart"
+  ]
+ },
+ {
+  "id": "s071",
+  "t": "Hij eet de rijst op.",
+  "group": 3,
+  "pic": "rijst",
+  "wrongPics": [
+   "boot",
+   "hert",
+   "boek"
+  ]
+ },
+ {
+  "id": "s072",
+  "t": "Zij zet het ijs neer.",
+  "group": 3,
+  "pic": "ijs",
+  "wrongPics": [
+   "kip",
+   "boom",
+   "broek"
+  ]
+ },
+ {
+  "id": "s073",
+  "t": "De poes eet een vis op.",
+  "group": 3,
+  "pic": "poes",
+  "wrongPics": [
+   "roos",
+   "pet",
+   "boot"
+  ]
+ },
+ {
+  "id": "s074",
+  "t": "Ik hoor de zee.",
+  "group": 3,
+  "pic": "zee",
+  "wrongPics": [
+   "taart",
+   "aap",
+   "mes"
+  ]
+ },
+ {
+  "id": "s075",
+  "t": "De kip staat op het hek.",
+  "group": 3,
+  "pic": "kip",
+  "wrongPics": [
+   "soep",
+   "boek",
+   "ijs"
+  ]
+ },
+ {
+  "id": "s076",
+  "t": "De boot is bij de dijk.",
+  "group": 3,
+  "pic": "boot",
+  "wrongPics": [
+   "koek",
+   "eend",
+   "koe"
+  ]
+ },
+ {
+  "id": "s077",
+  "t": "Het boek staat op het rek.",
+  "group": 3,
+  "pic": "boek",
+  "wrongPics": [
+   "vis",
+   "peer",
+   "zeep"
+  ]
+ },
+ {
+  "id": "s078",
+  "t": "Mijn boek is in de kist.",
+  "group": 3,
+  "pic": "boek",
+  "wrongPics": [
+   "hert",
+   "mes",
+   "broek"
+  ]
+ },
+ {
+  "id": "s079",
+  "t": "Hij roept naar de koe.",
+  "group": 3,
+  "pic": "koe",
+  "wrongPics": [
+   "ijs",
+   "taart",
+   "ster"
+  ]
+ },
+ {
+  "id": "s080",
+  "t": "Een dik boek voor Sparky.",
+  "group": 3,
+  "pic": "boek",
+  "wrongPics": [
+   "soep",
+   "kip",
+   "boot"
+  ]
+ },
+ {
+  "id": "s081",
+  "t": "De kat zit op de mat.",
+  "group": 4,
+  "pic": "kat",
+  "wrongPics": [
+   "bus",
+   "zon",
+   "pan"
+  ]
+ },
+ {
+  "id": "s082",
+  "t": "Mama bakt in de pan.",
+  "group": 4,
+  "pic": "pan",
+  "wrongPics": [
+   "muts",
+   "vos",
+   "bus"
+  ]
+ },
+ {
+  "id": "s083",
+  "t": "De zon is warm.",
+  "group": 4,
+  "pic": "zon",
+  "wrongPics": [
+   "sok",
+   "kat",
+   "pot"
+  ]
+ },
+ {
+  "id": "s084",
+  "t": "Oma zet haar muts op.",
+  "group": 4,
+  "pic": "muts",
+  "wrongPics": [
+   "vos",
+   "pan",
+   "bus"
+  ]
+ },
+ {
+  "id": "s085",
+  "t": "Opa pakt zijn jas.",
+  "group": 4,
+  "pic": "jas",
+  "wrongPics": [
+   "pop",
+   "kat",
+   "zon"
+  ]
+ },
+ {
+  "id": "s086",
+  "t": "De bus stopt bij het park.",
+  "group": 4,
+  "pic": "bus",
+  "wrongPics": [
+   "sok",
+   "taart",
+   "vos"
+  ]
+ },
+ {
+  "id": "s087",
+  "t": "Een vos rent in het bos.",
+  "group": 4,
+  "pic": "vos",
+  "wrongPics": [
+   "pan",
+   "pop",
+   "muts"
+  ]
+ },
+ {
+  "id": "s088",
+  "t": "De sok is in de tas.",
+  "group": 4,
+  "pic": "sok",
+  "wrongPics": [
+   "zon",
+   "bus",
+   "boom"
+  ]
+ },
+ {
+  "id": "s089",
+  "t": "Papa kookt soep in de pot.",
+  "group": 4,
+  "pic": "pot",
+  "wrongPics": [
+   "jas",
+   "kat",
+   "ster"
+  ]
+ },
+ {
+  "id": "s090",
+  "t": "De pop zit in de hut.",
+  "group": 4,
+  "pic": "pop",
+  "wrongPics": [
+   "vos",
+   "bus",
+   "pan"
+  ]
+ },
+ {
+  "id": "s091",
+  "t": "Mila danst in haar rok.",
+  "group": 4,
+  "pic": "rok",
+  "wrongPics": [
+   "sok",
+   "boom",
+   "hert"
+  ]
+ },
+ {
+  "id": "s092",
+  "t": "Een mus zit op de tak.",
+  "group": 4,
+  "pic": "vogel",
+  "wrongPics": [
+   "pot",
+   "bus",
+   "jas"
+  ]
+ },
+ {
+  "id": "s093",
+  "t": "De kat rust in de zon.",
+  "group": 4,
+  "pic": "kat",
+  "wrongPics": [
+   "tas",
+   "muts",
+   "pan"
+  ]
+ },
+ {
+  "id": "s094",
+  "t": "Een rat rent door de kast.",
+  "group": 4,
+  "pic": "rat",
+  "wrongPics": [
+   "pop",
+   "roos",
+   "taart"
+  ]
+ },
+ {
+  "id": "s095",
+  "t": "De tas staat op de kast.",
+  "group": 4,
+  "pic": "tas",
+  "wrongPics": [
+   "vos",
+   "zon",
+   "ijs"
+  ]
+ },
+ {
+  "id": "s096",
+  "t": "Een bok staat op de rots.",
+  "group": 4,
+  "pic": "geit",
+  "wrongPics": [
+   "pan",
+   "sok",
+   "boek"
+  ]
+ },
+ {
+  "id": "s097",
+  "t": "De kok zet zijn pet op.",
+  "group": 4,
+  "pic": "pet",
+  "wrongPics": [
+   "kat",
+   "bus",
+   "boom"
+  ]
+ },
+ {
+  "id": "s098",
+  "t": "Sparky hopt in het bos.",
+  "group": 4,
+  "pic": "eenhoorn",
+  "wrongPics": [
+   "pot",
+   "sok",
+   "mes"
+  ]
+ },
+ {
+  "id": "s099",
+  "t": "Opa zet de tent op in het park.",
+  "group": 4,
+  "pic": "tent",
+  "wrongPics": [
+   "pop",
+   "vis",
+   "jas"
+  ]
+ },
+ {
+  "id": "s100",
+  "t": "De roos staat in een pot.",
+  "group": 4,
+  "pic": "pot",
+  "wrongPics": [
+   "vos",
+   "bus",
+   "muts"
+  ]
+ },
+ {
+  "id": "s101",
+  "t": "Een bij zoemt bij de jam.",
+  "group": 4,
+  "pic": "bij",
+  "wrongPics": [
+   "rok",
+   "kast",
+   "boot"
+  ]
+ },
+ {
+  "id": "s102",
+  "t": "Mama pakt een vork en een mes.",
+  "group": 4,
+  "pic": "vork",
+  "wrongPics": [
+   "zon",
+   "kat",
+   "bus"
+  ]
+ },
+ {
+  "id": "s103",
+  "t": "Een worm is in het mos.",
+  "group": 4,
+  "pic": "worm",
+  "wrongPics": [
+   "pop",
+   "muts",
+   "pan"
+  ]
+ },
+ {
+  "id": "s104",
+  "t": "De jurk is in de tas.",
+  "group": 4,
+  "pic": "jurk",
+  "wrongPics": [
+   "vos",
+   "pot",
+   "zon"
+  ]
+ },
+ {
+  "id": "s105",
+  "t": "De kar staat naast de hut.",
+  "group": 4,
+  "pic": "kar",
+  "wrongPics": [
+   "sok",
+   "taart",
+   "kat"
+  ]
+ },
+ {
+  "id": "s106",
+  "t": "Een zwaan zwemt in het meer.",
+  "group": 4,
+  "pic": "zwaan",
+  "wrongPics": [
+   "jas",
+   "pan",
+   "pop"
+  ]
+ },
+ {
+  "id": "s107",
+  "t": "Papa doet zijn jas aan.",
+  "group": 4,
+  "pic": "jas",
+  "wrongPics": [
+   "vos",
+   "bus",
+   "zon"
+  ]
+ },
+ {
+  "id": "s108",
+  "t": "Opa pakt een mok van het rek.",
+  "group": 4,
+  "pic": "mok",
+  "wrongPics": [
+   "muts",
+   "boom",
+   "boot"
+  ]
+ },
+ {
+  "id": "s109",
+  "t": "Mila pakt een peer voor opa.",
+  "group": 4,
+  "pic": "peer",
+  "wrongPics": [
+   "pop",
+   "sok",
+   "bus"
+  ]
+ },
+ {
+  "id": "s110",
+  "t": "Oma bakt koek met jam.",
+  "group": 4,
+  "pic": "koek",
+  "wrongPics": [
+   "bus",
+   "kat",
+   "jas"
+  ]
+ },
+ {
+  "id": "s111",
+  "t": "De mus hopt op het dak.",
+  "group": 4,
+  "pic": "vogel",
+  "wrongPics": [
+   "pot",
+   "vos",
+   "pan"
+  ]
+ },
+ {
+  "id": "s112",
+  "t": "Mila pakt haar tas en rent.",
+  "group": 4,
+  "pic": "tas",
+  "wrongPics": [
+   "zon",
+   "boot",
+   "beer"
+  ]
+ },
+ {
+  "id": "s113",
+  "t": "De bloem staat in een vaas.",
+  "group": 5,
+  "pic": "bloem",
+  "wrongPics": [
+   "stoel",
+   "muur",
+   "slak"
+  ]
+ },
+ {
+  "id": "s114",
+  "t": "Ik zit op een stoel.",
+  "group": 5,
+  "pic": "stoel",
+  "wrongPics": [
+   "bal",
+   "vuur",
+   "mier"
+  ]
+ },
+ {
+  "id": "s115",
+  "t": "Een slak zit op de muur.",
+  "group": 5,
+  "pic": "slak",
+  "wrongPics": [
+   "klok",
+   "tulp",
+   "lamp"
+  ]
+ },
+ {
+  "id": "s116",
+  "t": "Een beer loopt door het bos.",
+  "group": 5,
+  "pic": "beer",
+  "wrongPics": [
+   "deur",
+   "bal",
+   "wolk"
+  ]
+ },
+ {
+  "id": "s117",
+  "t": "De mier loopt naar een noot.",
+  "group": 5,
+  "pic": "mier",
+  "wrongPics": [
+   "stoel",
+   "klok",
+   "muts"
+  ]
+ },
+ {
+  "id": "s118",
+  "t": "Het vuur is warm.",
+  "group": 5,
+  "pic": "vuur",
+  "wrongPics": [
+   "slak",
+   "bal",
+   "melk"
+  ]
+ },
+ {
+  "id": "s119",
+  "t": "Papa klopt op de deur.",
+  "group": 5,
+  "pic": "deur",
+  "wrongPics": [
+   "tulp",
+   "mier",
+   "wolk"
+  ]
+ },
+ {
+  "id": "s120",
+  "t": "De bal rolt door het doel.",
+  "group": 5,
+  "pic": "bal",
+  "wrongPics": [
+   "muur",
+   "lamp",
+   "slak"
+  ]
+ },
+ {
+  "id": "s121",
+  "t": "Een tulp staat in het perk.",
+  "group": 5,
+  "pic": "tulp",
+  "wrongPics": [
+   "klok",
+   "stoel",
+   "vis"
+  ]
+ },
+ {
+  "id": "s122",
+  "t": "De klok tikt aan de muur.",
+  "group": 5,
+  "pic": "klok",
+  "wrongPics": [
+   "mier",
+   "vuur",
+   "bloem"
+  ]
+ },
+ {
+  "id": "s123",
+  "t": "De mol woont in een hol.",
+  "group": 5,
+  "pic": "mol",
+  "wrongPics": [
+   "bal",
+   "deur",
+   "lamp"
+  ]
+ },
+ {
+  "id": "s124",
+  "t": "Mama zet de lamp aan.",
+  "group": 5,
+  "pic": "lamp",
+  "wrongPics": [
+   "slak",
+   "tulp",
+   "stoel"
+  ]
+ },
+ {
+  "id": "s125",
+  "t": "Een wolk staat bij de zon.",
+  "group": 5,
+  "pic": "wolk",
+  "wrongPics": [
+   "klok",
+   "vuur",
+   "melk"
+  ]
+ },
+ {
+  "id": "s126",
+  "t": "De poes lust veel melk.",
+  "group": 5,
+  "pic": "melk",
+  "wrongPics": [
+   "deur",
+   "bal",
+   "muur"
+  ]
+ },
+ {
+  "id": "s127",
+  "t": "Opa maakt een hut van hout.",
+  "group": 5,
+  "pic": "hut",
+  "wrongPics": [
+   "mier",
+   "tulp",
+   "bloem"
+  ]
+ },
+ {
+  "id": "s128",
+  "t": "De bel doet bim bom.",
+  "group": 5,
+  "pic": "bel",
+  "wrongPics": [
+   "slak",
+   "vuur",
+   "stoel"
+  ]
+ },
+ {
+  "id": "s129",
+  "t": "De kwal zwemt in de zee.",
+  "group": 5,
+  "pic": "kwal",
+  "wrongPics": [
+   "klok",
+   "lamp",
+   "bal"
+  ]
+ },
+ {
+  "id": "s130",
+  "t": "Een koe staat in het dal.",
+  "group": 5,
+  "pic": "koe",
+  "wrongPics": [
+   "tulp",
+   "muur",
+   "melk"
+  ]
+ },
+ {
+  "id": "s131",
+  "t": "De reus staat bij de deur.",
+  "group": 5,
+  "pic": "deur",
+  "wrongPics": [
+   "boot",
+   "bal",
+   "slak"
+  ]
+ },
+ {
+  "id": "s132",
+  "t": "Oma zet een helm op.",
+  "group": 5,
+  "pic": "helm",
+  "wrongPics": [
+   "bloem",
+   "vuur",
+   "mier"
+  ]
+ },
+ {
+  "id": "s133",
+  "t": "De riem is van mijn broek.",
+  "group": 5,
+  "pic": "riem",
+  "wrongPics": [
+   "wolk",
+   "deur",
+   "tulp"
+  ]
+ },
+ {
+  "id": "s134",
+  "t": "Sparky plukt een tulp.",
+  "group": 5,
+  "pic": "tulp",
+  "wrongPics": [
+   "klok",
+   "stoel",
+   "lamp"
+  ]
+ },
+ {
+  "id": "s135",
+  "t": "Het wiel van de kar is los.",
+  "group": 5,
+  "pic": "wiel",
+  "wrongPics": [
+   "melk",
+   "slak",
+   "vuur"
+  ]
+ },
+ {
+  "id": "s136",
+  "t": "Ik zie een rol wol.",
+  "group": 5,
+  "pic": "wol",
+  "wrongPics": [
+   "deur",
+   "mier",
+   "muur"
+  ]
+ },
+ {
+  "id": "s137",
+  "t": "Het blok valt van de stoel.",
+  "group": 5,
+  "pic": "blok",
+  "wrongPics": [
+   "bloem",
+   "bal",
+   "wolk"
+  ]
+ },
+ {
+  "id": "s138",
+  "t": "Een tol rolt op de vloer.",
+  "group": 5,
+  "pic": "tol",
+  "wrongPics": [
+   "lamp",
+   "tulp",
+   "slak"
+  ]
+ },
+ {
+  "id": "s139",
+  "t": "Hij ziet een trol in het bos.",
+  "group": 5,
+  "pic": "trol",
+  "wrongPics": [
+   "melk",
+   "stoel",
+   "klok"
+  ]
+ },
+ {
+  "id": "s140",
+  "t": "De kruk staat in de hoek.",
+  "group": 5,
+  "pic": "kruk",
+  "wrongPics": [
+   "mier",
+   "vuur",
+   "bloem"
+  ]
+ },
+ {
+  "id": "s141",
+  "t": "Er zit zout in de soep.",
+  "group": 5,
+  "pic": "zout",
+  "wrongPics": [
+   "bal",
+   "helm",
+   "deur"
+  ]
+ },
+ {
+  "id": "s142",
+  "t": "Oma zit op de stoel.",
+  "group": 5,
+  "pic": "oma",
+  "wrongPics": [
+   "slak",
+   "muur",
+   "lamp"
+  ]
+ },
+ {
+  "id": "s143",
+  "t": "Mila smult van het ijs.",
+  "group": 5,
+  "pic": "ijs",
+  "wrongPics": [
+   "klok",
+   "wolk",
+   "tulp"
+  ]
+ },
+ {
+  "id": "s144",
+  "t": "De neus van de beer is nat.",
+  "group": 5,
+  "pic": "neus",
+  "wrongPics": [
+   "stoel",
+   "mier",
+   "vuur"
+  ]
+ },
+ {
+  "id": "s145",
+  "t": "De muis zit in het huis.",
+  "group": 6,
+  "pic": "muis",
+  "wrongPics": [
+   "fiets",
+   "trein",
+   "geit"
+  ]
+ },
+ {
+  "id": "s146",
+  "t": "De geit eet groen gras.",
+  "group": 6,
+  "pic": "geit",
+  "wrongPics": [
+   "fles",
+   "ui",
+   "fluit"
+  ]
+ },
+ {
+  "id": "s147",
+  "t": "Oma fietst op haar fiets.",
+  "group": 6,
+  "pic": "fiets",
+  "wrongPics": [
+   "duif",
+   "muis",
+   "wolf"
+  ]
+ },
+ {
+  "id": "s148",
+  "t": "Een duif vliegt uit het bos.",
+  "group": 6,
+  "pic": "duif",
+  "wrongPics": [
+   "trein",
+   "glas",
+   "pauw"
+  ]
+ },
+ {
+  "id": "s149",
+  "t": "De trein stopt bij het plein.",
+  "group": 6,
+  "pic": "trein",
+  "wrongPics": [
+   "ei",
+   "mug",
+   "geit"
+  ]
+ },
+ {
+  "id": "s150",
+  "t": "Ik blaas op mijn fluit.",
+  "group": 6,
+  "pic": "fluit",
+  "wrongPics": [
+   "wolf",
+   "fiets",
+   "ui"
+  ]
+ },
+ {
+  "id": "s151",
+  "t": "De pauw loopt in de tuin.",
+  "group": 6,
+  "pic": "pauw",
+  "wrongPics": [
+   "fles",
+   "muis",
+   "trein"
+  ]
+ },
+ {
+  "id": "s152",
+  "t": "Een ei ligt in het nest.",
+  "group": 6,
+  "pic": "ei",
+  "wrongPics": [
+   "duif",
+   "brug",
+   "fiets"
+  ]
+ },
+ {
+  "id": "s153",
+  "t": "Papa giet melk in het glas.",
+  "group": 6,
+  "pic": "glas",
+  "wrongPics": [
+   "pauw",
+   "wolf",
+   "mug"
+  ]
+ },
+ {
+  "id": "s154",
+  "t": "De wolf huilt op de berg.",
+  "group": 6,
+  "pic": "wolf",
+  "wrongPics": [
+   "fluit",
+   "ei",
+   "fles"
+  ]
+ },
+ {
+  "id": "s155",
+  "t": "Er zit sap in de fles.",
+  "group": 6,
+  "pic": "fles",
+  "wrongPics": [
+   "geit",
+   "muis",
+   "trein"
+  ]
+ },
+ {
+  "id": "s156",
+  "t": "Een mug zoemt bij mijn oor.",
+  "group": 6,
+  "pic": "mug",
+  "wrongPics": [
+   "pauw",
+   "brug",
+   "glas"
+  ]
+ },
+ {
+  "id": "s157",
+  "t": "De gans loopt op de brug.",
+  "group": 6,
+  "pic": "gans",
+  "wrongPics": [
+   "fiets",
+   "ui",
+   "fluit"
+  ]
+ },
+ {
+  "id": "s158",
+  "t": "Mama pakt een ui uit de tas.",
+  "group": 6,
+  "pic": "ui",
+  "wrongPics": [
+   "wolf",
+   "duif",
+   "trein"
+  ]
+ },
+ {
+  "id": "s159",
+  "t": "De big rolt door het gras.",
+  "group": 6,
+  "pic": "varken",
+  "wrongPics": [
+   "ei",
+   "fles",
+   "brug"
+  ]
+ },
+ {
+  "id": "s160",
+  "t": "De vlieg zit op het fruit.",
+  "group": 6,
+  "pic": "vlieg",
+  "wrongPics": [
+   "geit",
+   "pauw",
+   "glas"
+  ]
+ },
+ {
+  "id": "s161",
+  "t": "Een boot vaart met een zeil.",
+  "group": 6,
+  "pic": "boot",
+  "wrongPics": [
+   "muis",
+   "mug",
+   "wolf"
+  ]
+ },
+ {
+  "id": "s162",
+  "t": "Ik eet friet met saus.",
+  "group": 6,
+  "pic": "friet",
+  "wrongPics": [
+   "duif",
+   "fiets",
+   "ei"
+  ]
+ },
+ {
+  "id": "s163",
+  "t": "Op het feest eet ik taart.",
+  "group": 6,
+  "pic": "taart",
+  "wrongPics": [
+   "ui",
+   "wolf",
+   "fluit"
+  ]
+ },
+ {
+  "id": "s164",
+  "t": "Mila eet een peer uit de tas.",
+  "group": 6,
+  "pic": "peer",
+  "wrongPics": [
+   "trein",
+   "brug",
+   "mug"
+  ]
+ },
+ {
+  "id": "s165",
+  "t": "De eik staat in het bos.",
+  "group": 6,
+  "pic": "boom",
+  "wrongPics": [
+   "fles",
+   "fiets",
+   "gans"
+  ]
+ },
+ {
+  "id": "s166",
+  "t": "De golf rolt naar het duin.",
+  "group": 6,
+  "pic": "golf",
+  "wrongPics": [
+   "ei",
+   "pauw",
+   "geit"
+  ]
+ },
+ {
+  "id": "s167",
+  "t": "Een dwerg woont in een blauw huis.",
+  "group": 6,
+  "pic": "dwerg",
+  "wrongPics": [
+   "glas",
+   "duif",
+   "ui"
+  ]
+ },
+ {
+  "id": "s168",
+  "t": "De gum ligt op het boek.",
+  "group": 6,
+  "pic": "gum",
+  "wrongPics": [
+   "wolf",
+   "trein",
+   "fluit"
+  ]
+ },
+ {
+  "id": "s169",
+  "t": "Sparky graaft in de tuin.",
+  "group": 6,
+  "pic": "tuin",
+  "wrongPics": [
+   "muis",
+   "friet",
+   "mug"
+  ]
+ },
+ {
+  "id": "s170",
+  "t": "De muis ruikt de kaas al gauw.",
+  "group": 6,
+  "pic": "muis",
+  "wrongPics": [
+   "pauw",
+   "fiets",
+   "brug"
+  ]
+ },
+ {
+  "id": "s171",
+  "t": "Een kalf staat naast de koe.",
+  "group": 6,
+  "pic": "koe",
+  "wrongPics": [
+   "fles",
+   "ei",
+   "fluit"
+  ]
+ },
+ {
+  "id": "s172",
+  "t": "De brug is hoog en sterk.",
+  "group": 6,
+  "pic": "brug",
+  "wrongPics": [
+   "ui",
+   "geit",
+   "duif"
+  ]
+ },
+ {
+  "id": "s173",
+  "t": "Ik lig op mijn rug in het gras.",
+  "group": 6,
+  "pic": "gras",
+  "wrongPics": [
+   "trein",
+   "wolf",
+   "glas"
+  ]
+ },
+ {
+  "id": "s174",
+  "t": "De ruit van het huis is nat.",
+  "group": 6,
+  "pic": "raam",
+  "wrongPics": [
+   "pauw",
+   "mug",
+   "friet"
+  ]
+ },
+ {
+  "id": "s175",
+  "t": "De tuin is nat van de bui.",
+  "group": 6,
+  "pic": "regen",
+  "wrongPics": [
+   "fiets",
+   "ei",
+   "gans"
+  ]
+ },
+ {
+  "id": "s176",
+  "t": "Opa graaft een diep gat.",
+  "group": 6,
+  "pic": "gat",
+  "wrongPics": [
+   "fluit",
+   "muis",
+   "fles"
+  ]
+ },
+ {
+  "id": "s177",
+  "t": "De hond slaapt op het bed.",
+  "group": 7,
+  "pic": "hond",
+  "wrongPics": [
+   "schip",
+   "ring",
+   "brood"
+  ]
+ },
+ {
+  "id": "s178",
+  "t": "Een schaap staat bij de schuur.",
+  "group": 7,
+  "pic": "schaap",
+  "wrongPics": [
+   "hoed",
+   "bank",
+   "eend"
+  ]
+ },
+ {
+  "id": "s179",
+  "t": "Het schip vaart op de zee.",
+  "group": 7,
+  "pic": "schip",
+  "wrongPics": [
+   "slang",
+   "mand",
+   "paard"
+  ]
+ },
+ {
+  "id": "s180",
+  "t": "De eend zwemt in het riet.",
+  "group": 7,
+  "pic": "eend",
+  "wrongPics": [
+   "schoen",
+   "ring",
+   "krab"
+  ]
+ },
+ {
+  "id": "s181",
+  "t": "Mila vindt een schelp.",
+  "group": 7,
+  "pic": "schelp",
+  "wrongPics": [
+   "hond",
+   "brood",
+   "bank"
+  ]
+ },
+ {
+  "id": "s182",
+  "t": "Een slang kruipt in het gras.",
+  "group": 7,
+  "pic": "slang",
+  "wrongPics": [
+   "hoed",
+   "schaap",
+   "bord"
+  ]
+ },
+ {
+  "id": "s183",
+  "t": "Het paard eet uit de mand.",
+  "group": 7,
+  "pic": "paard",
+  "wrongPics": [
+   "ring",
+   "schip",
+   "schoen"
+  ]
+ },
+ {
+  "id": "s184",
+  "t": "Oma zet haar hoed op.",
+  "group": 7,
+  "pic": "hoed",
+  "wrongPics": [
+   "eend",
+   "krab",
+   "slang"
+  ]
+ },
+ {
+  "id": "s185",
+  "t": "De ring blinkt in het licht.",
+  "group": 7,
+  "pic": "ring",
+  "wrongPics": [
+   "brood",
+   "hond",
+   "strand"
+  ]
+ },
+ {
+  "id": "s186",
+  "t": "De krab loopt op het strand.",
+  "group": 7,
+  "pic": "krab",
+  "wrongPics": [
+   "bank",
+   "schaap",
+   "hoed"
+  ]
+ },
+ {
+  "id": "s187",
+  "t": "Papa snijdt het brood.",
+  "group": 7,
+  "pic": "brood",
+  "wrongPics": [
+   "schip",
+   "eend",
+   "ring"
+  ]
+ },
+ {
+  "id": "s188",
+  "t": "Wij gaan vroeg naar school.",
+  "group": 7,
+  "pic": "school",
+  "wrongPics": [
+   "slang",
+   "paard",
+   "krab"
+  ]
+ },
+ {
+  "id": "s189",
+  "t": "Mijn schoen is vol zand.",
+  "group": 7,
+  "pic": "schoen",
+  "wrongPics": [
+   "mand",
+   "hond",
+   "bord"
+  ]
+ },
+ {
+  "id": "s190",
+  "t": "De vink zingt een zacht lied.",
+  "group": 7,
+  "pic": "vogel",
+  "wrongPics": [
+   "hoed",
+   "brood",
+   "schelp"
+  ]
+ },
+ {
+  "id": "s191",
+  "t": "Het kind zit op de bank.",
+  "group": 7,
+  "pic": "bank",
+  "wrongPics": [
+   "schaap",
+   "eend",
+   "schip"
+  ]
+ },
+ {
+  "id": "s192",
+  "t": "Een schaar ligt op de plank.",
+  "group": 7,
+  "pic": "schaar",
+  "wrongPics": [
+   "slang",
+   "paard",
+   "ring"
+  ]
+ },
+ {
+  "id": "s193",
+  "t": "De wind is koud in de nacht.",
+  "group": 7,
+  "pic": "wind",
+  "wrongPics": [
+   "krab",
+   "brood",
+   "mand"
+  ]
+ },
+ {
+  "id": "s194",
+  "t": "Het bord staat op de plank.",
+  "group": 7,
+  "pic": "bord",
+  "wrongPics": [
+   "schoen",
+   "hond",
+   "eend"
+  ]
+ },
+ {
+  "id": "s195",
+  "t": "Ik graaf met mijn schep in het zand.",
+  "group": 7,
+  "pic": "schep",
+  "wrongPics": [
+   "hoed",
+   "ring",
+   "slang"
+  ]
+ },
+ {
+  "id": "s196",
+  "t": "De hond springt door het park.",
+  "group": 7,
+  "pic": "hond",
+  "wrongPics": [
+   "schip",
+   "schaar",
+   "brood"
+  ]
+ },
+ {
+  "id": "s197",
+  "t": "De duif vliegt hoog in de lucht.",
+  "group": 7,
+  "pic": "duif",
+  "wrongPics": [
+   "bank",
+   "paard",
+   "krab"
+  ]
+ },
+ {
+  "id": "s198",
+  "t": "Mama brengt een mand met fruit.",
+  "group": 7,
+  "pic": "mand",
+  "wrongPics": [
+   "schoen",
+   "schelp",
+   "hond"
+  ]
+ },
+ {
+  "id": "s199",
+  "t": "Het paard is echt groot en sterk.",
+  "group": 7,
+  "pic": "paard",
+  "wrongPics": [
+   "ring",
+   "brood",
+   "eend"
+  ]
+ },
+ {
+  "id": "s200",
+  "t": "De schuur staat naast het huis.",
+  "group": 7,
+  "pic": "huis",
+  "wrongPics": [
+   "slang",
+   "hoed",
+   "krab"
+  ]
+ },
+ {
+  "id": "s201",
+  "t": "Sparky is blij met zijn schat.",
+  "group": 7,
+  "pic": "kist",
+  "wrongPics": [
+   "schoen",
+   "bord",
+   "schaap"
+  ]
+ },
+ {
+  "id": "s202",
+  "t": "Ik was mijn handen met zeep.",
+  "group": 7,
+  "pic": "hand",
+  "wrongPics": [
+   "schip",
+   "bank",
+   "eend"
+  ]
+ },
+ {
+  "id": "s203",
+  "t": "De kat slaapt zacht in de nacht.",
+  "group": 7,
+  "pic": "nacht",
+  "wrongPics": [
+   "brood",
+   "schep",
+   "paard"
+  ]
+ },
+ {
+  "id": "s204",
+  "t": "De eend loopt rustig door het riet.",
+  "group": 7,
+  "pic": "eend",
+  "wrongPics": [
+   "ring",
+   "schaar",
+   "hoed"
+  ]
+ },
+ {
+  "id": "s205",
+  "t": "Het bed is zacht en warm.",
+  "group": 7,
+  "pic": "bed",
+  "wrongPics": [
+   "krab",
+   "slang",
+   "mand"
+  ]
+ },
+ {
+  "id": "s206",
+  "t": "Het paard eet uit de hand.",
+  "group": 7,
+  "pic": "paard",
+  "wrongPics": [
+   "brood",
+   "schoen",
+   "schaap"
+  ]
+ },
+ {
+  "id": "s207",
+  "t": "Een specht tikt op de stam.",
+  "group": 7,
+  "pic": "vogel",
+  "wrongPics": [
+   "bank",
+   "bord",
+   "schelp"
+  ]
+ },
+ {
+  "id": "s208",
+  "t": "De peer is heerlijk fris.",
+  "group": 7,
+  "pic": "peer",
+  "wrongPics": [
+   "hond",
+   "schip",
+   "paard"
+  ]
+ },
+ {
+  "id": "s209",
+  "t": "De eenhoorn loopt onder de regenboog.",
+  "group": 8,
+  "pic": "regenboog",
+  "wrongPics": [
+   "olifant",
+   "auto",
+   "appel"
+  ]
+ },
+ {
+  "id": "s210",
+  "t": "Een grote olifant spuit met water.",
+  "group": 8,
+  "pic": "olifant",
+  "wrongPics": [
+   "vlinder",
+   "taart",
+   "raket"
+  ]
+ },
+ {
+  "id": "s211",
+  "t": "De krokodil zwemt in de rivier.",
+  "group": 8,
+  "pic": "krokodil",
+  "wrongPics": [
+   "citroen",
+   "piano",
+   "kikker"
+  ]
+ },
+ {
+  "id": "s212",
+  "t": "De gele banaan ligt op de tafel.",
+  "group": 8,
+  "pic": "banaan",
+  "wrongPics": [
+   "zebra",
+   "kasteel",
+   "auto"
+  ]
+ },
+ {
+  "id": "s213",
+  "t": "Mila schommelt hoog in de tuin.",
+  "group": 8,
+  "pic": "schommel",
+  "wrongPics": [
+   "giraf",
+   "soep",
+   "taxi"
+  ]
+ },
+ {
+  "id": "s214",
+  "t": "Een vrolijke kikker springt in de vijver.",
+  "group": 8,
+  "pic": "kikker",
+  "wrongPics": [
+   "yoghurt",
+   "raket",
+   "banaan"
+  ]
+ },
+ {
+  "id": "s215",
+  "t": "De vlinder danst boven de bloemen.",
+  "group": 8,
+  "pic": "vlinder",
+  "wrongPics": [
+   "olifant",
+   "piano",
+   "appel"
+  ]
+ },
+ {
+  "id": "s216",
+  "t": "Papa bakt lekkere pannenkoeken in de keuken.",
+  "group": 8,
+  "pic": "pannenkoek",
+  "wrongPics": [
+   "krokodil",
+   "zebra",
+   "fiets"
+  ]
+ },
+ {
+  "id": "s217",
+  "t": "Het konijn knabbelt aan een oranje wortel.",
+  "group": 8,
+  "pic": "konijn",
+  "wrongPics": [
+   "citroen",
+   "auto",
+   "kasteel"
+  ]
+ },
+ {
+  "id": "s218",
+  "t": "De giraffe eet blaadjes van de hoge boom.",
+  "group": 8,
+  "pic": "giraf",
+  "wrongPics": [
+   "taart",
+   "kikker",
+   "yoghurt"
+  ]
+ },
+ {
+  "id": "s219",
+  "t": "Wij bouwen samen een dikke sneeuwpop.",
+  "group": 8,
+  "pic": "sneeuwpop",
+  "wrongPics": [
+   "vlinder",
+   "banaan",
+   "taxi"
+  ]
+ },
+ {
+  "id": "s220",
+  "t": "De rode auto rijdt door de straat.",
+  "group": 8,
+  "pic": "auto",
+  "wrongPics": [
+   "olifant",
+   "konijn",
+   "piano"
+  ]
+ },
+ {
+  "id": "s221",
+  "t": "Een snelle raket vliegt naar de maan.",
+  "group": 8,
+  "pic": "raket",
+  "wrongPics": [
+   "pannenkoek",
+   "giraf",
+   "appel"
+  ]
+ },
+ {
+  "id": "s222",
+  "t": "De prinses woont in een mooi kasteel.",
+  "group": 8,
+  "pic": "kasteel",
+  "wrongPics": [
+   "krokodil",
+   "citroen",
+   "fiets"
+  ]
+ },
+ {
+  "id": "s223",
+  "t": "Mila speelt een liedje op de piano.",
+  "group": 8,
+  "pic": "piano",
+  "wrongPics": [
+   "sneeuwpop",
+   "zebra",
+   "wortel"
+  ]
+ },
+ {
+  "id": "s224",
+  "t": "De kleine pony rent door de wei.",
+  "group": 8,
+  "pic": "pony",
+  "wrongPics": [
+   "raket",
+   "taart",
+   "kikker"
+  ]
+ },
+ {
+  "id": "s225",
+  "t": "Oma geeft een cadeau voor mijn verjaardag.",
+  "group": 8,
+  "pic": "cadeau",
+  "wrongPics": [
+   "olifant",
+   "auto",
+   "yoghurt"
+  ]
+ },
+ {
+  "id": "s226",
+  "t": "Een zure citroen ligt naast de appel.",
+  "group": 8,
+  "pic": "citroen",
+  "wrongPics": [
+   "kasteel",
+   "vlinder",
+   "taxi"
+  ]
+ },
+ {
+  "id": "s227",
+  "t": "De baby lacht om de gekke knuffel.",
+  "group": 8,
+  "pic": "baby",
+  "wrongPics": [
+   "krokodil",
+   "raket",
+   "piano"
+  ]
+ },
+ {
+  "id": "s228",
+  "t": "Een grote walvis duikt diep in zee.",
+  "group": 8,
+  "pic": "walvis",
+  "wrongPics": [
+   "banaan",
+   "cadeau",
+   "fiets"
+  ]
+ },
+ {
+  "id": "s229",
+  "t": "De zebra heeft mooie zwarte strepen.",
+  "group": 8,
+  "pic": "zebra",
+  "wrongPics": [
+   "pannenkoek",
+   "citroen",
+   "sneeuwpop"
+  ]
+ },
+ {
+  "id": "s230",
+  "t": "Wij eten koude yoghurt met aardbeien.",
+  "group": 8,
+  "pic": "yoghurt",
+  "wrongPics": [
+   "olifant",
+   "kasteel",
+   "auto"
+  ]
+ },
+ {
+  "id": "s231",
+  "t": "De vrolijke dolfijn springt boven de golven.",
+  "group": 8,
+  "pic": "dolfijn",
+  "wrongPics": [
+   "baby",
+   "piano",
+   "appel"
+  ]
+ },
+ {
+  "id": "s232",
+  "t": "Op school tekenen wij met dikke krijtjes.",
+  "group": 8,
+  "pic": "school",
+  "wrongPics": [
+   "walvis",
+   "zebra",
+   "citroen"
+  ]
+ },
+ {
+  "id": "s233",
+  "t": "De rode ballon zweeft hoog naar de wolken.",
+  "group": 8,
+  "pic": "ballon",
+  "wrongPics": [
+   "krokodil",
+   "yoghurt",
+   "konijn"
+  ]
+ },
+ {
+  "id": "s234",
+  "t": "Mama zet een schaal met zoete kersen neer.",
+  "group": 8,
+  "pic": "kers",
+  "wrongPics": [
+   "raket",
+   "giraf",
+   "taxi"
+  ]
+ },
+ {
+  "id": "s235",
+  "t": "In de herfst groeit er een paddenstoel.",
+  "group": 8,
+  "pic": "paddenstoel",
+  "wrongPics": [
+   "auto",
+   "dolfijn",
+   "piano"
+  ]
+ },
+ {
+  "id": "s236",
+  "t": "Sparky speelt graag op de xylofoon.",
+  "group": 8,
+  "pic": "xylofoon",
+  "wrongPics": [
+   "baby",
+   "sneeuwpop",
+   "banaan"
+  ]
+ },
+ {
+  "id": "s237",
+  "t": "De gele taxi wacht op de hoek.",
+  "group": 8,
+  "pic": "taxi",
+  "wrongPics": [
+   "kasteel",
+   "vlinder",
+   "walvis"
+  ]
+ },
+ {
+  "id": "s238",
+  "t": "De pinguïn waggelt vrolijk over het ijs.",
+  "group": 8,
+  "pic": "pinguin",
+  "wrongPics": [
+   "cadeau",
+   "citroen",
+   "konijn"
+  ]
+ },
+ {
+  "id": "s239",
+  "t": "Opa leest een mooi boek voor het slapen.",
+  "group": 8,
+  "pic": "boek",
+  "wrongPics": [
+   "ballon",
+   "dolfijn",
+   "yoghurt"
+  ]
+ },
+ {
+  "id": "s240",
+  "t": "Het vliegtuig vliegt hoog boven de bergen.",
+  "group": 8,
+  "pic": "vliegtuig",
+  "wrongPics": [
+   "paddenstoel",
+   "baby",
+   "kers"
+  ]
+ }
+]

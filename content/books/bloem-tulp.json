@@ -1,0 +1,18 @@
+{
+  "id": "bloem-tulp",
+  "title": "Een tulp voor mama",
+  "group": 5,
+  "cover": "tulp",
+  "pages": [
+    { "t": "Mila wil een tulp voor mama.", "pics": ["meisje", "tulp"], "scene": "tuin" },
+    { "t": "Zij loopt naar het perk toe.", "pics": ["meisje"], "scene": "tuin" },
+    { "t": "Daar steekt een mol zijn neus op!", "pics": ["mol", "neus"], "scene": "tuin" },
+    { "t": "De mol is niet boos.", "pics": ["mol"], "scene": "tuin" },
+    { "t": "Hij wijst een tulp aan.", "pics": ["mol", "tulp"], "scene": "tuin" },
+    { "t": "De tulp staat in een vaas bij mama.", "pics": ["tulp", "vaas"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Waar zet Mila de tulp in?", "right": "vaas", "wrong": ["pan", "mok"] },
+    { "q": "Welk dier stak zijn neus uit de grond?", "right": "mol", "wrong": ["slak", "mier"] }
+  ]
+}

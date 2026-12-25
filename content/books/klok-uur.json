@@ -1,0 +1,18 @@
+{
+  "id": "klok-uur",
+  "title": "De klok is stuk",
+  "group": 5,
+  "cover": "klok",
+  "pages": [
+    { "t": "De klok tikt aan de muur.", "pics": ["klok", "muur"], "scene": "kamer" },
+    { "t": "Dan tikt de klok niet meer!", "pics": ["klok"], "scene": "kamer" },
+    { "t": "Papa kijkt in de klok.", "pics": ["klok"], "scene": "kamer" },
+    { "t": "Opa ziet het wiel in de klok.", "pics": ["opa", "wiel"], "scene": "kamer" },
+    { "t": "Een blok zit klem in het wiel!", "pics": ["blok", "wiel"], "scene": "kamer" },
+    { "t": "Papa haalt het blok los. Tik tak! De klok loopt weer!", "pics": ["klok"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Wat was er stuk in de kamer?", "right": "klok", "wrong": ["lamp", "stoel"] },
+    { "q": "Wat zat er klem in de klok?", "right": "blok", "wrong": ["bal", "tulp"] }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "oma-muts",
+  "title": "De muts van oma",
+  "group": 4,
+  "cover": "muts",
+  "pages": [
+    { "t": "Oma is haar muts kwijt.", "pics": ["oma", "muts"], "scene": "tuin" },
+    { "t": "Opa zoekt in het bos.", "pics": ["opa"], "scene": "bos" },
+    { "t": "Een mus zit op de muts!", "pics": ["vogel", "muts"], "scene": "bos" },
+    { "t": "Opa roept naar de mus.", "pics": ["opa", "vogel"], "scene": "bos" },
+    { "t": "De mus hopt op een tak. Oma zet haar muts op.", "pics": ["oma", "muts"], "scene": "tuin" }
+  ],
+  "questions": [
+    { "q": "Wat was oma kwijt?", "right": "muts", "wrong": ["tas", "rok"] },
+    { "q": "Welk dier zat op de muts?", "right": "vogel", "wrong": ["kat", "vos"] }
+  ]
+}

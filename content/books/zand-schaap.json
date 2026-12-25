@@ -1,0 +1,20 @@
+{
+  "id": "zand-schaap",
+  "title": "Het schaap in de schuur",
+  "group": 7,
+  "cover": "schaap",
+  "pages": [
+    { "t": "Een schaap staat in het land.", "pics": ["schaap"], "scene": "wei" },
+    { "t": "Een wolk komt aan in de lucht.", "pics": ["wolk", "lucht"], "scene": "lucht" },
+    { "t": "Het wordt nat en koud op het land.", "pics": ["regen"], "scene": "wei" },
+    { "t": "Het schaap wil niet nat zijn.", "pics": ["schaap"], "scene": "wei" },
+    { "t": "Mila zet haar hoed op en rent naar het schaap.", "pics": ["meisje", "hoed", "schaap"], "scene": "wei" },
+    { "t": "Zij lokt het schaap met vers gras.", "pics": ["gras", "schaap"], "scene": "wei" },
+    { "t": "Het schaap stapt blij in de schuur.", "pics": ["schaap", "huis"], "scene": "huis" },
+    { "t": "Het ligt zacht en slaapt.", "pics": ["schaap"], "scene": "huis" }
+  ],
+  "questions": [
+    { "q": "Welk dier werd nat in de regen?", "right": "schaap", "wrong": ["paard", "hond"] },
+    { "q": "Waarmee lokte Mila het schaap naar binnen?", "right": "gras", "wrong": ["brood", "zand"] }
+  ]
+}

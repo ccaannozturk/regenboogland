@@ -1,0 +1,24 @@
+{
+  "id": "maan-raket",
+  "title": "Naar de maan",
+  "group": 8,
+  "cover": "raket",
+  "pages": [
+    { "t": "Mila kijkt uit het raam naar de grote gele maan.", "pics": ["meisje", "maan"], "scene": "nacht" },
+    { "t": "\"Zullen wij een raket bouwen?\" vraagt ze aan Sparky.", "pics": ["meisje", "eenhoorn"], "scene": "kamer" },
+    { "t": "Ze pakken een grote doos en tekenen er sterren op.", "pics": ["doos", "ster"], "scene": "kamer" },
+    { "t": "Drie, twee, een, daar gaan wij!", "pics": ["raket"], "scene": "lucht" },
+    { "t": "De raket zoeft langs zachte wolken naar boven.", "pics": ["raket", "wolk"], "scene": "lucht" },
+    { "t": "Op de maan ziet alles eruit als een ronde kaas.", "pics": ["maan", "kaas"], "scene": "nacht" },
+    { "t": "Een slaperig konijn knabbelt aan een stukje maan.", "pics": ["konijn", "maan"], "scene": "nacht" },
+    { "t": "Mila geeft het konijn een appel uit haar rugzak.", "pics": ["meisje", "konijn", "appel"], "scene": "nacht" },
+    { "t": "Samen zwaaien ze naar de verre blauwe aarde.", "pics": ["meisje", "eenhoorn", "konijn"], "scene": "nacht" },
+    { "t": "Dan vliegt de raket weer rustig terug naar huis.", "pics": ["raket", "huis"], "scene": "nacht" },
+    { "t": "Mama stopt Mila lekker warm onder haar deken.", "pics": ["meisje", "bed"], "scene": "kamer" }
+  ],
+  "questions": [
+    { "q": "Waarmee vlogen Mila en Sparky naar de maan?", "right": "raket", "wrong": ["auto", "boot"] },
+    { "q": "Welk dier woont er op de maan in dit verhaal?", "right": "konijn", "wrong": ["kikker", "olifant"] },
+    { "q": "Wat gaf Mila aan het konijn?", "right": "appel", "wrong": ["banaan", "citroen"] }
+  ]
+}

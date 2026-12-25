@@ -1,0 +1,20 @@
+{
+  "id": "paard-land",
+  "title": "Het paard in het land",
+  "group": 7,
+  "cover": "paard",
+  "pages": [
+    { "t": "Het paard staat in de schuur.", "pics": ["paard", "huis"], "scene": "wei" },
+    { "t": "Het hek staat los. Wat een kans!", "pics": ["hek"], "scene": "wei" },
+    { "t": "Het paard rent door het land.", "pics": ["paard"], "scene": "wei" },
+    { "t": "Bij de boom staat een mand vol fruit.", "pics": ["mand", "appel"], "scene": "wei" },
+    { "t": "Het paard eet een peer uit de mand.", "pics": ["paard", "peer"], "scene": "wei" },
+    { "t": "De boer ziet het paard en fluit zacht.", "pics": ["paard"], "scene": "wei" },
+    { "t": "Het paard loopt rustig met de boer mee.", "pics": ["paard"], "scene": "wei" },
+    { "t": "In de schuur krijgt het paard nog een stuk brood.", "pics": ["paard", "brood"], "scene": "huis" }
+  ],
+  "questions": [
+    { "q": "Welk dier liep weg uit de schuur?", "right": "paard", "wrong": ["schaap", "eend"] },
+    { "q": "Waar at het paard een peer uit?", "right": "mand", "wrong": ["schoen", "bank"] }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "nest-boom",
+  "title": "Het nest in de boom",
+  "group": 2,
+  "cover": "nest",
+  "pages": [
+    { "t": "De kip maakt een nest in de boom.", "pics": ["kip", "nest", "boom"], "scene": "bos" },
+    { "t": "Er is een steen in het nest! De kip is sip.", "pics": ["steen", "nest", "kip"], "scene": "bos" },
+    { "t": "De beer staat naast de boom.", "pics": ["beer", "boom"], "scene": "bos" },
+    { "t": "De beer neemt de steen mee.", "pics": ["beer", "steen"], "scene": "bos" },
+    { "t": "De kip neemt een veer mee naar het nest.", "pics": ["kip", "veer", "nest"], "scene": "bos" }
+  ],
+  "questions": [
+    { "q": "Waar maakt de kip een nest?", "right": "boom", "wrong": ["boot", "vaas"] },
+    { "q": "Wat lag er in het nest?", "right": "steen", "wrong": ["taart", "roos"] },
+    { "q": "Wie nam de steen mee?", "right": "beer", "wrong": ["aap", "vis"] }
+  ]
+}

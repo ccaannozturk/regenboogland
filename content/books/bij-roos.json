@@ -1,0 +1,76 @@
+{
+ "id": "bij-roos",
+ "title": "De bij op de roos",
+ "group": 3,
+ "cover": "bij",
+ "pages": [
+  {
+   "t": "Mila eet een ijs in het perk.",
+   "pics": [
+    "meisje",
+    "ijs"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Een bij zoemt naar het ijs toe!",
+   "pics": [
+    "bij",
+    "ijs"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Mila rent naar de boom met het ijs.",
+   "pics": [
+    "meisje",
+    "ijs",
+    "boom"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "Mila zet een peer neer bij de roos.",
+   "pics": [
+    "peer",
+    "roos"
+   ],
+   "scene": "tuin"
+  },
+  {
+   "t": "De bij zoemt naar de peer. Mila eet haar ijs op!",
+   "pics": [
+    "bij",
+    "peer",
+    "ijs"
+   ],
+   "scene": "tuin"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Wat eet Mila in het perk?",
+   "right": "ijs",
+   "wrong": [
+    "soep",
+    "boek"
+   ]
+  },
+  {
+   "q": "Welk beestje zoemt naar het ijs toe?",
+   "right": "bij",
+   "wrong": [
+    "kip",
+    "vis"
+   ]
+  },
+  {
+   "q": "Wat zet Mila bij de roos neer voor de bij?",
+   "right": "peer",
+   "wrong": [
+    "steen",
+    "zeep"
+   ]
+  }
+ ]
+}

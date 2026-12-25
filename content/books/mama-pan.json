@@ -1,0 +1,17 @@
+{
+  "id": "mama-pan",
+  "title": "Mama bakt een koek",
+  "group": 4,
+  "cover": "pan",
+  "pages": [
+    { "t": "Mama bakt een koek in de pan.", "pics": ["pan", "koek"], "scene": "keuken" },
+    { "t": "De koek is warm en zoet!", "pics": ["koek"], "scene": "keuken" },
+    { "t": "Mila zoekt de pot met jam. De pot is kwijt!", "pics": ["meisje"], "scene": "keuken" },
+    { "t": "Papa kijkt in de kast. Daar staat de pot!", "pics": ["kast", "pot"], "scene": "keuken" },
+    { "t": "Mila eet de koek met jam. Papa en mama ook!", "pics": ["meisje", "koek"], "scene": "keuken" }
+  ],
+  "questions": [
+    { "q": "Wat bakt mama in de pan?", "right": "koek", "wrong": ["soep", "vis"] },
+    { "q": "Waar stond de pot met jam?", "right": "kast", "wrong": ["bed", "tas"] }
+  ]
+}

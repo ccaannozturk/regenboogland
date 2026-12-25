@@ -1,0 +1,84 @@
+{
+ "id": "vier-dier",
+ "title": "Het vuur in de hut",
+ "group": 5,
+ "cover": "huis",
+ "pages": [
+  {
+   "t": "Sparky wil een hut van hout in het bos.",
+   "pics": [
+    "eenhoorn",
+    "hout"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "De beer helpt Sparky met een balk.",
+   "pics": [
+    "beer",
+    "hout"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "De slak en de mier doen ook mee.",
+   "pics": [
+    "slak",
+    "mier"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Een wolk staat voor de zon. Het is nat en koel!",
+   "pics": [
+    "wolk",
+    "regen"
+   ],
+   "scene": "lucht"
+  },
+  {
+   "t": "Snel! Kom in de hut van hout!",
+   "pics": [
+    "huis",
+    "eenhoorn",
+    "beer"
+   ],
+   "scene": "bos"
+  },
+  {
+   "t": "Bij het vuur is het heel warm.",
+   "pics": [
+    "vuur",
+    "eenhoorn",
+    "beer"
+   ],
+   "scene": "huis"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Waarmee bouwt Sparky de hut?",
+   "right": "hout",
+   "wrong": [
+    "wol",
+    "ijs"
+   ]
+  },
+  {
+   "q": "Wat komt er voor de zon te staan?",
+   "right": "wolk",
+   "wrong": [
+    "tulp",
+    "klok"
+   ]
+  },
+  {
+   "q": "Wat is lekker warm binnen in de hut?",
+   "right": "vuur",
+   "wrong": [
+    "wolk",
+    "slak"
+   ]
+  }
+ ]
+}

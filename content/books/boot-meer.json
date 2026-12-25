@@ -1,0 +1,18 @@
+{
+  "id": "boot-meer",
+  "title": "De boot op het meer",
+  "group": 2,
+  "cover": "boot",
+  "pages": [
+    { "t": "Mila vaart met de boot op het meer.", "pics": ["meisje", "boot"], "scene": "zee" },
+    { "t": "Een beer staat op een steen in het meer.", "pics": ["beer", "steen"], "scene": "zee" },
+    { "t": "De beer is sip. De boot vaart naar de steen.", "pics": ["beer", "boot"], "scene": "zee" },
+    { "t": "De beer is op de boot.", "pics": ["beer", "boot"], "scene": "zee" },
+    { "t": "Mila eet een peer met de beer op de boot.", "pics": ["meisje", "beer", "peer"], "scene": "zee" }
+  ],
+  "questions": [
+    { "q": "Waarmee vaart Mila op het meer?", "right": "boot", "wrong": ["taart", "tent"] },
+    { "q": "Welk dier staat er sip op een steen?", "right": "beer", "wrong": ["kip", "aap"] },
+    { "q": "Wat eten Mila en de beer samen?", "right": "peer", "wrong": ["roos", "noot"] }
+  ]
+}
