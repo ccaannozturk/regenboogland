@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      only_android:
+        description: "Run only the android and emulator jobs"
+        type: boolean
+        default: false
 
 # Read-only token. Nothing here uses repository secrets; CI signs with a throwaway key.
 permissions:
@@ -22,6 +27,7 @@ env:
 jobs:
   web:
     name: Web (unit tests, build)
+    if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.only_android) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     defaults:
@@ -48,6 +54,7 @@ jobs:
 
   e2e:
     name: E2E (${{ matrix.island }})
+    if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.only_android) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
@@ -101,19 +108,17 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
-          cache: npm
-          cache-dependency-path: web/package-lock.json
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       - name: Build the web app (the APK bundles web/dist)
         id: web
         working-directory: web
         run: |
-          if [ -f package.json ]; then
+          if [ -f package.json ] && [ -f package-lock.json ]; then
             npm ci
             npm run build
             echo "require=true" >> "$GITHUB_OUTPUT"
           else
-            echo "web/package.json is missing: the APK gets the placeholder page"
+            echo "web/package.json or package-lock.json is missing: the APK gets the placeholder page"
             echo "require=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Throwaway signing key

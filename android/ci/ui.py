@@ -16,8 +16,8 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 
-BUTTON_TEXTS = {"install", "update", "installeren", "bijwerken", "ok", "toestaan", "allow"}
-SYSTEM_PACKAGES = ("packageinstaller", "permissioncontroller", "android.settings")
+BUTTON_TEXTS = {"install", "update", "installeren", "bijwerken", "ok", "toestaan", "allow", "got it", "begrepen"}
+SYSTEM_PACKAGES = ("packageinstaller", "permissioncontroller", "android.settings", "systemui")
 
 
 def adb(*args, check=True, binary=False):

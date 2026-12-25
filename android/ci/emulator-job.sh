@@ -15,6 +15,8 @@ shot() { adb exec-out screencap -p > "$ART/$1.png" || true; }
 adb wait-for-device
 until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]; do sleep 2; done
 adb shell input keyevent 82 || true
+# Skip the one-time 'Viewing full screen' tutorial dialog; it would swallow taps and the back key.
+adb shell settings put secure immersive_mode_confirmations confirmed || true
 adb shell wm size "$WM_SIZE"
 adb shell wm density "$WM_DENSITY"
 adb shell wm size | tee "$ART/display.txt"
