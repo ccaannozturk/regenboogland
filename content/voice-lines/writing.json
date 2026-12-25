@@ -1,0 +1,138 @@
+[
+ {
+  "id": "writing.trace.ask1",
+  "text": "Schrijf deze letter."
+ },
+ {
+  "id": "writing.trace.ask2",
+  "text": "Volg de weg van de letter."
+ },
+ {
+  "id": "writing.trace.ask3",
+  "text": "Kun jij deze letter schrijven?"
+ },
+ {
+  "id": "writing.trace.askcap1",
+  "text": "Schrijf de grote letter."
+ },
+ {
+  "id": "writing.trace.askcap2",
+  "text": "Nu de hoofdletter."
+ },
+ {
+  "id": "writing.trace.askcap3",
+  "text": "Kun jij de grote letter schrijven?"
+ },
+ {
+  "id": "writing.trace.look",
+  "text": "Kijk goed, dan schrijf je hem zelf."
+ },
+ {
+  "id": "writing.digits.ask1",
+  "text": "Schrijf dit cijfer."
+ },
+ {
+  "id": "writing.digits.ask2",
+  "text": "Volg de weg van het cijfer."
+ },
+ {
+  "id": "writing.digits.ask3",
+  "text": "Kun jij dit cijfer schrijven?"
+ },
+ {
+  "id": "writing.name.ask1",
+  "text": "Schrijf je naam."
+ },
+ {
+  "id": "writing.name.ask2",
+  "text": "Kun jij je naam schrijven?"
+ },
+ {
+  "id": "writing.name.ask3",
+  "text": "Letter na letter, jouw naam."
+ },
+ {
+  "id": "writing.name.askword1",
+  "text": "Schrijf dit woord."
+ },
+ {
+  "id": "writing.name.askword2",
+  "text": "Letter na letter, dit woord."
+ },
+ {
+  "id": "writing.name.askword3",
+  "text": "Kun jij dit woord schrijven?"
+ },
+ {
+  "id": "writing.paths.ask1",
+  "text": "Help me op weg!"
+ },
+ {
+  "id": "writing.paths.ask2",
+  "text": "Teken de weg voor mij."
+ },
+ {
+  "id": "writing.paths.ask3",
+  "text": "Volg het pad met je vinger."
+ },
+ {
+  "id": "writing.hear.ask1",
+  "text": "Schrijf wat je hoort."
+ },
+ {
+  "id": "writing.hear.ask2",
+  "text": "Welke letter hoor je? Schrijf hem."
+ },
+ {
+  "id": "writing.hear.ask3",
+  "text": "Luister en schrijf."
+ },
+ {
+  "id": "writing.hear.askword1",
+  "text": "Schrijf dit woord."
+ },
+ {
+  "id": "writing.hear.askword2",
+  "text": "Luister goed en schrijf het woord."
+ },
+ {
+  "id": "writing.hear.askword3",
+  "text": "Welk woord hoor je? Schrijf het."
+ },
+ {
+  "id": "writing.build.ask1",
+  "text": "Bouw het woord."
+ },
+ {
+  "id": "writing.build.ask2",
+  "text": "Maak het woord met de letters."
+ },
+ {
+  "id": "writing.build.ask3",
+  "text": "Zet de letters op een rij."
+ },
+ {
+  "id": "writing.colour.ask1",
+  "text": "Kleur de letter die je hoort."
+ },
+ {
+  "id": "writing.colour.ask2",
+  "text": "Welke letter hoor je? Kleur hem."
+ },
+ {
+  "id": "writing.colour.ask3",
+  "text": "Luister en kleur."
+ },
+ {
+  "id": "writing.colour.asknum1",
+  "text": "Kleur het getal dat je hoort."
+ },
+ {
+  "id": "writing.colour.asknum2",
+  "text": "Welk getal hoor je? Kleur het."
+ },
+ {
+  "id": "writing.colour.asknum3",
+  "text": "Luister en kleur het getal."
+ }
+]

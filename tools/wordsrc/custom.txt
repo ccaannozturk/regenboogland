@@ -1,0 +1,6 @@
+tak|de|natuur,planten|@custom|
+mat|de|huis|@custom|alt=deurmat
+dak|het|huis|@custom|
+muur|de|huis|@custom|
+bos|het|natuur,planten|@custom|
+schuur|de|boerderij,plaatsen|@custom|

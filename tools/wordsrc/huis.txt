@@ -1,0 +1,64 @@
+huis|het|huis,plaatsen|House
+deur|de|huis|Door
+raam|het|huis|Window
+bed|het|huis|Bed|irr
+stoel|de|huis|Chair
+bank|de|huis|Couch and lamp|alt=sofa
+lamp|de|huis|Light bulb|alt=licht
+klok|de|huis,tijd|Mantelpiece clock
+wek-ker|de|huis,tijd|Alarm clock
+sleu-tel|de|huis|Key
+slot|het|huis|Locked|alt=dicht
+ha-mer|de|gereedschap|Hammer|irr
+zaag|de|gereedschap|Carpentry saw|irr
+lad-der|de|gereedschap|Ladder
+mag-*neet|de|gereedschap|Magnet
+schroef|de|gereedschap|Nut and bolt
+tand-wiel|het|gereedschap|Gear
+haak|de|gereedschap|Hook
+kaars|de|huis,feest|Candle
+vuur|het|natuur,huis|Fire|alt=vlam
+be-zem|de|huis|Broom|irr
+spie-gel|de|huis|Mirror
+te-le-*vi-sie|de|huis|Television|irr;alt=tv
+ra-di-o|de|huis,muziek|Radio|irr
+te-le-*foon|de|huis|Telephone|irr
+mo-*biel|de|huis|Mobile phone|irr;alt=telefoon
+com-pu-ter|de|huis,school|Desktop computer|irr
+lap-top|de|huis,school|Laptop
+ca-me-ra|de|huis|Camera|irr;alt=fototoestel
+boek|het|school,huis|Closed book
+krant|de|huis|Newspaper
+brief|de|huis,school|Envelope|alt=envelop
+post|de|huis|Postbox|alt=brievenbus
+brie-ven-*bus|de|huis|Closed mailbox with raised flag|alt=post
+pen|de|school|Pen|alt=balpen
+vul-pen|de|school|Fountain pen|alt=pen
+pot-lood|het|school|Pencil|irr
+krijt-je|het|school|Crayon|irr;alt=krijt
+kwast|de|school|Paintbrush|alt=verfkwast
+pa-let|het|school|Artist palette|irr;alt=kleur
+li-ni-*aal|de|school|Straight ruler|irr
+map|de|school|File folder
+schrift|het|school|Notebook with decorative cover
+loep|de|school,gereedschap|Magnifying glass tilted left
+print-er|de|huis,school|Printer
+bat-te-*rij|de|huis,gereedschap|Battery
+stek-ker|de|huis,gereedschap|Electric plug
+prul-len-*bak|de|huis|Wastebasket
+doos|de|huis|Package|alt=pakket
+vat|het|huis|Oil drum|alt=ton
+rol|de|huis|Roll of paper|alt=wc-rol
+bon|de|huis|Receipt
+pin-pas|de|huis|Credit card|alt=creditcard
+munt|de|huis|Coin|alt=geld
+geld|het|huis|Money bag|irr
+eu-ro|de|huis|Euro banknote|alt=bankbiljet
+bank-bil-*jet|het|huis|Euro banknote|alt=euro;irr
+win~kel-*wa-gen|de|huis,voertuigen|Shopping cart|irr
+ka-len-der|de|huis,tijd|Tear-off calendar|irr
+zand-lo-per|de|huis,tijd|Hourglass done|irr
+mi-*nuut|de|tijd|Stopwatch|irr;alt=stopwatch
+uur|het|tijd|Twelve oclock|alt=klok
+uur-werk|het|tijd,huis|Watch|alt=horloge
+kleur|de|school|Artist palette|alt=palet

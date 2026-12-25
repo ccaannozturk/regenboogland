@@ -1,0 +1,70 @@
+jon-gen|de|mensen|Boy|irr
+mei-sje|het|mensen|Girl|irr;alt=meid
+man|de|mensen|Man|alt=meneer
+vrouw|de|mensen|Woman|alt=mevrouw
+ba-by|de|mensen|Baby|irr
+kind|het|mensen|Child|irr
+o-pa|de|mensen|Old man|irr;alt=grootvader
+o-ma|de|mensen|Old woman|irr;alt=grootmoeder
+prins|de|mensen,sprookjes|Prince
+prin-ses|de|mensen,sprookjes|Princess
+ko-ning|de|mensen,sprookjes|Person with crown|irr
+to-ve-*naar|de|mensen,sprookjes|Man mage|irr;alt=tovenares
+en-gel|de|mensen,sprookjes|Baby angel
+spook|het|mensen,sprookjes|Ghost|alt=geest
+ro-bot|de|mensen|Robot|irr
+kerst-man|de|mensen,feest|Santa claus|alt=sinterklaas
+leer-ling|de|school,mensen|Student|alt=kind
+juf|de|beroepen,school|Teacher|alt=meester
+kok|de|beroepen|Cook
+dok-ter|de|beroepen|Health worker|alt=dokter
+a-gent|de|beroepen|Police officer|irr;alt=politie
+brand-weer-man|de|beroepen|Firefighter|irr
+boer|de|beroepen,boerderij|Farmer
+pi-*loot|de|beroepen|Pilot|irr
+as-tro-*naut|de|beroepen,ruimte|Astronaut|irr
+schil-der|de|beroepen|Artist|alt=kunstenaar
+bouw-vak-ker|de|beroepen|Construction worker
+mon-*teur|de|beroepen|Mechanic
+zan-ger|de|beroepen,muziek|Singer|irr
+clown|de|mensen,feest|Clown face|irr
+blij|x|gevoelens|Smiling face with smiling eyes|alt=vrolijk
+boos|x|gevoelens|Angry face
+ver-*drie-tig|x|gevoelens|Crying face|irr;alt=bedroefd
+bang|x|gevoelens|Fearful face|alt=angstig
+moe|x|gevoelens|Sleepy face|alt=slaperig
+ziek|x|gevoelens|Face with thermometer
+lief|x|gevoelens|Smiling face with halo|alt=aardig
+gek|x|gevoelens|Zany face
+vies|x|gevoelens|Nauseated face|alt=smerig
+lek-ker|x|gevoelens,eten|Face savoring food
+heet|x|gevoelens,weer|Hot face|alt=warm
+koud|x|gevoelens,weer|Cold face|irr;alt=ijskoud
+jam-mer|x|gevoelens|Disappointed face|alt=teleurgesteld
+stil|x|gevoelens|Shushing face|alt=zachtjes
+stoer|x|gevoelens|Smiling face with sunglasses|alt=cool
+la-chen|x|acties,gevoelens|Face with tears of joy|irr;alt=lol
+hui-len|x|acties,gevoelens|Loudly crying face|alt=janken
+sla-pen|x|acties|Sleeping face|irr;alt=slaap
+den~ken|x|acties|Thinking face
+nie-zen|x|acties|Sneezing face
+lo-pen|x|acties|Person walking|irr;alt=wandelen
+ren-nen|x|acties|Person running|alt=hollen
+zwem-men|x|acties|Person swimming
+fiet-sen|x|acties|Person biking
+dan-sen|x|acties|Woman dancing
+klim-men|x|acties|Person climbing
+le-zen|x|acties,school|Open book|irr
+schrij-ven|x|acties,school|Writing hand
+kij-ken|x|acties|Eyes|alt=ogen
+bel-len|x|acties|Telephone receiver
+zwaai-en|x|acties|Waving hand|irr;alt=gedag
+klap-pen|x|acties|Clapping hands|alt=applaus
+knuf-fe-len|x|acties|People hugging|alt=omhelzen
+vis-sen|x|acties|Fishing pole|alt=hengelen
+jui-chen|x|acties|Raising hands|alt=hoera
+til-len|x|acties|Person lifting weights|alt=heffen
+tur-nen|x|acties,sport|Person cartwheeling
+staan|x|acties|Person standing
+sur-fen|x|acties,sport|Person surfing
+jon-gle-ren|x|acties|Person juggling|irr

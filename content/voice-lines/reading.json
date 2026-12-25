@@ -1,0 +1,826 @@
+[
+ {
+  "id": "reading.rhyme.intro",
+  "text": "Rijmwoorden klinken aan het eind hetzelfde."
+ },
+ {
+  "id": "reading.rhyme.ask1",
+  "text": "Wat rijmt er op"
+ },
+ {
+  "id": "reading.rhyme.ask2",
+  "text": "Zoek wat rijmt op"
+ },
+ {
+  "id": "reading.rhyme.ask3",
+  "text": "Welk plaatje rijmt op"
+ },
+ {
+  "id": "reading.rhyme.yn1",
+  "text": "Luister. Rijmen deze twee woorden?"
+ },
+ {
+  "id": "reading.rhyme.yn2",
+  "text": "Klinken deze woorden aan het eind hetzelfde?"
+ },
+ {
+  "id": "reading.rhyme.yn3",
+  "text": "Rijmt het? Luister maar."
+ },
+ {
+  "id": "reading.rhyme.pairs1",
+  "text": "Zoek twee plaatjes die rijmen."
+ },
+ {
+  "id": "reading.rhyme.pairs2",
+  "text": "Welke twee horen bij elkaar? Ze rijmen."
+ },
+ {
+  "id": "reading.rhyme.pairs3",
+  "text": "Vind de rijmparen."
+ },
+ {
+  "id": "reading.rhyme.chain1",
+  "text": "Zoek er drie die rijmen op"
+ },
+ {
+  "id": "reading.rhyme.chain2",
+  "text": "Maak een ketting. Wat rijmt op"
+ },
+ {
+  "id": "reading.rhyme.chain3",
+  "text": "Drie plaatjes rijmen op"
+ },
+ {
+  "id": "reading.clap.intro",
+  "text": "Klap elk stukje van het woord."
+ },
+ {
+  "id": "reading.clap.ask1",
+  "text": "Klap het woord in stukjes."
+ },
+ {
+  "id": "reading.clap.ask2",
+  "text": "Trommel het woord stukje voor stukje."
+ },
+ {
+  "id": "reading.clap.ask3",
+  "text": "Klap mee met dit woord."
+ },
+ {
+  "id": "reading.clap.count1",
+  "text": "Hoeveel klappen heeft dit woord?"
+ },
+ {
+  "id": "reading.clap.count2",
+  "text": "Tel de stukjes van het woord."
+ },
+ {
+  "id": "reading.clap.count3",
+  "text": "Hoeveel stukjes hoor je?"
+ },
+ {
+  "id": "reading.firstlast.intro",
+  "text": "Hoor je de eerste of de laatste klank?"
+ },
+ {
+  "id": "reading.firstlast.first1",
+  "text": "Welk plaatje begint met deze klank?"
+ },
+ {
+  "id": "reading.firstlast.first2",
+  "text": "Zoek het plaatje dat zo begint."
+ },
+ {
+  "id": "reading.firstlast.first3",
+  "text": "Wie begint met dit geluid?"
+ },
+ {
+  "id": "reading.firstlast.last1",
+  "text": "Welk plaatje eindigt op deze klank?"
+ },
+ {
+  "id": "reading.firstlast.last2",
+  "text": "Zoek het plaatje dat zo eindigt."
+ },
+ {
+  "id": "reading.firstlast.last3",
+  "text": "Wie eindigt met dit geluid?"
+ },
+ {
+  "id": "reading.firstlast.samefirst1",
+  "text": "Welk woord begint net zo als"
+ },
+ {
+  "id": "reading.firstlast.samefirst2",
+  "text": "Wie begint hetzelfde als"
+ },
+ {
+  "id": "reading.firstlast.samefirst3",
+  "text": "Zoek het plaatje dat begint als"
+ },
+ {
+  "id": "reading.firstlast.samelast1",
+  "text": "Welk woord eindigt net zo als"
+ },
+ {
+  "id": "reading.firstlast.samelast2",
+  "text": "Wie eindigt hetzelfde als"
+ },
+ {
+  "id": "reading.firstlast.samelast3",
+  "text": "Zoek het plaatje dat eindigt als"
+ },
+ {
+  "id": "reading.firstlast.letterfirst1",
+  "text": "Met welke letter begint dit woord?"
+ },
+ {
+  "id": "reading.firstlast.letterfirst2",
+  "text": "Welke letter hoor je vooraan?"
+ },
+ {
+  "id": "reading.firstlast.letterlast1",
+  "text": "Met welke letter eindigt dit woord?"
+ },
+ {
+  "id": "reading.firstlast.letterlast2",
+  "text": "Welke letter hoor je achteraan?"
+ },
+ {
+  "id": "reading.robot.intro",
+  "text": "De robot praat in losse klanken. Luister goed."
+ },
+ {
+  "id": "reading.robot.ask1",
+  "text": "Welk plaatje bedoelt de robot?"
+ },
+ {
+  "id": "reading.robot.ask2",
+  "text": "Plak de klanken aan elkaar. Welk plaatje?"
+ },
+ {
+  "id": "reading.robot.ask3",
+  "text": "Wat zegt de robot?"
+ },
+ {
+  "id": "reading.robot.count1",
+  "text": "Hoeveel klanken hoor je in dit woord?"
+ },
+ {
+  "id": "reading.robot.count2",
+  "text": "Tel de klanken van het woord."
+ },
+ {
+  "id": "reading.robot.count3",
+  "text": "Hoeveel klanken zitten erin?"
+ },
+ {
+  "id": "reading.blend.intro",
+  "text": "Schuif langs de letters en luister."
+ },
+ {
+  "id": "reading.blend.ask1",
+  "text": "Schuif langs de letters."
+ },
+ {
+  "id": "reading.blend.ask2",
+  "text": "Tik de letters aan, een voor een."
+ },
+ {
+  "id": "reading.blend.ask3",
+  "text": "Zeg elke klank en plak ze aan elkaar."
+ },
+ {
+  "id": "reading.blend.which1",
+  "text": "Welk plaatje hoort erbij?"
+ },
+ {
+  "id": "reading.blend.which2",
+  "text": "Welk plaatje is dat?"
+ },
+ {
+  "id": "reading.blend.which3",
+  "text": "Wijs het plaatje aan."
+ },
+ {
+  "id": "reading.wordpic.intro",
+  "text": "Lees het woord en kies het plaatje."
+ },
+ {
+  "id": "reading.wordpic.ask1",
+  "text": "Lees het woord. Welk plaatje past?"
+ },
+ {
+  "id": "reading.wordpic.ask2",
+  "text": "Wat staat hier? Kies het plaatje."
+ },
+ {
+  "id": "reading.wordpic.ask3",
+  "text": "Lees maar en wijs het aan."
+ },
+ {
+  "id": "reading.wordpic.pic1",
+  "text": "Welk woord hoort bij dit plaatje?"
+ },
+ {
+  "id": "reading.wordpic.pic2",
+  "text": "Kies het goede woord."
+ },
+ {
+  "id": "reading.wordpic.pic3",
+  "text": "Welk woord past bij het plaatje?"
+ },
+ {
+  "id": "reading.missing.intro",
+  "text": "Welke letter ontbreekt er in het woord?"
+ },
+ {
+  "id": "reading.missing.ask1",
+  "text": "Welke letter mist er?"
+ },
+ {
+  "id": "reading.missing.ask2",
+  "text": "Maak het woord af."
+ },
+ {
+  "id": "reading.missing.ask3",
+  "text": "Welke letter hoort hier?"
+ },
+ {
+  "id": "reading.ladder.intro",
+  "text": "Verander steeds één letter en klim omhoog."
+ },
+ {
+  "id": "reading.ladder.ask1",
+  "text": "Verander één letter. Luister maar."
+ },
+ {
+  "id": "reading.ladder.ask2",
+  "text": "Welke letter maakt het nieuwe woord?"
+ },
+ {
+  "id": "reading.ladder.ask3",
+  "text": "Het nieuwe woord klinkt zo."
+ },
+ {
+  "id": "reading.flash.intro",
+  "text": "Vang de wolk met het juiste woord."
+ },
+ {
+  "id": "reading.flash.ask1",
+  "text": "Vang het woord"
+ },
+ {
+  "id": "reading.flash.ask2",
+  "text": "Tik de wolk met het woord"
+ },
+ {
+  "id": "reading.flash.ask3",
+  "text": "Zoek het woord"
+ },
+ {
+  "id": "reading.sentence.intro",
+  "text": "Lees de zin en kies het plaatje."
+ },
+ {
+  "id": "reading.sentence.ask1",
+  "text": "Lees de zin. Welk plaatje past?"
+ },
+ {
+  "id": "reading.sentence.ask2",
+  "text": "Wat staat er? Kies het plaatje."
+ },
+ {
+  "id": "reading.sentence.ask3",
+  "text": "Lees maar en wijs het aan."
+ },
+ {
+  "id": "reading.sentence.order1",
+  "text": "Zet de woorden in de goede volgorde."
+ },
+ {
+  "id": "reading.sentence.order2",
+  "text": "Maak er een zin van."
+ },
+ {
+  "id": "reading.sentence.order3",
+  "text": "Tik de woorden in de goede volgorde."
+ },
+ {
+  "id": "reading.library.pick",
+  "text": "Kies een boek om te lezen."
+ },
+ {
+  "id": "reading.q.bal-doel.1a",
+  "text": "Waarmee speelt"
+ },
+ {
+  "id": "reading.q.bal-doel.1b",
+  "text": "in de wei?"
+ },
+ {
+  "id": "reading.q.bal-doel.2",
+  "text": "Welk dier duwt de bal terug?"
+ },
+ {
+  "id": "reading.q.beer-taart.1",
+  "text": "Wat maakte de beer?"
+ },
+ {
+  "id": "reading.q.beer-taart.2",
+  "text": "Wie pakte er stiekem een kers?"
+ },
+ {
+  "id": "reading.q.beer-taart.3",
+  "text": "Welk fruit aten ze samen op?"
+ },
+ {
+  "id": "reading.q.bij-roos.1a",
+  "text": "Wat eet"
+ },
+ {
+  "id": "reading.q.bij-roos.1b",
+  "text": "in het perk?"
+ },
+ {
+  "id": "reading.q.bij-roos.2",
+  "text": "Welk beestje zoemt naar het ijs toe?"
+ },
+ {
+  "id": "reading.q.bij-roos.3a",
+  "text": "Wat zet"
+ },
+ {
+  "id": "reading.q.bij-roos.3b",
+  "text": "bij de roos neer voor de bij?"
+ },
+ {
+  "id": "reading.q.bloem-tulp.1a",
+  "text": "Waar zet"
+ },
+ {
+  "id": "reading.q.bloem-tulp.1b",
+  "text": "de tulp in?"
+ },
+ {
+  "id": "reading.q.bloem-tulp.2",
+  "text": "Welk dier stak zijn neus uit de grond?"
+ },
+ {
+  "id": "reading.q.boer-soep.1",
+  "text": "Wat maakt de boer klaar?"
+ },
+ {
+  "id": "reading.q.boer-soep.2",
+  "text": "Wie eet de taart van de boer op?"
+ },
+ {
+  "id": "reading.q.boot-meer.1a",
+  "text": "Waarmee vaart"
+ },
+ {
+  "id": "reading.q.boot-meer.1b",
+  "text": "op het meer?"
+ },
+ {
+  "id": "reading.q.boot-meer.2",
+  "text": "Welk dier staat er sip op een steen?"
+ },
+ {
+  "id": "reading.q.boot-meer.3a",
+  "text": "Wat eten"
+ },
+ {
+  "id": "reading.q.boot-meer.3b",
+  "text": "en de beer samen?"
+ },
+ {
+  "id": "reading.q.bus-park.1a",
+  "text": "Waarmee gaan opa en"
+ },
+ {
+  "id": "reading.q.bus-park.1b",
+  "text": "naar het park?"
+ },
+ {
+  "id": "reading.q.bus-park.2",
+  "text": "Welk dier keek in de tas?"
+ },
+ {
+  "id": "reading.q.bus-park.3",
+  "text": "Wat at opa op in het park?"
+ },
+ {
+  "id": "reading.q.duif-ei.1",
+  "text": "Van welke vogel was het ei?"
+ },
+ {
+  "id": "reading.q.duif-ei.2",
+  "text": "Wie vond het ei in het gras terug?"
+ },
+ {
+  "id": "reading.q.feest-taart.1",
+  "text": "Wat hing er overal in de kamer?"
+ },
+ {
+  "id": "reading.q.feest-taart.2",
+  "text": "Waar speelde opa een liedje op?"
+ },
+ {
+  "id": "reading.q.feest-taart.3a",
+  "text": "Wat bracht Sparky mee voor"
+ },
+ {
+  "id": "reading.q.feest-taart.3b",
+  "text": "?"
+ },
+ {
+  "id": "reading.q.fiets-trein.1a",
+  "text": "Waarop gaan oma en"
+ },
+ {
+  "id": "reading.q.fiets-trein.1b",
+  "text": "naar de trein?"
+ },
+ {
+  "id": "reading.q.fiets-trein.2",
+  "text": "Welk dier stond er op de brug?"
+ },
+ {
+  "id": "reading.q.fluit-feest.1a",
+  "text": "Op welk instrument speelde"
+ },
+ {
+  "id": "reading.q.fluit-feest.1b",
+  "text": "?"
+ },
+ {
+  "id": "reading.q.fluit-feest.2",
+  "text": "Wat landde er op haar neus?"
+ },
+ {
+  "id": "reading.q.hert-bos.1",
+  "text": "Wat was het hert kwijt?"
+ },
+ {
+  "id": "reading.q.hert-bos.2",
+  "text": "Wie vond de kers bij het hek?"
+ },
+ {
+  "id": "reading.q.hond-strand.1",
+  "text": "Waar graaft de hond in?"
+ },
+ {
+  "id": "reading.q.hond-strand.2",
+  "text": "Wat vindt de hond dat blinkt?"
+ },
+ {
+  "id": "reading.q.hond-strand.3a",
+  "text": "Waarmee droogt"
+ },
+ {
+  "id": "reading.q.hond-strand.3b",
+  "text": "de hond af?"
+ },
+ {
+  "id": "reading.q.kat-boom.1",
+  "text": "Waarom klom de kat in de boom?"
+ },
+ {
+  "id": "reading.q.kat-boom.2",
+  "text": "Wat hield mama omhoog om de kat te lokken?"
+ },
+ {
+  "id": "reading.q.kat-boom.3",
+  "text": "Waar zat de kat hoog in vast?"
+ },
+ {
+  "id": "reading.q.kat-op-dak.1",
+  "text": "Waar zat de kat op?"
+ },
+ {
+  "id": "reading.q.kat-op-dak.2",
+  "text": "Wat zette papa bij het dak?"
+ },
+ {
+  "id": "reading.q.kip-perk.1a",
+  "text": "Welk dier was"
+ },
+ {
+  "id": "reading.q.kip-perk.1b",
+  "text": "kwijt?"
+ },
+ {
+  "id": "reading.q.kip-perk.2",
+  "text": "Wie vond de kip in het perk?"
+ },
+ {
+  "id": "reading.q.klok-uur.1",
+  "text": "Wat was er stuk in de kamer?"
+ },
+ {
+  "id": "reading.q.klok-uur.2",
+  "text": "Wat zat er klem in de klok?"
+ },
+ {
+  "id": "reading.q.maan-raket.1a",
+  "text": "Waarmee vlogen"
+ },
+ {
+  "id": "reading.q.maan-raket.1b",
+  "text": "en Sparky naar de maan?"
+ },
+ {
+  "id": "reading.q.maan-raket.2",
+  "text": "Welk dier woont er op de maan in dit verhaal?"
+ },
+ {
+  "id": "reading.q.maan-raket.3a",
+  "text": "Wat gaf"
+ },
+ {
+  "id": "reading.q.maan-raket.3b",
+  "text": "aan het konijn?"
+ },
+ {
+  "id": "reading.q.mama-pan.1",
+  "text": "Wat bakt mama in de pan?"
+ },
+ {
+  "id": "reading.q.mama-pan.2",
+  "text": "Waar stond de pot met jam?"
+ },
+ {
+  "id": "reading.q.melk-poes.1",
+  "text": "Wat wilde de poes drinken?"
+ },
+ {
+  "id": "reading.q.melk-poes.2",
+  "text": "Waar stond de mok op?"
+ },
+ {
+  "id": "reading.q.muis-huis.1",
+  "text": "Welk dier liep er door het huis?"
+ },
+ {
+  "id": "reading.q.muis-huis.2",
+  "text": "Wat rook de muis in de keuken?"
+ },
+ {
+  "id": "reading.q.muur-slak.1",
+  "text": "Welk dier wil naar de tulp toe?"
+ },
+ {
+  "id": "reading.q.muur-slak.2",
+  "text": "Welke bloem staat boven op de muur?"
+ },
+ {
+  "id": "reading.q.muur-slak.3",
+  "text": "Welk dier wijst de slak een tak aan?"
+ },
+ {
+  "id": "reading.q.nest-boom.1",
+  "text": "Waar maakt de kip een nest?"
+ },
+ {
+  "id": "reading.q.nest-boom.2",
+  "text": "Wat lag er in het nest?"
+ },
+ {
+  "id": "reading.q.nest-boom.3",
+  "text": "Wie nam de steen mee?"
+ },
+ {
+  "id": "reading.q.oma-muts.1",
+  "text": "Wat was oma kwijt?"
+ },
+ {
+  "id": "reading.q.oma-muts.2",
+  "text": "Welk dier zat op de muts?"
+ },
+ {
+  "id": "reading.q.opa-tas.1",
+  "text": "Van wie is de zware tas?"
+ },
+ {
+  "id": "reading.q.opa-tas.2",
+  "text": "Wat was opa kwijt?"
+ },
+ {
+  "id": "reading.q.opa-tas.3",
+  "text": "Wat zat er samen met de pet in de tas?"
+ },
+ {
+  "id": "reading.q.paard-land.1",
+  "text": "Welk dier liep weg uit de schuur?"
+ },
+ {
+  "id": "reading.q.paard-land.2",
+  "text": "Waar at het paard een peer uit?"
+ },
+ {
+  "id": "reading.q.pauw-tuin.1",
+  "text": "Welke vogel liep in de tuin van oma?"
+ },
+ {
+  "id": "reading.q.pauw-tuin.2a",
+  "text": "Wat vond"
+ },
+ {
+  "id": "reading.q.pauw-tuin.2b",
+  "text": "in het gras?"
+ },
+ {
+  "id": "reading.q.poes-koek.1",
+  "text": "Welk dier at de koek op?"
+ },
+ {
+  "id": "reading.q.poes-koek.2a",
+  "text": "Waar zat de poes toen"
+ },
+ {
+  "id": "reading.q.poes-koek.2b",
+  "text": "haar vond?"
+ },
+ {
+  "id": "reading.q.pop-hut.1",
+  "text": "Wat zat er in de hut, naast de rat?"
+ },
+ {
+  "id": "reading.q.pop-hut.2",
+  "text": "Welk dier zat met de pop in de hut?"
+ },
+ {
+  "id": "reading.q.reus-neus.1",
+  "text": "Wat zocht de reus in het bos?"
+ },
+ {
+  "id": "reading.q.reus-neus.2",
+  "text": "Wat zette de reus blij op zijn hoofd?"
+ },
+ {
+  "id": "reading.q.roos-vaas.1",
+  "text": "Welk dier nam de roos mee?"
+ },
+ {
+  "id": "reading.q.roos-vaas.2a",
+  "text": "Wat gaf"
+ },
+ {
+  "id": "reading.q.roos-vaas.2b",
+  "text": "aan de aap?"
+ },
+ {
+  "id": "reading.q.roos-vaas.3a",
+  "text": "Waar zet"
+ },
+ {
+  "id": "reading.q.roos-vaas.3b",
+  "text": "de roos in?"
+ },
+ {
+  "id": "reading.q.schip-nacht.1a",
+  "text": "Waarmee vaart"
+ },
+ {
+  "id": "reading.q.schip-nacht.1b",
+  "text": "over de zee?"
+ },
+ {
+  "id": "reading.q.schip-nacht.2",
+  "text": "Wat geeft licht en wijst de weg naar het strand?"
+ },
+ {
+  "id": "reading.q.schip-nacht.3",
+  "text": "Wat houdt Sparky op het strand in zijn hand?"
+ },
+ {
+  "id": "reading.q.school-ring.1a",
+  "text": "Van wie was de ring die"
+ },
+ {
+  "id": "reading.q.school-ring.1b",
+  "text": "meenam naar school?"
+ },
+ {
+  "id": "reading.q.school-ring.2",
+  "text": "Waarmee zochten de kinderen in het zand?"
+ },
+ {
+  "id": "reading.q.school-ring.3a",
+  "text": "Waar stopte"
+ },
+ {
+  "id": "reading.q.school-ring.3b",
+  "text": "de ring weer veilig in?"
+ },
+ {
+  "id": "reading.q.sneeuw-dag.1",
+  "text": "Wat kreeg de sneeuwpop als neus?"
+ },
+ {
+  "id": "reading.q.sneeuw-dag.2",
+  "text": "Wie bracht de weggewaaide muts terug?"
+ },
+ {
+  "id": "reading.q.sneeuw-dag.3a",
+  "text": "Welk dier deed"
+ },
+ {
+  "id": "reading.q.sneeuw-dag.3b",
+  "text": "na in de sneeuw?"
+ },
+ {
+  "id": "reading.q.sok-weg.1a",
+  "text": "Wat was"
+ },
+ {
+  "id": "reading.q.sok-weg.1b",
+  "text": "kwijt?"
+ },
+ {
+  "id": "reading.q.sok-weg.2",
+  "text": "Wie zat er op de sok?"
+ },
+ {
+  "id": "reading.q.sparky-boek.1",
+  "text": "Wat was Sparky kwijt?"
+ },
+ {
+  "id": "reading.q.sparky-boek.2",
+  "text": "Waar vond Sparky het boek?"
+ },
+ {
+  "id": "reading.q.vier-dier.1",
+  "text": "Waarmee bouwt Sparky de hut?"
+ },
+ {
+  "id": "reading.q.vier-dier.2",
+  "text": "Wat komt er voor de zon te staan?"
+ },
+ {
+  "id": "reading.q.vier-dier.3",
+  "text": "Wat is lekker warm binnen in de hut?"
+ },
+ {
+  "id": "reading.q.vis-vaas.1a",
+  "text": "Welk dier was"
+ },
+ {
+  "id": "reading.q.vis-vaas.1b",
+  "text": "kwijt?"
+ },
+ {
+  "id": "reading.q.vis-vaas.2",
+  "text": "Waar zat de vis in?"
+ },
+ {
+  "id": "reading.q.wolf-berg.1",
+  "text": "Welk dier huilde naar de maan?"
+ },
+ {
+  "id": "reading.q.wolf-berg.2",
+  "text": "Wat hoorde de wolf uit het dal komen?"
+ },
+ {
+  "id": "reading.q.zand-schaap.1",
+  "text": "Welk dier werd nat in de regen?"
+ },
+ {
+  "id": "reading.q.zand-schaap.2a",
+  "text": "Waarmee lokte"
+ },
+ {
+  "id": "reading.q.zand-schaap.2b",
+  "text": "het schaap naar binnen?"
+ },
+ {
+  "id": "reading.q.zee-boot.1a",
+  "text": "Waarmee varen"
+ },
+ {
+  "id": "reading.q.zee-boot.1b",
+  "text": "en Sparky?"
+ },
+ {
+  "id": "reading.q.zee-boot.2",
+  "text": "Wat viel er in de zee?"
+ },
+ {
+  "id": "reading.q.zee-boot.3a",
+  "text": "Wat eet"
+ },
+ {
+  "id": "reading.q.zee-boot.3b",
+  "text": "als ze weer bij de dijk zijn?"
+ },
+ {
+  "id": "reading.q.zon-bos.1",
+  "text": "Wie kwam Sparky tegen in het bos?"
+ },
+ {
+  "id": "reading.q.zon-bos.2",
+  "text": "Wat aten Sparky en de vos?"
+ }
+]

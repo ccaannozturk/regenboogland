@@ -1,0 +1,64 @@
+zon|de|weer,natuur,ruimte|Sun|alt=dag
+maan|de|natuur,ruimte|Crescent moon
+ster|de|natuur,ruimte,vormen|Star
+wolk|de|weer,natuur|Cloud
+re-gen|de|weer|Cloud with rain
+sneeuw|de|weer,natuur|Cloud with snow
+sneeuw-pop|de|weer,feest|Snowman|alt=sneeuwman
+sneeuw-vlok|de|weer,natuur|Snowflake
+blik-sem|de|weer|Cloud with lightning
+wind|de|weer|Wind face|irr
+re-gen-boog|de|weer,natuur|Rainbow|irr
+vul-kaan|de|natuur|Volcano
+berg|de|natuur|Mountain|irr;alt=heuvel
+heu-vel|de|natuur|Mountain|alt=berg
+woes-tijn|de|natuur|Desert
+ei-land|het|natuur,plaatsen|Desert island|irr
+strand|het|natuur,plaatsen|Beach with umbrella|irr
+zee|de|natuur,zee|Water wave|alt=water
+boom|de|natuur,planten|Deciduous tree|alt=eik
+eik|de|natuur,planten|Deciduous tree|alt=boom
+den|de|natuur,planten|Evergreen tree|alt=dennenboom
+kerst-boom|de|feest,planten|Christmas tree|alt=den
+palm-boom|de|natuur,planten|Palm tree|alt=palm
+cac-tus|de|natuur,planten|Cactus|irr
+tulp|de|planten,natuur|Tulip|alt=bloem
+roos|de|planten,natuur|Rose|alt=bloem
+zon-ne-*bloem|de|planten,natuur|Sunflower|alt=bloem
+bloem|de|planten,natuur|Blossom|alt=bloesem
+bloe-sem|de|planten,natuur|Cherry blossom|alt=bloem
+boe-*ket|het|planten|Bouquet|alt=bloemen
+kla-ver|de|planten,natuur|Four leaf clover|irr
+blad|het|planten,natuur|Fallen leaf|irr
+plant|de|planten|Potted plant
+plant-je|het|planten|Seedling|irr;alt=zaadje
+steen|de|natuur|Rock|alt=rots
+hout|het|natuur|Wood|alt=boomstam
+bak-steen|de|natuur,gereedschap|Brick|alt=steen
+ko-*meet|de|ruimte|Comet|irr
+pla-*neet|de|ruimte|Ringed planet|irr
+aar-de|de|ruimte,natuur|Globe showing europe-africa|alt=wereld
+melk-weg|de|ruimte|Milky way
+nacht|de|tijd,natuur|Night with stars|alt=donker
+dag|de|tijd,natuur|Sun with face|alt=zon
+och-tend|de|tijd|Sunrise|alt=morgen
+a-vond|de|tijd|Sunset|irr
+zo-mer|de|tijd,weer|Beach with umbrella|alt=strand;irr
+win-ter|de|tijd,weer|Snowman|alt=sneeuwpop
+len-te|de|tijd,weer|Tulip|alt=tulp
+herfst|de|tijd,weer|Fallen leaf|alt=blad
+tuin|de|natuur,plaatsen|House with garden|alt=huis
+dorp|het|plaatsen|Houses|alt=huizen
+stad|de|plaatsen|Cityscape|irr
+fon-*tein|de|plaatsen|Fountain
+kerk|de|plaatsen|Church
+school|de|plaatsen,school|School
+zie-ken-huis|het|plaatsen|Hospital
+win~kel|de|plaatsen|Convenience store|irr
+ho-tel|het|plaatsen|Hotel|irr
+ka-*steel|het|plaatsen,sprookjes|Castle
+fa-*briek|de|plaatsen|Factory|irr
+ge-*bouw|het|plaatsen|Office building|irr
+lift|de|plaatsen|Elevator
+hut|de|plaatsen,natuur|Hut
+tent|de|plaatsen,natuur|Tent

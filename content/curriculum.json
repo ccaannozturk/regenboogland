@@ -1,0 +1,17 @@
+{
+  "groups": [
+    { "id": 0, "name": "Start", "graphemes": ["i", "k", "m", "s"] },
+    { "id": 1, "name": "Groep 1", "graphemes": ["p", "aa", "r", "e", "v"] },
+    { "id": 2, "name": "Groep 2", "graphemes": ["n", "t", "ee", "b", "oo"] },
+    { "id": 3, "name": "Groep 3", "graphemes": ["d", "oe", "z", "ij", "h"] },
+    { "id": 4, "name": "Groep 4", "graphemes": ["w", "o", "a", "u", "j"] },
+    { "id": 5, "name": "Groep 5", "graphemes": ["eu", "ie", "l", "ou", "uu"] },
+    { "id": 6, "name": "Groep 6", "graphemes": ["g", "au", "ui", "f", "ei"] },
+    { "id": 7, "name": "Groep 7", "graphemes": ["ch", "ng", "nk", "sch"] },
+    { "id": 8, "name": "Groep 8", "graphemes": ["c", "q", "x", "y"] }
+  ],
+  "openShare": 0.8,
+  "openBox": 3,
+  "sight": ["de", "het", "een", "en", "is", "ik", "in", "op", "van", "zij", "hij", "wij", "je"],
+  "lookAlike": [["b", "d"], ["p", "q"], ["m", "n"], ["u", "n"], ["a", "e"], ["o", "e"], ["i", "j"], ["t", "f"], ["h", "n"], ["l", "i"], ["v", "w"], ["s", "z"], ["k", "h"], ["g", "q"], ["r", "n"], ["c", "e"], ["ie", "ei"], ["ij", "ji"], ["ou", "uo"], ["au", "ua"]]
+}

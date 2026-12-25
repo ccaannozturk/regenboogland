@@ -1,0 +1,4 @@
+[
+  {"what": "Pictures", "name": "Microsoft Fluent Emoji (3D)", "author": "Microsoft", "licence": "MIT", "url": "https://github.com/microsoft/fluentui-emoji", "note": "Converted to 256 px WebP. A few pictures (tak, mat, dak, muur, bos, schuur) are drawn for this project from the same style."},
+  {"what": "Dutch spelling check", "name": "OpenTaal word list", "author": "OpenTaal", "licence": "BSD 2-Clause / CC BY 3.0", "url": "https://github.com/OpenTaal/opentaal-wordlist", "note": "Used only to check spelling during development; not shipped."}
+]

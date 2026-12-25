@@ -1,0 +1,866 @@
+[
+{
+"w": "kip",
+"g": [
+"k",
+"i",
+"p"
+],
+"syl": [
+"kip"
+],
+"pic": "kip",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 1,
+"rhyme": "ip"
+},
+{
+"w": "kim",
+"g": [
+"k",
+"i",
+"m"
+],
+"syl": [
+"kim"
+],
+"pic": "kim",
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 0,
+"rhyme": "im"
+},
+{
+"w": "mik",
+"g": [
+"m",
+"i",
+"k"
+],
+"syl": [
+"mik"
+],
+"pic": "mik",
+"art": "de",
+"theme": [
+"spel"
+],
+"group": 0,
+"rhyme": "ik"
+},
+{
+"w": "sik",
+"g": [
+"s",
+"i",
+"k"
+],
+"syl": [
+"sik"
+],
+"pic": "sik",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 0,
+"rhyme": "ik"
+},
+{
+"w": "mis",
+"g": [
+"m",
+"i",
+"s"
+],
+"syl": [
+"mis"
+],
+"pic": "mis",
+"art": "de",
+"theme": [
+"spel"
+],
+"group": 0,
+"rhyme": "is"
+},
+{
+"w": "kist",
+"g": [
+"k",
+"i",
+"s",
+"t"
+],
+"syl": [
+"kist"
+],
+"pic": "kist",
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 2,
+"rhyme": "ist"
+},
+{
+"w": "sap",
+"g": [
+"s",
+"a",
+"p"
+],
+"syl": [
+"sap"
+],
+"pic": "sap",
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "ap"
+},
+{
+"w": "pit",
+"g": [
+"p",
+"i",
+"t"
+],
+"syl": [
+"pit"
+],
+"pic": "pit",
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 2,
+"rhyme": "it"
+},
+{
+"w": "maan",
+"g": [
+"m",
+"aa",
+"n"
+],
+"syl": [
+"maan"
+],
+"pic": "maan",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 2,
+"rhyme": "aan"
+},
+{
+"w": "kaas",
+"g": [
+"k",
+"aa",
+"s"
+],
+"syl": [
+"kaas"
+],
+"pic": "kaas",
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 1,
+"rhyme": "aas"
+},
+{
+"w": "paas",
+"g": [
+"p",
+"aa",
+"s"
+],
+"syl": [
+"paas"
+],
+"pic": "paas",
+"art": null,
+"theme": [
+"feest"
+],
+"group": 1,
+"rhyme": "aas"
+},
+{
+"w": "raam",
+"g": [
+"r",
+"aa",
+"m"
+],
+"syl": [
+"raam"
+],
+"pic": "raam",
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 1,
+"rhyme": "aam"
+},
+{
+"w": "vis",
+"g": [
+"v",
+"i",
+"s"
+],
+"syl": [
+"vis"
+],
+"pic": "vis",
+"art": "de",
+"theme": [
+"dieren",
+"eten"
+],
+"group": 1,
+"rhyme": "is"
+},
+{
+"w": "pen",
+"g": [
+"p",
+"e",
+"n"
+],
+"syl": [
+"pen"
+],
+"pic": "pen",
+"art": "de",
+"theme": [
+"school"
+],
+"group": 2,
+"rhyme": "en"
+},
+{
+"w": "rok",
+"g": [
+"r",
+"o",
+"k"
+],
+"syl": [
+"rok"
+],
+"pic": "rok",
+"art": "de",
+"theme": [
+"kleren"
+],
+"group": 4,
+"rhyme": "ok"
+},
+{
+"w": "mes",
+"g": [
+"m",
+"e",
+"s"
+],
+"syl": [
+"mes"
+],
+"pic": "mes",
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 1,
+"rhyme": "es"
+},
+{
+"w": "roos",
+"g": [
+"r",
+"oo",
+"s"
+],
+"syl": [
+"roos"
+],
+"pic": "roos",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 2,
+"rhyme": "oos"
+},
+{
+"w": "boom",
+"g": [
+"b",
+"oo",
+"m"
+],
+"syl": [
+"boom"
+],
+"pic": "boom",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 2,
+"rhyme": "oom"
+},
+{
+"w": "bal",
+"g": [
+"b",
+"a",
+"l"
+],
+"syl": [
+"bal"
+],
+"pic": "bal",
+"art": "de",
+"theme": [
+"spel"
+],
+"group": 5,
+"rhyme": "al"
+},
+{
+"w": "bed",
+"g": [
+"b",
+"e",
+"d"
+],
+"syl": [
+"bed"
+],
+"pic": "bed",
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 3,
+"rhyme": "ed"
+},
+{
+"w": "boek",
+"g": [
+"b",
+"oe",
+"k"
+],
+"syl": [
+"boek"
+],
+"pic": "boek",
+"art": "het",
+"theme": [
+"school"
+],
+"group": 3,
+"rhyme": "oek"
+},
+{
+"w": "zon",
+"g": [
+"z",
+"o",
+"n"
+],
+"syl": [
+"zon"
+],
+"pic": "zon",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 4,
+"rhyme": "on"
+},
+{
+"w": "zee",
+"g": [
+"z",
+"ee"
+],
+"syl": [
+"zee"
+],
+"pic": "zee",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 3,
+"rhyme": "ee"
+},
+{
+"w": "hond",
+"g": [
+"h",
+"o",
+"n",
+"d"
+],
+"syl": [
+"hond"
+],
+"pic": "hond",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "ond"
+},
+{
+"w": "hand",
+"g": [
+"h",
+"a",
+"n",
+"d"
+],
+"syl": [
+"hand"
+],
+"pic": "hand",
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "and"
+},
+{
+"w": "kat",
+"g": [
+"k",
+"a",
+"t"
+],
+"syl": [
+"kat"
+],
+"pic": "kat",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "at"
+},
+{
+"w": "mat",
+"g": [
+"m",
+"a",
+"t"
+],
+"syl": [
+"mat"
+],
+"pic": "mat",
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "at"
+},
+{
+"w": "neus",
+"g": [
+"n",
+"eu",
+"s"
+],
+"syl": [
+"neus"
+],
+"pic": "neus",
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 5,
+"rhyme": "eus"
+},
+{
+"w": "tas",
+"g": [
+"t",
+"a",
+"s"
+],
+"syl": [
+"tas"
+],
+"pic": "tas",
+"art": "de",
+"theme": [
+"school"
+],
+"group": 4,
+"rhyme": "as"
+},
+{
+"w": "tak",
+"g": [
+"t",
+"a",
+"k"
+],
+"syl": [
+"tak"
+],
+"pic": "tak",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 4,
+"rhyme": "ak"
+},
+{
+"w": "pet",
+"g": [
+"p",
+"e",
+"t"
+],
+"syl": [
+"pet"
+],
+"pic": "pet",
+"art": "de",
+"theme": [
+"kleren"
+],
+"group": 2,
+"rhyme": "et"
+},
+{
+"w": "ei",
+"g": [
+"ei"
+],
+"syl": [
+"ei"
+],
+"pic": "ei",
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "ei"
+},
+{
+"w": "ijs",
+"g": [
+"ij",
+"s"
+],
+"syl": [
+"ijs"
+],
+"pic": "ijs",
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "ijs"
+},
+{
+"w": "tent",
+"g": [
+"t",
+"e",
+"n",
+"t"
+],
+"syl": [
+"tent"
+],
+"pic": "tent",
+"art": "de",
+"theme": [
+"spel"
+],
+"group": 2,
+"rhyme": "ent"
+},
+{
+"w": "ster",
+"g": [
+"s",
+"t",
+"e",
+"r"
+],
+"syl": [
+"ster"
+],
+"pic": "ster",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 2,
+"rhyme": "er"
+},
+{
+"w": "rups",
+"g": [
+"r",
+"u",
+"p",
+"s"
+],
+"syl": [
+"rups"
+],
+"pic": "rups",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "ups"
+},
+{
+"w": "ik",
+"g": [
+"i",
+"k"
+],
+"syl": [
+"ik"
+],
+"pic": "ik",
+"art": null,
+"theme": [],
+"group": 0,
+"rhyme": "ik"
+},
+{
+"w": "sok",
+"g": [
+"s",
+"o",
+"k"
+],
+"syl": [
+"sok"
+],
+"pic": "sok",
+"art": "de",
+"theme": [
+"kleren"
+],
+"group": 4,
+"rhyme": "ok"
+},
+{
+"w": "zak",
+"g": [
+"z",
+"a",
+"k"
+],
+"syl": [
+"zak"
+],
+"pic": "zak",
+"art": "de",
+"theme": [
+"kleren"
+],
+"group": 4,
+"rhyme": "ak"
+},
+{
+"w": "pop",
+"g": [
+"p",
+"o",
+"p"
+],
+"syl": [
+"pop"
+],
+"pic": "pop",
+"art": "de",
+"theme": [
+"spel"
+],
+"group": 4,
+"rhyme": "op"
+},
+{
+"w": "bus",
+"g": [
+"b",
+"u",
+"s"
+],
+"syl": [
+"bus"
+],
+"pic": "bus",
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "us"
+},
+{
+"w": "vos",
+"g": [
+"v",
+"o",
+"s"
+],
+"syl": [
+"vos"
+],
+"pic": "vos",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "os"
+},
+{
+"w": "wolk",
+"g": [
+"w",
+"o",
+"l",
+"k"
+],
+"syl": [
+"wolk"
+],
+"pic": "wolk",
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 5,
+"rhyme": "olk"
+},
+{
+"w": "koe",
+"g": [
+"k",
+"oe"
+],
+"syl": [
+"koe"
+],
+"pic": "koe",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 3,
+"rhyme": "oe"
+},
+{
+"w": "boot",
+"g": [
+"b",
+"oo",
+"t"
+],
+"syl": [
+"boot"
+],
+"pic": "boot",
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 2,
+"rhyme": "oot"
+},
+{
+"w": "neef",
+"g": [
+"n",
+"ee",
+"f"
+],
+"syl": [
+"neef"
+],
+"pic": "neef",
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 6,
+"rhyme": "eef"
+},
+{
+"w": "vuur",
+"g": [
+"v",
+"uu",
+"r"
+],
+"syl": [
+"vuur"
+],
+"pic": "vuur",
+"art": "het",
+"theme": [
+"natuur"
+],
+"group": 5,
+"rhyme": "uur"
+},
+{
+"w": "muis",
+"g": [
+"m",
+"ui",
+"s"
+],
+"syl": [
+"muis"
+],
+"pic": "muis",
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "uis"
+}
+]

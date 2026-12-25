@@ -1,0 +1,11 @@
+# Voice tools (tools/voice.py, voice_check.py). Installed into tools/.cache/venv by `python tools/voice.py --setup`.
+piper-tts>=1.4
+onnx
+onnxruntime
+numpy
+scipy
+soundfile
+imageio-ffmpeg
+faster-whisper
+praat-parselmouth
+psutil

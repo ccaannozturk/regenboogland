@@ -1,0 +1,94 @@
+kleur-pot-lood|het|school|Crayon|alt=krijtje,potlood;irr
+leun-stoel|de|huis|Chair|alt=stoel
+deur-bel|de|huis|Bell|alt=bel
+deur-mat|de|huis|@custom|alt=mat
+kleur-plaat|de|school|Framed picture|alt=schilderij
+kleur-boek|het|school|Orange book|alt=boek
+touw|het|huis|Knot|alt=knoop
+goud-vis|de|dieren,zee|Tropical fish|alt=vis
+kous|de|kleding|Socks|alt=sok
+bouw-plaats|de|plaatsen|Building construction|alt=bouwvakker
+trou-wen|x|acties|Wedding|alt=bruiloft
+bruil-oft|de|feest|Wedding|alt=trouwen;irr
+vuur-tje|het|natuur,huis|Fire|alt=vuur,vlam
+buurt|de|plaatsen|Houses|alt=dorp
+duur|x|woordjes|Money with wings|alt=geld
+zuur|x|woordjes|Lemon|alt=citroen
+vuur-pijl|de|feest|Fireworks|alt=vuurwerk
+au-to-bus|de|voertuigen|Bus|alt=bus
+au-to-band|de|voertuigen|Wheel|alt=wiel
+au-to-sleu-tel|de|voertuigen|Key|alt=sleutel
+ei-tje|het|eten|Egg|alt=ei
+snel-trein|de|voertuigen|Bullet train|alt=trein
+stoom-trein|de|voertuigen|Locomotive|alt=trein
+kei|de|natuur|Rock|alt=steen
+vink-je|het|school|Check mark|alt=goed
+tank-wa-gen|de|voertuigen|Articulated lorry|alt=vrachtwagen
+poes|de|huisdieren,dieren|Cat|alt=kat
+koek|de|eten|Cookie|alt=koekje
+trol|de|sprookjes|Troll
+schil-de-rij|het|huis|Framed picture|irr;alt=kleurplaat
+we-reld-bol|de|school|Globe with meridians|alt=aarde
+kaart-je|het|feest|Ticket|irr
+film|de|feest|Film frames
+bi-os-*coop|de|plaatsen|Cinema|irr
+ket-ting|de|kleding|Chains
+a-gen-da|de|school|Spiral notepad|irr
+blad-wij-zer|de|school|Bookmark|irr
+pa-per-clip|de|school|Paperclip|irr
+pu-nai-se|de|school|Round pushpin|irr
+mi-cro-*scoop|de|school|Microscope|irr
+ga-pen|x|acties|Yawning face|irr
+knip-o-gen|x|acties|Winking face|irr
+kus-sen|x|acties|Kissing face
+wij-zen|x|acties|Backhand index pointing right
+te-ke-nen|x|acties,school|Pencil|irr;alt=potlood
+knip-pen|x|acties,school|Scissors|alt=schaar
+bou-wen|x|acties|Building construction|alt=bouwplaats
+tel-len|x|acties,school|Abacus
+zoe-ken|x|acties|Magnifying glass tilted right|alt=loep
+poet-sen|x|acties|Toothbrush|alt=tandenborstel
+ver-*baasd|x|gevoelens|Astonished face|irr;alt=verrast
+ver-*liefd|x|gevoelens|Smiling face with heart-eyes|irr
+ver-le-gen|x|gevoelens|Flushed face|irr
+be-*zorgd|x|gevoelens|Worried face|irr;alt=bang
+ver-kou-den|x|gevoelens|Face with medical mask|alt=ziek
+slim|x|gevoelens|Nerd face
+kaart-spel|het|speelgoed|Flower playing cards|alt=kaarten
+kruid|het|planten,eten|Herb
+ko-ren-aar|de|planten|Sheaf of rice|irr
+zons-op-gang|de|natuur,tijd|Sunrise over mountains|alt=zonsopkomst
+wind-hoos|de|weer|Tornado
+vlam|de|natuur|Fire|alt=vuur
+vaas|de|huis|@custom|
+vork|de|huis,eten|@custom|
+glas|het|huis,drinken|@custom|
+gras|het|natuur,planten|@custom|
+kruk|de|huis|@custom|
+blok|het|speelgoed|@custom|
+kist|de|huis,speelgoed|@custom|
+mok|de|huis,drinken|@custom|
+rok|de|kleding|@custom|
+schep|de|gereedschap|@custom|
+hek|het|boerderij,plaatsen|@custom|
+tol|de|speelgoed|@custom|
+muts|de|kleding|@custom|alt=pet
+kast|de|huis|@custom|
+riem|de|kleding|@custom|
+gum|de|school|@custom|
+xy-lo-*foon|de|muziek|@custom|irr
+schom-mel|de|speelgoed,plaatsen|@custom|
+pop|de|speelgoed|@custom|
+kar|de|voertuigen|Shopping cart|alt=winkelwagen
+golf|de|natuur,zee|Water wave|alt=zee
+po-ny|de|boerderij,dieren|Horse|irr;alt=paard
+ma-ma|de|mensen|Woman|irr;alt=vrouw
+pa-pa|de|mensen|Man|irr;alt=man
+doek|de|huis|@custom|
+dwerg|de|sprookjes,mensen|@custom|
+lucht|de|natuur,weer|@custom|
+mol|de|dieren|@custom|
+straat|de|plaatsen,voertuigen|@custom|
+yo-ghurt|de|eten,drinken|@custom|irr
+zand|het|natuur|@custom|irr
+uur-tje|het|tijd|Twelve oclock|alt=uur
