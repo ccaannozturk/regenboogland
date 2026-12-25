@@ -15,6 +15,8 @@ shot() { adb exec-out screencap -p > "$ART/$1.png" || true; }
 adb wait-for-device
 until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]; do sleep 2; done
 adb shell input keyevent 82 || true
+# Skip the one-time 'Viewing full screen' tutorial dialog; it would swallow taps and the back key.
+adb shell settings put secure immersive_mode_confirmations confirmed || true
 adb shell wm size "$WM_SIZE"
 adb shell wm density "$WM_DENSITY"
 adb shell wm size | tee "$ART/display.txt"
@@ -43,10 +45,20 @@ if grep -q "FATAL EXCEPTION" <<< "$FULLLOG"; then fail "crash in logcat"; grep -
 
 step "landscape stays locked"
 python3 "$ROOT/android/ci/ui.py" pngsize "$ART/01-started.png" || fail "start screenshot is not landscape"
+IGNORE="$(adb shell wm get-ignore-orientation-request 2>&1 | tr -d '\r')"
+echo "large-screen policy 'ignore orientation request': $IGNORE" | tee -a "$ART/display.txt"
+# 1. The user locks the display to portrait. Large-screen policy may then letterbox the app instead of rotating the display,
+#    but the app's own content must stay landscape either way.
 adb shell wm user-rotation lock 1 || adb shell settings put system user_rotation 1
-sleep 3
+sleep 4
 shot 02-user-rotation-portrait
-python3 "$ROOT/android/ci/ui.py" pngsize "$ART/02-user-rotation-portrait.png" || fail "app left landscape when the user rotation was portrait"
+python3 "$ROOT/android/ci/ui.py" app-landscape --package "$PKG" || fail "app content is not landscape when the user rotation is portrait"
+# 2. Where the policy lets the app decide, its manifest lock must rotate the display to landscape.
+adb shell wm set-ignore-orientation-request false || true
+sleep 4
+shot 02b-policy-off-portrait-lock
+python3 "$ROOT/android/ci/ui.py" pngsize "$ART/02b-policy-off-portrait-lock.png" || fail "display did not rotate to landscape for the landscape-locked app (policy off)"
+case "$IGNORE" in *true*) adb shell wm set-ignore-orientation-request true || true;; esac
 adb shell wm user-rotation free || true
 adb shell settings put system accelerometer_rotation 1 || true
 

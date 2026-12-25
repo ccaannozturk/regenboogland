@@ -148,7 +148,7 @@ public final class HttpDownloader {
 
     private static boolean isNoSpace(IOException e) {
         String m = e.getMessage();
-        return m != null && (m.contains("ENOSPC") || m.toLowerCase().contains("no space"));
+        return m != null && (m.contains("ENOSPC") || m.toLowerCase(java.util.Locale.ROOT).contains("no space"));
     }
 
     private HttpURLConnection open(String url, long rangeStart) throws UpdateException {

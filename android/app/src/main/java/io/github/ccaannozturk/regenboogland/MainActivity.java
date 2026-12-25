@@ -29,6 +29,7 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
+import androidx.annotation.RequiresApi;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -203,6 +204,7 @@ public class MainActivity extends Activity implements EventSink {
         }
 
         @Override
+        @RequiresApi(Build.VERSION_CODES.O)
         public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
             Log.w(TAG, "WebView render process gone, crash=" + detail.didCrash());
             root.post(MainActivity.this::recreateWebView);
