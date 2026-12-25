@@ -104,6 +104,8 @@ jobs:
         run: |
           ./gradlew assembleRelease --stacktrace -PrequireWeb=true \
             -PversionName="${{ steps.ver.outputs.version }}" -PversionCode="${{ steps.ver.outputs.code }}"
+          # AGP skips the v1 signature at minSdk 24+; add it (with v2 and v3) explicitly.
+          bash ci/resign.sh app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/app-release-v123.apk"
 
       - name: Remove the key from the runner
         if: always()
@@ -113,7 +115,7 @@ jobs:
         run: |
           set -euo pipefail
           BT="$(dirname "$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)")"
-          SRC=android/app/build/outputs/apk/release/app-release.apk
+          SRC="$RUNNER_TEMP/app-release-v123.apk"
           APK="$RUNNER_TEMP/Regenboogland-${{ steps.ver.outputs.version }}.apk"
           cp "$SRC" "$APK"
           OUT="$("$BT/apksigner" verify --verbose --print-certs --min-sdk-version 24 "$APK")"
