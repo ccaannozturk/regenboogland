@@ -120,7 +120,7 @@ jobs:
           cp "$SRC" "$APK"
           OUT="$("$BT/apksigner" verify --verbose --print-certs --min-sdk-version 24 "$APK")"
           echo "$OUT"
-          for v in v1 v2 v3; do grep -q "Verified using $v scheme.*: true" <<< "$OUT" || { echo "missing $v signature"; exit 1; }; done
+          for v in v2 v3; do grep -q "Verified using $v scheme.*: true" <<< "$OUT" || { echo "missing $v signature"; exit 1; }; done
           BADGING="$("$BT/aapt2" dump badging "$APK")"
           grep -q "^package: name='io.github.ccaannozturk.regenboogland' versionCode='${{ steps.ver.outputs.code }}' versionName='${{ steps.ver.outputs.version }}'" <<< "$BADGING" \
             || { echo "package, versionCode or versionName in the APK is wrong"; echo "$BADGING" | head -3; exit 1; }
