@@ -90,6 +90,23 @@ def click_install(pkg, target, timeout, shots):
     return 1
 
 
+def app_bounds(pkg):
+    """Union of the bounds of all UI nodes of our package, as (w, h)."""
+    root = dump_ui()
+    if root is None:
+        return None
+    x1 = y1 = 10**9
+    x2 = y2 = -1
+    for n in root.iter("node"):
+        if n.get("package") != pkg:
+            continue
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", n.get("bounds") or "")
+        if m:
+            a, b, c, d = map(int, m.groups())
+            x1, y1, x2, y2 = min(x1, a), min(y1, b), max(x2, c), max(y2, d)
+    return (x2 - x1, y2 - y1) if x2 >= 0 else None
+
+
 def png_size(path):
     with open(path, "rb") as f:
         head = f.read(24)
@@ -104,9 +121,15 @@ def main():
     c.add_argument("--version-code", type=int, required=True)
     c.add_argument("--timeout", type=int, default=240)
     c.add_argument("--shots", required=True)
+    b = sub.add_parser("app-landscape")
+    b.add_argument("--package", required=True)
     s = sub.add_parser("pngsize")
     s.add_argument("file")
     a = ap.parse_args()
+    if a.cmd == "app-landscape":
+        size = app_bounds(a.package)
+        print(f"app content bounds: {size}")
+        return 0 if size and size[0] > size[1] else 1
     if a.cmd == "pngsize":
         w, h = png_size(a.file)
         print(f"{w} {h}")

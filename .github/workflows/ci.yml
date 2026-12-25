@@ -111,11 +111,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       - name: Build the web app (the APK bundles web/dist)
         id: web
-        working-directory: web
+        working-directory: .
         run: |
-          if [ -f package.json ] && [ -f package-lock.json ]; then
-            npm ci
-            npm run build
+          if [ -f web/package.json ] && [ -f web/package-lock.json ]; then
+            (cd web && npm ci && npm run build)
             echo "require=true" >> "$GITHUB_OUTPUT"
           else
             echo "web/package.json or package-lock.json is missing: the APK gets the placeholder page"
