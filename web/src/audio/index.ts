@@ -134,7 +134,7 @@ async function sayNameInner(tok: number): Promise<void> {
   const name = store.data.profile.name;
   if (env.mute) return;
   unlock();
-  const buf = await loadBuffer('name/self');
+  const buf = store.hasRecording('name/self') ? await loadBuffer('name/self') : null; // only exists when a parent recorded it
   if (tok !== token) return;
   if (buf) { await startBuffer(buf, 1); return; }
   await native.speak(name);

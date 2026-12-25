@@ -78,17 +78,21 @@ describe('Telkasteel (numbers island)', () => {
     }
   });
 
-  it('Dutch clock wording follows Dutch rule: half vier = 3:30, half een = 12:30', () => {
+  it('Dutch clock wording follows Dutch rule: half vier = 3:30, half één = 12:30', () => {
+    expect(dutchTimeLabel(1, 0)).toBe('één uur');
     expect(dutchTimeLabel(3, 0)).toBe('drie uur');
     expect(dutchTimeLabel(3, 30)).toBe('half vier');
     expect(dutchTimeLabel(4, 30)).toBe('half vijf');
     expect(dutchTimeLabel(12, 0)).toBe('twaalf uur');
-    expect(dutchTimeLabel(12, 30)).toBe('half een');
+    expect(dutchTimeLabel(12, 30)).toBe('half één');
     expect(dutchTimeLabel(11, 30)).toBe('half twaalf');
     expect(dutchTimeLabel(1, 30)).toBe('half twee');
     expect(dutchTimeLabel(6, 30)).toBe('half zeven');
+    expect(dutchTimeAudioId(1, 0)).toBe('v/numbers.clock.t_1_0');
     expect(dutchTimeAudioId(3, 30)).toBe('v/numbers.clock.t_3_30');
     expect(dutchTimeAudioId(12, 30)).toBe('v/numbers.clock.t_12_30');
+    expect(voiceLines.find((v) => v.id === 'numbers.clock.t_1_0')?.text).toBe('één uur');
+    expect(voiceLines.find((v) => v.id === 'numbers.clock.t_12_30')?.text).toBe('half één');
   });
 
   it('all voice line ids referenced by generators exist in content/voice-lines/numbers.json', () => {

@@ -14,7 +14,7 @@
     { "t": "De hond ligt rustig in de zon.", "pics": ["hond", "zon"], "scene": "strand" }
   ],
   "questions": [
-    { "q": "Waar graaft de hond in?", "right": "strand", "wrong": ["school", "bos"] },
+    { "q": "Waar graaft de hond in?", "right": "zand", "wrong": ["school", "bos"] },
     { "q": "Wat vindt de hond dat blinkt?", "right": "schelp", "wrong": ["schoen", "brood"] },
     { "q": "Waarmee droogt Mila de hond af?", "right": "doek", "wrong": ["schep", "hoed"] }
   ]

@@ -43,7 +43,7 @@
   { "id": "music.solfege.la", "text": "la" },
   { "id": "music.solfege.si", "text": "si" },
 
-  { "id": "music.rhythm.intro", "text": "De kikker speelt een ritme voor!" },
+  { "id": "music.rhythm.intro", "text": "Het dier speelt een ritme voor!" },
   { "id": "music.rhythm.ask.hear.1", "text": "Luister en trommel het ritme na." },
   { "id": "music.rhythm.ask.hear.2", "text": "Kun jij dit ritme natrommelen?" },
   { "id": "music.rhythm.ask.hear.3", "text": "Luister goed en tik maar mee." },

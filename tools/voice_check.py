@@ -48,9 +48,21 @@ def phon_key(w):
     return w
 
 
+# Spellings that sound the same (checked by ear: not recognition errors). Keys and values are normalised words.
+SAME_SOUND = {"clown": "klon", "vlok": "vlog", "ze": "zee", "cupcake": "kupkaken", "microfoon": "mikrofon",
+              "microscoop": "microscope mikroskoop", "xylofoon": "silofoon xylophone", "saxofoon": "zaksofoon saxophone",
+              "broccoli": "brokkoli", "megafoon": "megaphone", "paperclip": "paperklip", "bioscoop": "bioscope",
+              "frisbee": "frisbe", "roze": "rose", "pony": "poni", "prinses": "princes", "walvis": "walfis",
+              "thermometer": "termometer", "thee": "tee", "ezel": "esel", "perzik": "persik", "pompoen": "pompoon",
+              "shirt": "schiert"}
+
+
 def word_ok(expected, got_tokens):
     import voice_lib as L
+    got_tokens = [t.replace("\ufffd", "e") for t in got_tokens]     # broken diaeresis from the recogniser
     exp = L.norm_tokens(expected)
+    if len(exp) == 1 and exp[0] in SAME_SOUND and any(v in ["".join(got_tokens)] + list(got_tokens) for v in SAME_SOUND[exp[0]].split()):
+        return True, ""
     if not exp:
         return True, ""
     got = [t for t in got_tokens]

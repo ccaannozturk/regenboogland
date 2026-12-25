@@ -173,11 +173,46 @@ VARIANTS = [  # attempt -> (length factor, noise_scale, noise_w, carrier)
 ]
 
 
+WORD_VARIANTS = [  # attempt -> (length factor, noise_scale, noise_w, dummy sentence, aspirated p t k) for w/ n/ l/
+    (1.0, None, None, "Ja dat is goed.", False),
+    (1.0, None, None, "Ja dat is goed.", True),
+    (1.2, None, None, "Ja dat is goed.", False),
+    (1.1, 0.3, 0.2, "Kijk eens naar de mooie hond.", False),
+    (1.1, 0.3, 0.2, "Ja dat is goed.", True),
+    (1.0, 0.6, 0.4, "Kijk eens naar de mooie hond.", True),
+    (1.3, 0.4, 0.3, "Ja dat is goed.", False),
+    (0.9, None, None, "Ja dat is goed.", True),
+    (1.0, None, None, "Zeg maar,", False),     # from here: cut out of a carrier phrase instead of said alone
+    (1.0, None, None, "Zeg maar.", True),
+    (1.2, None, None, "Zeg maar,", True),
+    (1.0, 0.3, 0.2, "Zeg maar.", False),
+    (1.0, None, None, "Zeg maar,", False),     # 12 = legacy recipe (version 1): carrier, 20 ms lead, old trim; still the best for many words
+    # 13 and up: more word-alone recipes for the difficult words (append only: the index is stored in the manifest)
+    (1.15, 0.2, 0.1, "Ja dat is goed.", False),
+    (1.15, 0.2, 0.1, "Ja dat is goed.", True),
+    (1.4, None, None, "Ja dat is goed.", False),
+    (1.4, 0.3, 0.2, "Kijk eens naar de mooie hond.", True),
+    (1.0, 0.8, 0.8, "Ja dat is goed.", False),
+    (1.0, 0.8, 0.8, "Ja dat is goed.", True),
+    (1.25, 0.7, 0.9, "Kijk eens naar de mooie hond.", False),
+    (1.25, 0.7, 0.9, "Kijk eens naar de mooie hond.", True),
+    (0.85, 0.5, 0.3, "Ja dat is goed.", False),
+    (1.1, 0.5, 0.6, "Dit woord ken ik al heel lang.", False),
+    (1.1, 0.5, 0.6, "Dit woord ken ik al heel lang.", True),
+    (1.3, 0.1, 0.1, "Dit woord ken ik al heel lang.", False),
+    (1.3, 0.1, 0.1, "Dit woord ken ik al heel lang.", True),
+    (1.2, 0.9, 0.5, "Ja dat is goed.", False),
+]
+CARRIER_FROM = 8
+LEGACY = 12
+
+
 def item_hash(item_id, item, override, attempt, slow=False):
     import voice_lib as L
     from voice_ph import PH_VERSION
     key = json.dumps([L.ENGINE_VERSION, PH_VERSION if item["kind"] == "ph" else 0, L.VOICE["model"], L.VOICE.get("speaker"),
-                      L.LENGTH, L.CARRIER, item_id, item["text"], item.get("ipa"), override, attempt, slow],
+                      L.LENGTH, L.CARRIER, item_id, item["text"], item.get("ipa"), override, attempt, slow]
+                     + ([L.WORD_VERSION] if item["kind"] in ("w", "l") else []),    # words only: sentences/books/v/ph keep their hashes
                      ensure_ascii=False)
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
 
@@ -193,6 +228,25 @@ def _engine():
         import voice_lib as L
         _ENG = L.Engine()
     return _ENG
+
+
+def make_word(eng, item, override, attempt, slow=False):
+    """Audio of one single word / number / letter name for a given attempt (variant) number."""
+    import voice_lib as L
+    text = override if override and not override.startswith(("[[", "ipa:")) else item["text"]
+    raw = None
+    if override and override.startswith("ipa:"):
+        raw = override[4:].split()
+    elif override and override.startswith("[["):
+        raw = override.strip("[] ").split()
+    wlf, wn, wnw, dummy, asp = WORD_VARIANTS[attempt % len(WORD_VARIANTS)]
+    wlen = L.LENGTH * wlf * (1.45 if slow else 1.0)
+    ph = raw or (item["ipa"].split() if item["kind"] == "l" else eng.phon(text))
+    if attempt % len(WORD_VARIANTS) == LEGACY:
+        return L.finish(eng.word_carrier(ph, wlen, wn, wnw, dummy, 0.02, False), eng.sr, "word")
+    if CARRIER_FROM <= attempt % len(WORD_VARIANTS) <= LEGACY:
+        return L.finish(eng.word_carrier(ph, wlen, wn, wnw, dummy, 0.06, asp), eng.sr, "word2")
+    return L.finish(eng.word_ph(ph, wlen, wn, wnw, dummy, asp), eng.sr, "word2")
 
 
 def render(job):
@@ -218,13 +272,8 @@ def render(job):
             built = {}
             y, info = P.make_ph(eng, item["text"], built)
             y = P.finish_ph(y, eng.sr, item["text"])
-        elif kind == "l":
-            ph = raw or item["ipa"].split()
-            y = eng.word_ph(ph, length, noise, noise_w, carrier)
-            y = L.finish(y, eng.sr, "word")
-        elif kind == "w":
-            y = eng.word_ph(raw, length, noise, noise_w, carrier) if raw else eng.word(text, length, noise, noise_w, carrier)
-            y = L.finish(y, eng.sr, "word")
+        elif kind in ("l", "w"):
+            y = make_word(eng, item, override, attempt, slow)
         else:
             y = eng.run(raw + ["."], length, noise, noise_w)[0] if raw else eng.sentence(text, length, noise, noise_w)
             y = L.finish(y, eng.sr, "sentence")
@@ -326,6 +375,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--jobs", type=int)
     ap.add_argument("--slow", action="store_true")
+    ap.add_argument("--prune", action="store_true", help="delete clips (and manifest entries) no longer in content; list in tools/.cache/pruned.txt")
     ap.add_argument("--setup", action="store_true")
     ap.add_argument("--list", action="store_true")
     args = ap.parse_args()
@@ -342,7 +392,16 @@ def main():
     for j in todo:
         kinds[j["id"].split("/")[0]] = kinds.get(j["id"].split("/")[0], 0) + 1
     stale = remove_stale(items, man)
-    print(f"{len(items)} ids in content, {len(todo)} to make {kinds or ''}; {len(stale)} clips no longer used (kept)")
+    print(f"{len(items)} ids in content, {len(todo)} to make {kinds or ''}; {len(stale)} clips no longer used")
+    if args.prune and stale:
+        for i in stale:
+            f = AUDIO / (i + ".mp3")
+            if f.exists():
+                f.unlink()
+            man["clips"].pop(i, None)
+        (CACHE / "pruned.txt").write_text("\n".join(stale) + "\n", encoding="utf-8")
+        save_manifest(man)
+        print(f"pruned {len(stale)} unused clips: {', '.join(stale[:10])}{' ...' if len(stale) > 10 else ''}")
     if args.check:
         for j in todo[:40]:
             print("  todo", j["id"])

@@ -19,6 +19,8 @@ MODELS = CACHE / "models"
 # ---------------------------------------------------------------- voice choice (see docs/VOICE.md)
 VOICE = {"model": "nl_NL-pim-medium", "dir": "nl_NL-pim", "speaker": None}  # best of 11 measured: 87% of single words, 98% of sentence words understood
 ENGINE_VERSION = 1          # bump when the rendering recipe changes (invalidates every clip)
+WORD_VERSION = 2            # recipe of single words, numbers, letter names only (w/ n/ l/): 2 = word said alone, cut before a dummy sentence
+DUMMY = "Ja dat is goed."   # follows a single word while it is synthesised, so the word keeps a natural falling end and is never the last sound
 LENGTH = 1.12               # global slowness: > 1 is slower than the voice default
 CARRIER = "Zeg maar,"       # words said alone are cut out of this carrier (natural falling end)
 SR_OUT = 22050
@@ -46,10 +48,14 @@ def number_word(n: int) -> str:
 
 def norm_tokens(s: str):
     """Lower-case, strip accents and punctuation, digits to Dutch number words."""
-    s = unicodedata.normalize("NFKD", s.lower())
+    s = unicodedata.normalize("NFKD", s.lower().replace("\ufffd", "e"))   # a broken diaeresis (ë) is an e
     s = "".join(c for c in s if not unicodedata.combining(c))
     toks = re.sub(r"[^a-z0-9 ]+", " ", s).split()
-    return [number_word(int(t)) if t.isdigit() and int(t) <= 100 else t for t in toks]
+    return [_plain(number_word(int(t))) if t.isdigit() and int(t) <= 100 else t for t in toks]
+
+
+def _plain(w):
+    return "".join(c for c in unicodedata.normalize("NFKD", w) if not unicodedata.combining(c))
 
 
 def edit_distance(a, b) -> int:
@@ -117,19 +123,41 @@ class Engine:
     def sentence(self, text, length=LENGTH, noise=None, noise_w=None):
         return self.run(self.phon(text), length, noise, noise_w)[0]
 
-    def word(self, text, length=LENGTH, noise=None, noise_w=None, carrier=CARRIER):
-        """A word or short phrase said alone: synthesised after a carrier, then cut out (falling end)."""
-        return self.word_ph(self.phon(text), length, noise, noise_w, carrier)
+    def word(self, text, length=LENGTH, noise=None, noise_w=None, dummy=DUMMY, asp=False):
+        """A word or short phrase said alone (cut out of 'word. dummy sentence')."""
+        return self.word_ph(self.phon(text), length, noise, noise_w, dummy, asp)
 
-    def word_ph(self, wp, length=LENGTH, noise=None, noise_w=None, carrier=CARRIER):
-        """Same as word() for a ready phoneme list."""
+    def word_ph(self, wp, length=LENGTH, noise=None, noise_w=None, dummy=DUMMY, asp=False, lead=0.05, tail=0.04):
+        """Same as word() for a ready phoneme list. The word is the first utterance (full onset: closure, burst,
+        breath of h), then a full stop and a dummy sentence that is cut off. asp: aspirated p t k: an h after the burst (stronger burst, the voice otherwise makes p sound like b)."""
+        wp = [p for p in wp if p not in ".!?"]
+        if asp:
+            k = next((i for i, p in enumerate(wp) if p not in "ˈˌ "), 0)
+            if wp and wp[k] in "ptk":
+                wp = wp[:k + 1] + ["h"] + wp[k + 1:]
+        a, b = self.run(wp + ["."] + ([" "] + self.phon(dummy) if dummy else []), length, noise, noise_w)
+        dot = next(i for i, x in enumerate(b) if x[0] == ".")
+        k = 0
+        while k < dot - 1 and b[k][0] in "ˈˌ ":
+            k += 1
+        s = max(0, b[k][1] - int(lead * self.sr))
+        en = min(len(a), b[dot - 1][2] + int(tail * self.sr))
+        return a[s:en]
+
+
+    def word_carrier(self, wp, length=LENGTH, noise=None, noise_w=None, carrier=CARRIER, lead=0.06, asp=False):
+        """Alternative for words that fail when said alone: cut out of a carrier phrase ('Zeg maar, <word>.')."""
         cp = self.phon(carrier)
         wp = [p for p in wp if p not in ".!?"]
+        if asp:
+            k = next((i for i, p in enumerate(wp) if p not in "ˈˌ "), 0)
+            if wp and wp[k] in "ptk":
+                wp = wp[:k + 1] + ["h"] + wp[k + 1:]
         a, b = self.run(cp + [" "] + wp + ["."], length, noise, noise_w)
         k = len(cp) + 1
         while k < len(b) - 1 and b[k][0] in "ˈˌ ":
             k += 1
-        s = max(0, b[k][1] - int(0.02 * self.sr))
+        s = max(0, b[k][1] - int(lead * self.sr))
         en = min(len(a), b[len(b) - 2][2] + int(0.04 * self.sr))
         return a[s:en]
 
@@ -182,18 +210,32 @@ def gated_rms_db(y, sr):
 
 
 def normalise(y, sr, target_db=TARGET_RMS_DB, peak=PEAK_LIMIT, max_gain_db=24.0):
-    g = min(target_db - gated_rms_db(y, sr), max_gain_db)
-    y = y * (10 ** (g / 20))
-    # soft limiter, keeps the shape of plosives instead of flat clipping
+    """Gain to the target loudness; the soft limiter keeps peaks under the limit. A peaky clip loses level in the limiter, so
+    the gain is repeated (up to 4 times) until the loudness is within 1 dB of the target."""
     knee = 0.6
-    big = np.abs(y) > knee
-    y = np.where(big, np.sign(y) * (knee + (peak - knee) * np.tanh((np.abs(y) - knee) / (peak - knee))), y)
-    return y.astype(np.float32)
+    y = np.asarray(y, np.float32)
+    g = min(target_db - gated_rms_db(y, sr), max_gain_db)
+    out = y
+    for _ in range(4):
+        z = y * (10 ** (g / 20))
+        big = np.abs(z) > knee      # soft limiter, keeps the shape of plosives instead of flat clipping
+        out = np.where(big, np.sign(z) * (knee + (peak - knee) * np.tanh((np.abs(z) - knee) / (peak - knee))), z)
+        miss = target_db - gated_rms_db(out, sr)
+        if miss < 1.0 or g >= max_gain_db:
+            break
+        g = min(g + miss, max_gain_db)
+    return out.astype(np.float32)
 
 
 def finish(y, sr, kind="word"):
     """Trim, fade and normalise one clip. kind: word | sentence | ph."""
     y = highpass(y, sr)
+    if kind == "word2":      # keep the weak onset: low threshold, a little lead, short fade-in
+        db, fr = frame_db(y, sr)
+        act = np.where(db > db.max() - 50.0)[0]
+        if len(act):
+            y = y[max(0, act[0] * fr - int(0.04 * sr)): min(len(y), (act[-1] + 1) * fr + int(0.05 * sr))]
+        return normalise(fade(y, sr, 0.004, 0.06), sr)
     if kind != "ph":
         y = trim(y, sr)
         y = fade(y, sr, 0.008, 0.06)

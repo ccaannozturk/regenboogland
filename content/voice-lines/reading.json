@@ -93,7 +93,7 @@
  },
  {
   "id": "reading.firstlast.first3",
-  "text": "Wie begint met dit geluid?"
+  "text": "Wat begint met dit geluid?"
  },
  {
   "id": "reading.firstlast.last1",
@@ -105,15 +105,15 @@
  },
  {
   "id": "reading.firstlast.last3",
-  "text": "Wie eindigt met dit geluid?"
+  "text": "Wat eindigt met dit geluid?"
  },
  {
   "id": "reading.firstlast.samefirst1",
-  "text": "Welk woord begint net zo als"
+  "text": "Welk woord begint net zoals"
  },
  {
   "id": "reading.firstlast.samefirst2",
-  "text": "Wie begint hetzelfde als"
+  "text": "Welk woord begint hetzelfde als"
  },
  {
   "id": "reading.firstlast.samefirst3",
@@ -121,11 +121,11 @@
  },
  {
   "id": "reading.firstlast.samelast1",
-  "text": "Welk woord eindigt net zo als"
+  "text": "Welk woord eindigt net zoals"
  },
  {
   "id": "reading.firstlast.samelast2",
-  "text": "Wie eindigt hetzelfde als"
+  "text": "Welk woord eindigt hetzelfde als"
  },
  {
   "id": "reading.firstlast.samelast3",
@@ -205,7 +205,7 @@
  },
  {
   "id": "reading.wordpic.intro",
-  "text": "Lees het woord en kies het plaatje."
+  "text": "Kies het plaatje bij het woord of het woord bij het plaatje."
  },
  {
   "id": "reading.wordpic.ask1",
@@ -281,7 +281,7 @@
  },
  {
   "id": "reading.sentence.intro",
-  "text": "Lees de zin en kies het plaatje."
+  "text": "Lees de zin of zet hem in de goede volgorde."
  },
  {
   "id": "reading.sentence.ask1",
