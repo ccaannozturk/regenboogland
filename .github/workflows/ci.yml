@@ -128,13 +128,13 @@ jobs:
         run: ./gradlew lintDebug lintRelease --stacktrace
       - name: Assemble debug and release
         run: ./gradlew assembleDebug assembleRelease -PrequireWeb=${{ steps.web.outputs.require }} -PversionName=0.0.0-ci -PversionCode=1 --stacktrace
-      - name: Sign the release APK with v1, v2 and v3 and verify
+      - name: Sign the release APK and verify v2 and v3 (v1 is not used from Android 7 on)
         run: |
           bash ci/resign.sh app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/app-release-v123.apk"
           APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
           OUT="$("$APKSIGNER" verify --verbose --min-sdk-version 24 "$RUNNER_TEMP/app-release-v123.apk")"
           echo "$OUT"
-          for v in v1 v2 v3; do grep -q "Verified using $v scheme.*: true" <<< "$OUT" || { echo "missing $v signature"; exit 1; }; done
+          for v in v2 v3; do grep -q "Verified using $v scheme.*: true" <<< "$OUT" || { echo "missing $v signature"; exit 1; }; done
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
