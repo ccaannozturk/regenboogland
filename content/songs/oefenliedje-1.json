@@ -1,0 +1,58 @@
+{
+  "id": "oefenliedje-1",
+  "title": "Vijf tonen op een rij",
+  "bpm": 88,
+  "beats": 4,
+  "level": 1,
+  "key": "C",
+  "source": "Regenboogland (eigen oefenliedje)",
+  "pic": "noot",
+  "lines": [7, 7, 7, 5],
+  "verses": [
+    "Klim de trap nu rustig op,",
+    "kijk eens even op de top.",
+    "Loop de trap weer zachtjes af,",
+    "wat een mooi begin!"
+  ],
+  "notes": [
+    { "m": 60, "d": 1, "l": "Klim" },
+    { "m": 62, "d": 1, "l": "de" },
+    { "m": 64, "d": 1, "l": "trap" },
+    { "m": 65, "d": 1, "l": "nu" },
+    { "m": 67, "d": 1, "l": "rus-" },
+    { "m": 67, "d": 1, "l": "tig" },
+    { "m": 67, "d": 2, "l": "op," },
+
+    { "m": 67, "d": 1, "l": "kijk" },
+    { "m": 65, "d": 1, "l": "eens" },
+    { "m": 64, "d": 1, "l": "e-" },
+    { "m": 62, "d": 1, "l": "ven" },
+    { "m": 64, "d": 1, "l": "op" },
+    { "m": 65, "d": 1, "l": "de" },
+    { "m": 67, "d": 2, "l": "top." },
+
+    { "m": 67, "d": 1, "l": "Loop" },
+    { "m": 65, "d": 1, "l": "de" },
+    { "m": 64, "d": 1, "l": "trap" },
+    { "m": 62, "d": 1, "l": "weer" },
+    { "m": 60, "d": 1, "l": "zach-" },
+    { "m": 62, "d": 1, "l": "tjes" },
+    { "m": 64, "d": 2, "l": "af," },
+
+    { "m": 65, "d": 1, "l": "wat" },
+    { "m": 64, "d": 1, "l": "een" },
+    { "m": 62, "d": 1, "l": "mooi" },
+    { "m": 62, "d": 1, "l": "be-" },
+    { "m": 60, "d": 4, "l": "gin!" }
+  ],
+  "lh": [
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 53, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 48, "d": 4 }
+  ]
+}

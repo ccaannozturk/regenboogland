@@ -1,0 +1,58 @@
+{
+  "id": "oefenliedje-2",
+  "title": "Huppelen in het gras",
+  "bpm": 96,
+  "beats": 4,
+  "level": 1,
+  "key": "C",
+  "source": "Regenboogland (eigen oefenliedje)",
+  "pic": "gras",
+  "lines": [7, 7, 7, 5],
+  "verses": [
+    "Huppel vrolijk door het gras,",
+    "met je laarsjes in de plas.",
+    "Spring maar hoog en spring maar laag,",
+    "spelen doen wij graag!"
+  ],
+  "notes": [
+    { "m": 60, "d": 1, "l": "Hup-" },
+    { "m": 64, "d": 1, "l": "pel" },
+    { "m": 67, "d": 1, "l": "vro-" },
+    { "m": 64, "d": 1, "l": "lijk" },
+    { "m": 65, "d": 1, "l": "door" },
+    { "m": 62, "d": 1, "l": "het" },
+    { "m": 60, "d": 2, "l": "gras," },
+
+    { "m": 62, "d": 1, "l": "met" },
+    { "m": 65, "d": 1, "l": "je" },
+    { "m": 67, "d": 1, "l": "laars-" },
+    { "m": 65, "d": 1, "l": "jes" },
+    { "m": 64, "d": 1, "l": "in" },
+    { "m": 62, "d": 1, "l": "de" },
+    { "m": 64, "d": 2, "l": "plas." },
+
+    { "m": 67, "d": 1, "l": "Spring" },
+    { "m": 64, "d": 1, "l": "maar" },
+    { "m": 67, "d": 1, "l": "hoog" },
+    { "m": 64, "d": 1, "l": "en" },
+    { "m": 65, "d": 1, "l": "spring" },
+    { "m": 62, "d": 1, "l": "maar" },
+    { "m": 65, "d": 2, "l": "laag," },
+
+    { "m": 64, "d": 1, "l": "spe-" },
+    { "m": 62, "d": 1, "l": "len" },
+    { "m": 64, "d": 1, "l": "doen" },
+    { "m": 62, "d": 1, "l": "wij" },
+    { "m": 60, "d": 4, "l": "graag!" }
+  ],
+  "lh": [
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 48, "d": 4 }
+  ]
+}

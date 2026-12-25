@@ -1,0 +1,7897 @@
+{
+"rhymes": [
+{
+"key": "at",
+"words": [
+"bad",
+"blad",
+"gat",
+"kat",
+"lat",
+"mat",
+"nat",
+"pad",
+"plat",
+"rat",
+"schat",
+"stad",
+"vat"
+],
+"pictured": [
+"bad",
+"blad",
+"gat",
+"kat",
+"mat",
+"nat",
+"rat",
+"stad",
+"vat"
+],
+"n": 13,
+"group": 7
+},
+{
+"key": "ouw",
+"words": [
+"blauw",
+"bouw",
+"flauw",
+"gauw",
+"gebouw",
+"grauw",
+"lauw",
+"mouw",
+"nauw",
+"pauw",
+"rauw",
+"touw",
+"vrouw"
+],
+"pictured": [
+"blauw",
+"gebouw",
+"pauw",
+"touw",
+"vrouw"
+],
+"n": 13,
+"group": 6
+},
+{
+"key": "ant",
+"words": [
+"diamant",
+"hand",
+"krant",
+"land",
+"mand",
+"olifant",
+"plant",
+"rand",
+"strand",
+"tand",
+"zand"
+],
+"pictured": [
+"diamant",
+"hand",
+"krant",
+"mand",
+"olifant",
+"plant",
+"strand",
+"tand",
+"zand"
+],
+"n": 11,
+"group": 6
+},
+{
+"key": "oon",
+"words": [
+"boon",
+"koptelefoon",
+"kroon",
+"megafoon",
+"microfoon",
+"saxofoon",
+"schoon",
+"telefoon",
+"toon",
+"xylofoon",
+"zoon"
+],
+"pictured": [
+"boon",
+"koptelefoon",
+"kroon",
+"megafoon",
+"microfoon",
+"saxofoon",
+"telefoon",
+"xylofoon"
+],
+"n": 11,
+"group": 8
+},
+{
+"key": "oot",
+"words": [
+"boot",
+"brood",
+"groot",
+"kippenpoot",
+"kokosnoot",
+"moot",
+"noot",
+"piloot",
+"poot",
+"rood",
+"stokbrood"
+],
+"pictured": [
+"boot",
+"brood",
+"groot",
+"kippenpoot",
+"kokosnoot",
+"noot",
+"piloot",
+"rood",
+"stokbrood"
+],
+"n": 11,
+"group": 6
+},
+{
+"key": "as",
+"words": [
+"das",
+"glas",
+"gras",
+"jas",
+"klas",
+"pas",
+"plas",
+"stropdas",
+"tas",
+"was"
+],
+"pictured": [
+"das",
+"glas",
+"gras",
+"jas",
+"stropdas",
+"tas"
+],
+"n": 10,
+"group": 6
+},
+{
+"key": "oen",
+"words": [
+"balletschoen",
+"doen",
+"groen",
+"handschoen",
+"hoen",
+"meloen",
+"schoen",
+"sportschoen",
+"watermeloen",
+"zoen"
+],
+"pictured": [
+"balletschoen",
+"groen",
+"handschoen",
+"meloen",
+"schoen",
+"sportschoen",
+"watermeloen"
+],
+"n": 10,
+"group": 7
+},
+{
+"key": "out",
+"words": [
+"astronaut",
+"bout",
+"fout",
+"goud",
+"hout",
+"koud",
+"mout",
+"oud",
+"woud",
+"zout"
+],
+"pictured": [
+"astronaut",
+"goud",
+"hout",
+"koud",
+"zout"
+],
+"n": 10,
+"group": 6
+},
+{
+"key": "aar",
+"words": [
+"adelaar",
+"daar",
+"gitaar",
+"jaar",
+"klaar",
+"paar",
+"schaar",
+"tovenaar",
+"zwaar"
+],
+"pictured": [
+"adelaar",
+"gitaar",
+"schaar",
+"tovenaar"
+],
+"n": 9,
+"group": 7
+},
+{
+"key": "ak",
+"words": [
+"bak",
+"dak",
+"gebak",
+"pak",
+"plak",
+"prullenbak",
+"slak",
+"tak",
+"zwak"
+],
+"pictured": [
+"dak",
+"gebak",
+"prullenbak",
+"slak",
+"tak",
+"zwak"
+],
+"n": 9,
+"group": 6
+},
+{
+"key": "et",
+"words": [
+"bankbiljet",
+"bed",
+"boeket",
+"net",
+"pet",
+"pret",
+"raket",
+"set",
+"wet"
+],
+"pictured": [
+"bankbiljet",
+"bed",
+"boeket",
+"pet",
+"raket"
+],
+"n": 9,
+"group": 7
+},
+{
+"key": "ij",
+"words": [
+"aardbei",
+"batterij",
+"blij",
+"ei",
+"kei",
+"mei",
+"rij",
+"vrij",
+"wei"
+],
+"pictured": [
+"aardbei",
+"batterij",
+"blij",
+"ei",
+"kei"
+],
+"n": 9,
+"group": 6
+},
+{
+"key": "ip",
+"words": [
+"hip",
+"kip",
+"knip",
+"lip",
+"pip",
+"schip",
+"tip",
+"wip",
+"zip"
+],
+"pictured": [
+"kip",
+"schip"
+],
+"n": 9,
+"group": 7
+},
+{
+"key": "uur",
+"words": [
+"buur",
+"duur",
+"huur",
+"muur",
+"puur",
+"schuur",
+"uur",
+"vuur",
+"zuur"
+],
+"pictured": [
+"muur",
+"schuur",
+"uur",
+"vuur",
+"zuur"
+],
+"n": 9,
+"group": 7
+},
+{
+"key": "ang",
+"words": [
+"bang",
+"gang",
+"lang",
+"rang",
+"slang",
+"vang",
+"wang",
+"zang"
+],
+"pictured": [
+"bang",
+"slang"
+],
+"n": 8,
+"group": 7
+},
+{
+"key": "ee",
+"words": [
+"fee",
+"mee",
+"nee",
+"slee",
+"thee",
+"trofee",
+"twee",
+"zee"
+],
+"pictured": [
+"fee",
+"nee",
+"slee",
+"thee",
+"trofee",
+"twee",
+"zee"
+],
+"n": 8,
+"group": 6
+},
+{
+"key": "ek",
+"words": [
+"bek",
+"gek",
+"hek",
+"lek",
+"nek",
+"rek",
+"spek",
+"trek"
+],
+"pictured": [
+"gek",
+"hek",
+"spek"
+],
+"n": 8,
+"group": 6
+},
+{
+"key": "ok",
+"words": [
+"blok",
+"bok",
+"hok",
+"klok",
+"kok",
+"mok",
+"rok",
+"sok"
+],
+"pictured": [
+"blok",
+"klok",
+"kok",
+"mok",
+"rok",
+"sok"
+],
+"n": 8,
+"group": 5
+},
+{
+"key": "am",
+"words": [
+"dam",
+"jam",
+"kam",
+"lam",
+"ram",
+"tram",
+"vlam"
+],
+"pictured": [
+"kam",
+"ram",
+"tram",
+"vlam"
+],
+"n": 7,
+"group": 5
+},
+{
+"key": "ank",
+"words": [
+"bank",
+"dank",
+"drank",
+"klank",
+"plank",
+"slank",
+"tank"
+],
+"pictured": [
+"bank"
+],
+"n": 7,
+"group": 7
+},
+{
+"key": "eer",
+"words": [
+"beer",
+"heer",
+"keer",
+"meer",
+"peer",
+"veer",
+"weer"
+],
+"pictured": [
+"beer",
+"peer",
+"veer"
+],
+"n": 7,
+"group": 4
+},
+{
+"key": "eet",
+"words": [
+"beet",
+"breed",
+"eet",
+"heet",
+"komeet",
+"magneet",
+"planeet"
+],
+"pictured": [
+"heet",
+"komeet",
+"magneet",
+"planeet"
+],
+"n": 7,
+"group": 6
+},
+{
+"key": "ier",
+"words": [
+"gier",
+"hier",
+"mier",
+"pier",
+"spier",
+"stier",
+"vier"
+],
+"pictured": [
+"mier",
+"vier"
+],
+"n": 7,
+"group": 6
+},
+{
+"key": "oek",
+"words": [
+"boek",
+"broek",
+"doek",
+"hoek",
+"koek",
+"pannenkoek",
+"zoek"
+],
+"pictured": [
+"boek",
+"broek",
+"doek",
+"koek",
+"pannenkoek"
+],
+"n": 7,
+"group": 4
+},
+{
+"key": "acht",
+"words": [
+"acht",
+"kracht",
+"macht",
+"nacht",
+"wacht",
+"zacht"
+],
+"pictured": [
+"acht",
+"nacht",
+"zacht"
+],
+"n": 6,
+"group": 7
+},
+{
+"key": "el",
+"words": [
+"bel",
+"fel",
+"snel",
+"tel",
+"wel",
+"zeepbel"
+],
+"pictured": [
+"bel",
+"snel",
+"zeepbel"
+],
+"n": 6,
+"group": 6
+},
+{
+"key": "ijn",
+"words": [
+"fijn",
+"fontein",
+"klein",
+"pijn",
+"rein",
+"trein"
+],
+"pictured": [
+"fontein",
+"klein",
+"trein"
+],
+"n": 6,
+"group": 6
+},
+{
+"key": "ol",
+"words": [
+"hol",
+"mol",
+"rol",
+"tol",
+"trol",
+"wol"
+],
+"pictured": [
+"mol",
+"rol",
+"tol",
+"trol",
+"wol"
+],
+"n": 6,
+"group": 5
+},
+{
+"key": "op",
+"words": [
+"kop",
+"mop",
+"pop",
+"schop",
+"stop",
+"top"
+],
+"pictured": [
+"kop",
+"pop",
+"stop"
+],
+"n": 6,
+"group": 7
+},
+{
+"key": "us",
+"words": [
+"brievenbus",
+"bus",
+"kus",
+"mus",
+"plus",
+"zus"
+],
+"pictured": [
+"brievenbus",
+"bus",
+"plus"
+],
+"n": 6,
+"group": 5
+},
+{
+"key": "aan",
+"words": [
+"banaan",
+"haan",
+"maan",
+"staan",
+"zwaan"
+],
+"pictured": [
+"banaan",
+"haan",
+"maan",
+"staan",
+"zwaan"
+],
+"n": 5,
+"group": 4
+},
+{
+"key": "aart",
+"words": [
+"appeltaart",
+"luipaard",
+"nijlpaard",
+"paard",
+"taart"
+],
+"pictured": [
+"appeltaart",
+"luipaard",
+"nijlpaard",
+"paard",
+"taart"
+],
+"n": 5,
+"group": 6
+},
+{
+"key": "aat",
+"words": [
+"gaat",
+"laat",
+"praat",
+"straat",
+"tomaat"
+],
+"pictured": [
+"straat",
+"tomaat"
+],
+"n": 5,
+"group": 6
+},
+{
+"key": "ap",
+"words": [
+"krab",
+"map",
+"pap",
+"sap",
+"trap"
+],
+"pictured": [
+"krab",
+"map"
+],
+"n": 5,
+"group": 4
+},
+{
+"key": "eel",
+"words": [
+"geel",
+"kameel",
+"kasteel",
+"speel",
+"veel"
+],
+"pictured": [
+"geel",
+"kameel",
+"kasteel"
+],
+"n": 5,
+"group": 6
+},
+{
+"key": "es",
+"words": [
+"bes",
+"fles",
+"les",
+"mes",
+"zes"
+],
+"pictured": [
+"fles",
+"mes",
+"zes"
+],
+"n": 5,
+"group": 6
+},
+{
+"key": "il",
+"words": [
+"bril",
+"gil",
+"krokodil",
+"stil",
+"zonnebril"
+],
+"pictured": [
+"bril",
+"krokodil",
+"stil",
+"zonnebril"
+],
+"n": 5,
+"group": 6
+},
+{
+"key": "im",
+"words": [
+"kim",
+"klim",
+"schim",
+"sim",
+"slim"
+],
+"pictured": [
+"slim"
+],
+"n": 5,
+"group": 7
+},
+{
+"key": "ing",
+"words": [
+"ding",
+"kring",
+"ring",
+"spring",
+"zing"
+],
+"pictured": [
+"ring"
+],
+"n": 5,
+"group": 7
+},
+{
+"key": "int",
+"words": [
+"kind",
+"lint",
+"tint",
+"vind",
+"wind"
+],
+"pictured": [
+"kind",
+"lint",
+"wind"
+],
+"n": 5,
+"group": 5
+},
+{
+"key": "oep",
+"words": [
+"groep",
+"loep",
+"roep",
+"snoep",
+"soep"
+],
+"pictured": [
+"loep",
+"snoep",
+"soep"
+],
+"n": 5,
+"group": 6
+},
+{
+"key": "os",
+"words": [
+"bos",
+"los",
+"mos",
+"os",
+"vos"
+],
+"pictured": [
+"bos",
+"os",
+"vos"
+],
+"n": 5,
+"group": 5
+},
+{
+"key": "ot",
+"words": [
+"bot",
+"dot",
+"pot",
+"rot",
+"slot"
+],
+"pictured": [
+"bot",
+"pot",
+"slot"
+],
+"n": 5,
+"group": 5
+},
+{
+"key": "aach",
+"words": [
+"draag",
+"graag",
+"laag",
+"zaag"
+],
+"pictured": [
+"laag",
+"zaag"
+],
+"n": 4,
+"group": 6
+},
+{
+"key": "aak",
+"words": [
+"draak",
+"haak",
+"maak",
+"vaak"
+],
+"pictured": [
+"draak",
+"haak"
+],
+"n": 4,
+"group": 3
+},
+{
+"key": "al",
+"words": [
+"bal",
+"kwal",
+"smal",
+"val"
+],
+"pictured": [
+"bal",
+"kwal"
+],
+"n": 4,
+"group": 5
+},
+{
+"key": "art",
+"words": [
+"hard",
+"hart",
+"start",
+"zwart"
+],
+"pictured": [
+"hard",
+"hart",
+"start",
+"zwart"
+],
+"n": 4,
+"group": 4
+},
+{
+"key": "ast",
+"words": [
+"kast",
+"kwast",
+"mast",
+"vast"
+],
+"pictured": [
+"kast",
+"kwast"
+],
+"n": 4,
+"group": 4
+},
+{
+"key": "een",
+"words": [
+"been",
+"geen",
+"steen",
+"teen"
+],
+"pictured": [
+"been",
+"steen"
+],
+"n": 4,
+"group": 6
+},
+{
+"key": "en",
+"words": [
+"den",
+"pen",
+"ten",
+"wen"
+],
+"pictured": [
+"den",
+"pen"
+],
+"n": 4,
+"group": 4
+},
+{
+"key": "ep",
+"words": [
+"heb",
+"schep",
+"spinnenweb",
+"step"
+],
+"pictured": [
+"schep",
+"spinnenweb",
+"step"
+],
+"n": 4,
+"group": 7
+},
+{
+"key": "erk",
+"words": [
+"kerk",
+"perk",
+"sterk",
+"werk"
+],
+"pictured": [
+"kerk",
+"sterk"
+],
+"n": 4,
+"group": 4
+},
+{
+"key": "eur",
+"words": [
+"deur",
+"kleur",
+"monteur",
+"zeur"
+],
+"pictured": [
+"deur",
+"kleur",
+"monteur"
+],
+"n": 4,
+"group": 5
+},
+{
+"key": "ik",
+"words": [
+"blik",
+"dik",
+"mik",
+"tik"
+],
+"pictured": [
+"blik"
+],
+"n": 4,
+"group": 5
+},
+{
+"key": "in",
+"words": [
+"kin",
+"min",
+"spin",
+"zin"
+],
+"pictured": [
+"min",
+"spin"
+],
+"n": 4,
+"group": 3
+},
+{
+"key": "oet",
+"words": [
+"doet",
+"goed",
+"hoed",
+"voet"
+],
+"pictured": [
+"goed",
+"hoed",
+"voet"
+],
+"n": 4,
+"group": 6
+},
+{
+"key": "om",
+"words": [
+"bom",
+"dom",
+"gom",
+"krom"
+],
+"pictured": [],
+"n": 4,
+"group": 6
+},
+{
+"key": "on",
+"words": [
+"bon",
+"ton",
+"won",
+"zon"
+],
+"pictured": [
+"bon",
+"zon"
+],
+"n": 4,
+"group": 4
+},
+{
+"key": "oom",
+"words": [
+"boom",
+"oom",
+"room",
+"stoom"
+],
+"pictured": [
+"boom"
+],
+"n": 4,
+"group": 2
+},
+{
+"key": "oor",
+"words": [
+"hoor",
+"koor",
+"oor",
+"spoor"
+],
+"pictured": [
+"oor",
+"spoor"
+],
+"n": 4,
+"group": 3
+},
+{
+"key": "uit",
+"words": [
+"fluit",
+"kruid",
+"ruit",
+"sluit"
+],
+"pictured": [
+"fluit",
+"kruid",
+"ruit"
+],
+"n": 4,
+"group": 6
+},
+{
+"key": "a",
+"words": [
+"ja",
+"sla",
+"sta"
+],
+"pictured": [
+"ja",
+"sla"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "aal",
+"words": [
+"liniaal",
+"sandaal",
+"sjaal"
+],
+"pictured": [
+"liniaal",
+"sjaal"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "aap",
+"words": [
+"aap",
+"schaap",
+"slaap"
+],
+"pictured": [
+"aap",
+"schaap"
+],
+"n": 3,
+"group": 7
+},
+{
+"key": "aars",
+"words": [
+"kaars",
+"laars",
+"paars"
+],
+"pictured": [
+"kaars",
+"laars",
+"paars"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "ach",
+"words": [
+"dag",
+"lach",
+"vlag"
+],
+"pictured": [
+"dag",
+"vlag"
+],
+"n": 3,
+"group": 7
+},
+{
+"key": "echt",
+"words": [
+"echt",
+"recht",
+"slecht"
+],
+"pictured": [
+"slecht"
+],
+"n": 3,
+"group": 7
+},
+{
+"key": "ees",
+"words": [
+"hees",
+"lees",
+"vlees"
+],
+"pictured": [
+"vlees"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "ekker",
+"words": [
+"lekker",
+"stekker",
+"wekker"
+],
+"pictured": [
+"lekker",
+"stekker",
+"wekker"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "er",
+"words": [
+"per",
+"ster",
+"ver"
+],
+"pictured": [
+"ster"
+],
+"n": 3,
+"group": 2
+},
+{
+"key": "ers",
+"words": [
+"kers",
+"pers",
+"vers"
+],
+"pictured": [
+"kers"
+],
+"n": 3,
+"group": 1
+},
+{
+"key": "eus",
+"words": [
+"keus",
+"neus",
+"reus"
+],
+"pictured": [
+"neus"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "ief",
+"words": [
+"brief",
+"dief",
+"lief"
+],
+"pictured": [
+"brief",
+"lief"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "iek",
+"words": [
+"fabriek",
+"piek",
+"ziek"
+],
+"pictured": [
+"fabriek",
+"ziek"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "ift",
+"words": [
+"lift",
+"schrift",
+"stift"
+],
+"pictured": [
+"lift",
+"schrift"
+],
+"n": 3,
+"group": 7
+},
+{
+"key": "ijf",
+"words": [
+"lijf",
+"schrijf",
+"vijf"
+],
+"pictured": [
+"vijf"
+],
+"n": 3,
+"group": 7
+},
+{
+"key": "ijk",
+"words": [
+"dijk",
+"eik",
+"kijk"
+],
+"pictured": [
+"eik"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "ijl",
+"words": [
+"peil",
+"steil",
+"zeil"
+],
+"pictured": [],
+"n": 3,
+"group": 6
+},
+{
+"key": "is",
+"words": [
+"hagedis",
+"mis",
+"vis"
+],
+"pictured": [
+"hagedis",
+"vis"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "it",
+"words": [
+"bit",
+"fit",
+"wit"
+],
+"pictured": [
+"wit"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "oel",
+"words": [
+"doel",
+"paddenstoel",
+"stoel"
+],
+"pictured": [
+"doel",
+"paddenstoel",
+"stoel"
+],
+"n": 3,
+"group": 5
+},
+{
+"key": "oer",
+"words": [
+"boer",
+"broer",
+"stoer"
+],
+"pictured": [
+"boer",
+"stoer"
+],
+"n": 3,
+"group": 3
+},
+{
+"key": "ong",
+"words": [
+"jong",
+"long",
+"tong"
+],
+"pictured": [
+"long",
+"tong"
+],
+"n": 3,
+"group": 7
+},
+{
+"key": "ont",
+"words": [
+"hond",
+"mond",
+"rond"
+],
+"pictured": [
+"hond",
+"mond"
+],
+"n": 3,
+"group": 4
+},
+{
+"key": "ooch",
+"words": [
+"droog",
+"hoog",
+"oog"
+],
+"pictured": [
+"droog",
+"hoog",
+"oog"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "oop",
+"words": [
+"bioscoop",
+"loop",
+"microscoop"
+],
+"pictured": [
+"bioscoop",
+"microscoop"
+],
+"n": 3,
+"group": 8
+},
+{
+"key": "oos",
+"words": [
+"boos",
+"doos",
+"roos"
+],
+"pictured": [
+"boos",
+"doos",
+"roos"
+],
+"n": 3,
+"group": 3
+},
+{
+"key": "uch",
+"words": [
+"brug",
+"mug",
+"rug"
+],
+"pictured": [
+"brug",
+"mug"
+],
+"n": 3,
+"group": 6
+},
+{
+"key": "uik",
+"words": [
+"buik",
+"duik",
+"luik"
+],
+"pictured": [],
+"n": 3,
+"group": 6
+},
+{
+"key": "uim",
+"words": [
+"duim",
+"ruim",
+"schuim"
+],
+"pictured": [
+"duim"
+],
+"n": 3,
+"group": 7
+}
+],
+"themes": [
+{
+"id": "huis",
+"title": "In huis",
+"words": [
+"bad",
+"bank",
+"bankbiljet",
+"batterij",
+"bed",
+"beker",
+"bel",
+"bestek",
+"bezem",
+"blik",
+"boek",
+"bon",
+"bord",
+"brief",
+"brievenbus",
+"camera",
+"computer",
+"dak",
+"deur",
+"deurbel",
+"deurmat",
+"doek",
+"doos",
+"douche",
+"emmer",
+"euro",
+"fles",
+"garen",
+"geld",
+"glas",
+"huis",
+"jampot",
+"kaars",
+"kalender",
+"kam",
+"kast",
+"kist",
+"klok",
+"kop",
+"krant",
+"kruk",
+"lamp",
+"laptop",
+"lepel",
+"leunstoel",
+"mand",
+"mat",
+"mes",
+"mobiel",
+"mok",
+"munt",
+"muur",
+"naald",
+"pan",
+"pinpas",
+"post",
+"pot",
+"printer",
+"prullenbak",
+"raam",
+"radio",
+"rol",
+"schaar",
+"schilderij",
+"sleutel",
+"slot",
+"spelcomputer",
+"spiegel",
+"spons",
+"stekker",
+"stoel",
+"tandenborstel",
+"telefoon",
+"televisie",
+"theepot",
+"toilet",
+"touw",
+"uurwerk",
+"vaas",
+"vat",
+"vork",
+"vuur",
+"vuurtje",
+"wekker",
+"winkelwagen",
+"wol",
+"zandloper",
+"zeep",
+"zeepbel"
+]
+},
+{
+"id": "dieren",
+"title": "Dieren",
+"words": [
+"aap",
+"adelaar",
+"beer",
+"bever",
+"bizon",
+"buffel",
+"das",
+"dinosaurus",
+"dodo",
+"dolfijn",
+"draak",
+"dromedaris",
+"duif",
+"eekhoorn",
+"eenhoorn",
+"egel",
+"eland",
+"ezel",
+"flamingo",
+"garnaal",
+"geit",
+"giraf",
+"gorilla",
+"goudvis",
+"haai",
+"hagedis",
+"hamster",
+"hert",
+"hond",
+"ijsbeer",
+"inktvis",
+"kameel",
+"kangoeroe",
+"kat",
+"kikker",
+"koala",
+"koe",
+"kogelvis",
+"konijn",
+"krab",
+"kreeft",
+"krokodil",
+"kwal",
+"lama",
+"langhals",
+"leeuw",
+"luiaard",
+"luipaard",
+"mammoet",
+"merel",
+"mol",
+"muis",
+"neushoorn",
+"nijlpaard",
+"octopus",
+"olifant",
+"os",
+"otter",
+"paard",
+"panda",
+"papegaai",
+"pauw",
+"pinguïn",
+"poes",
+"pony",
+"ram",
+"rat",
+"schaap",
+"schildpad",
+"slang",
+"stinkdier",
+"tijger",
+"uil",
+"varken",
+"vis",
+"vleermuis",
+"vogel",
+"vos",
+"walvis",
+"wasbeer",
+"wolf",
+"zebra",
+"zeehond",
+"zwaan"
+]
+},
+{
+"id": "eten",
+"title": "Eten",
+"words": [
+"aardappel",
+"aardbei",
+"ananas",
+"appel",
+"appeltaart",
+"avocado",
+"banaan",
+"bestek",
+"blik",
+"boon",
+"bord",
+"bosbes",
+"boter",
+"boterham",
+"broccoli",
+"brood",
+"chocolade",
+"citroen",
+"croissant",
+"cupcake",
+"donut",
+"druif",
+"ei",
+"eitje",
+"friet",
+"gebak",
+"hamburger",
+"honing",
+"hotdog",
+"ijs",
+"ijsblokje",
+"jampot",
+"kaas",
+"kastanje",
+"kers",
+"kippenpoot",
+"kiwi",
+"knoflook",
+"koek",
+"koekje",
+"kokosnoot",
+"komkommer",
+"krakeling",
+"kruid",
+"lekker",
+"lepel",
+"limoen",
+"lolly",
+"mango",
+"melk",
+"meloen",
+"mes",
+"olijf",
+"pan",
+"pannenkoek",
+"paprika",
+"pasta",
+"peer",
+"peper",
+"peul",
+"pinda",
+"pizza",
+"popcorn",
+"pot",
+"pudding",
+"rijst",
+"salade",
+"sinaasappel",
+"sla",
+"snoep",
+"soep",
+"spek",
+"stokbrood",
+"taart",
+"tomaat",
+"ui",
+"vlees",
+"vork",
+"wafel",
+"watermeloen",
+"wortel",
+"yoghurt",
+"zout"
+]
+},
+{
+"id": "natuur",
+"title": "Natuur",
+"words": [
+"aarde",
+"baksteen",
+"berg",
+"blad",
+"bloem",
+"bloesem",
+"boom",
+"bos",
+"cactus",
+"dag",
+"den",
+"druppel",
+"eik",
+"eiland",
+"golf",
+"gras",
+"hert",
+"heuvel",
+"hout",
+"hut",
+"ijsblokje",
+"kastanje",
+"kei",
+"klaver",
+"lucht",
+"maan",
+"nacht",
+"nest",
+"paddenstoel",
+"palmboom",
+"regenboog",
+"roos",
+"sneeuw",
+"sneeuwvlok",
+"steen",
+"ster",
+"strand",
+"tak",
+"tent",
+"tuin",
+"tulp",
+"veer",
+"vlam",
+"vlieger",
+"vulkaan",
+"vuur",
+"vuurtje",
+"woestijn",
+"wolk",
+"zand",
+"zee",
+"zon",
+"zonnebloem",
+"zonsopgang"
+]
+},
+{
+"id": "voertuigen",
+"title": "Voertuigen",
+"words": [
+"ambulance",
+"anker",
+"auto",
+"autobus",
+"autoped",
+"autosleutel",
+"benzinepomp",
+"bestelauto",
+"boot",
+"brandweerauto",
+"brommer",
+"bus",
+"bushalte",
+"fiets",
+"helikopter",
+"helm",
+"kabelbaan",
+"kano",
+"kar",
+"koffer",
+"metro",
+"motor",
+"parachute",
+"politieauto",
+"raceauto",
+"raket",
+"schip",
+"slee",
+"sneltrein",
+"spoor",
+"station",
+"step",
+"stoomtrein",
+"stoplicht",
+"straat",
+"tankstation",
+"tankwagen",
+"taxi",
+"tractor",
+"tram",
+"trein",
+"veerboot",
+"vliegtuig",
+"vrachtwagen",
+"weg",
+"wiel",
+"winkelwagen",
+"zeilboot"
+]
+},
+{
+"id": "school",
+"title": "School",
+"words": [
+"agenda",
+"boek",
+"brief",
+"computer",
+"gum",
+"juf",
+"kleur",
+"kleurboek",
+"kleurplaat",
+"kleurpotlood",
+"knippen",
+"krijtje",
+"kwast",
+"laptop",
+"leerling",
+"lezen",
+"liniaal",
+"loep",
+"map",
+"microscoop",
+"palet",
+"paperclip",
+"pen",
+"potlood",
+"printer",
+"punaise",
+"rugzak",
+"schaar",
+"school",
+"schrift",
+"schrijven",
+"tekenen",
+"tellen",
+"vinkje",
+"vulpen",
+"wereldbol",
+"wereldkaart"
+]
+},
+{
+"id": "plaatsen",
+"title": "Plaatsen",
+"words": [
+"achtbaan",
+"bioscoop",
+"bouwplaats",
+"brug",
+"bushalte",
+"buurt",
+"circus",
+"dorp",
+"draaimolen",
+"eiland",
+"fabriek",
+"fontein",
+"gebouw",
+"glijbaan",
+"hek",
+"hotel",
+"huis",
+"hut",
+"kasteel",
+"kerk",
+"lift",
+"reuzenrad",
+"schommel",
+"school",
+"schuur",
+"stad",
+"station",
+"straat",
+"strand",
+"tent",
+"tuin",
+"vlag",
+"wereldkaart",
+"winkel",
+"ziekenhuis"
+]
+},
+{
+"id": "kleding",
+"title": "Kleren",
+"words": [
+"badpak",
+"balletschoen",
+"bril",
+"broek",
+"diamant",
+"doktersjas",
+"handschoen",
+"helm",
+"hesje",
+"hoed",
+"horloge",
+"jas",
+"jurk",
+"ketting",
+"koffer",
+"kous",
+"kroon",
+"laars",
+"lint",
+"muts",
+"paraplu",
+"pet",
+"riem",
+"ring",
+"rok",
+"rugzak",
+"schoen",
+"shirt",
+"sjaal",
+"slipper",
+"sok",
+"sportschoen",
+"stropdas",
+"tas",
+"zonnebril"
+]
+},
+{
+"id": "acties",
+"title": "Doen",
+"words": [
+"bellen",
+"bouwen",
+"dansen",
+"denken",
+"fietsen",
+"gapen",
+"huilen",
+"jongleren",
+"juichen",
+"kijken",
+"klappen",
+"klimmen",
+"knipogen",
+"knippen",
+"knuffelen",
+"kussen",
+"lachen",
+"lezen",
+"lopen",
+"niezen",
+"poetsen",
+"rennen",
+"schrijven",
+"slapen",
+"staan",
+"surfen",
+"tekenen",
+"tellen",
+"tillen",
+"trouwen",
+"vissen",
+"wijzen",
+"zoeken",
+"zwaaien",
+"zwemmen"
+]
+},
+{
+"id": "lichaam",
+"title": "Lichaam",
+"words": [
+"arm",
+"bad",
+"been",
+"bot",
+"bril",
+"douche",
+"duim",
+"hand",
+"hart",
+"kam",
+"long",
+"mond",
+"neus",
+"oog",
+"oor",
+"pleister",
+"spons",
+"tand",
+"tandenborstel",
+"thermometer",
+"toilet",
+"tong",
+"vinger",
+"voet",
+"voetstappen",
+"zeep",
+"zonnebril"
+]
+},
+{
+"id": "woordjes",
+"title": "Woordjes",
+"words": [
+"binnen",
+"buiten",
+"dicht",
+"droog",
+"gat",
+"goed",
+"groot",
+"hard",
+"hoog",
+"ja",
+"klein",
+"laag",
+"langzaam",
+"licht",
+"min",
+"nat",
+"nee",
+"open",
+"plus",
+"slecht",
+"snel",
+"start",
+"sterk",
+"stop",
+"zacht",
+"zuur",
+"zwak"
+]
+},
+{
+"id": "speelgoed",
+"title": "Speelgoed",
+"words": [
+"achtbaan",
+"autoped",
+"bal",
+"basketbal",
+"blok",
+"dobbelsteen",
+"draaimolen",
+"frisbee",
+"glijbaan",
+"jojo",
+"kist",
+"knuffel",
+"pion",
+"pop",
+"puzzel",
+"reuzenrad",
+"schommel",
+"slee",
+"spelcomputer",
+"step",
+"tol",
+"toverstaf",
+"vlag",
+"vlieger",
+"voetbal",
+"zeepbel"
+]
+},
+{
+"id": "zee",
+"title": "Zee en water",
+"words": [
+"anker",
+"boot",
+"dolfijn",
+"garnaal",
+"golf",
+"goudvis",
+"haai",
+"inktvis",
+"kano",
+"kogelvis",
+"krab",
+"kreeft",
+"kwal",
+"octopus",
+"schelp",
+"schildpad",
+"schip",
+"veerboot",
+"vis",
+"walvis",
+"zee",
+"zeehond",
+"zeilboot"
+]
+},
+{
+"id": "mensen",
+"title": "Mensen",
+"words": [
+"baby",
+"clown",
+"dwerg",
+"engel",
+"fee",
+"jongen",
+"kerstman",
+"kind",
+"koning",
+"leerling",
+"mama",
+"man",
+"meisje",
+"oma",
+"opa",
+"papa",
+"prins",
+"prinses",
+"robot",
+"spook",
+"tovenaar",
+"vrouw"
+]
+},
+{
+"id": "gevoelens",
+"title": "Gevoelens",
+"words": [
+"bang",
+"bezorgd",
+"blij",
+"boos",
+"gek",
+"heet",
+"huilen",
+"jammer",
+"koud",
+"lachen",
+"lekker",
+"lief",
+"moe",
+"slim",
+"stil",
+"stoer",
+"verbaasd",
+"verdrietig",
+"verkouden",
+"verliefd",
+"vies",
+"ziek"
+]
+},
+{
+"id": "planten",
+"title": "Planten en bloemen",
+"words": [
+"blad",
+"bloem",
+"bloesem",
+"boeket",
+"boom",
+"bos",
+"cactus",
+"den",
+"eik",
+"gras",
+"kerstboom",
+"klaver",
+"kruid",
+"palmboom",
+"plant",
+"plantje",
+"roos",
+"tak",
+"tulp",
+"zonnebloem"
+]
+},
+{
+"id": "boerderij",
+"title": "Boerderij",
+"words": [
+"boer",
+"eend",
+"ei",
+"ezel",
+"gans",
+"geit",
+"haan",
+"hek",
+"kalkoen",
+"kip",
+"koe",
+"kuiken",
+"os",
+"paard",
+"pony",
+"ram",
+"schaap",
+"schuur",
+"tractor",
+"varken"
+]
+},
+{
+"id": "vogels",
+"title": "Vogels",
+"words": [
+"adelaar",
+"dodo",
+"duif",
+"eend",
+"flamingo",
+"gans",
+"haan",
+"kalkoen",
+"kip",
+"kuiken",
+"merel",
+"nest",
+"papegaai",
+"pauw",
+"pinguïn",
+"uil",
+"veer",
+"vleermuis",
+"vogel",
+"zwaan"
+]
+},
+{
+"id": "feest",
+"title": "Feest",
+"words": [
+"ballon",
+"bruiloft",
+"cadeau",
+"circus",
+"clown",
+"cupcake",
+"film",
+"kaars",
+"kaartje",
+"kerstboom",
+"kerstman",
+"lint",
+"medaille",
+"pompoen",
+"sneeuwpop",
+"taart",
+"trofee",
+"vuurpijl",
+"vuurwerk"
+]
+},
+{
+"id": "tijd",
+"title": "Tijd",
+"words": [
+"avond",
+"dag",
+"herfst",
+"horloge",
+"kalender",
+"klok",
+"lente",
+"minuut",
+"nacht",
+"ochtend",
+"uur",
+"uurtje",
+"uurwerk",
+"wekker",
+"winter",
+"zandloper",
+"zomer",
+"zonsopgang"
+]
+},
+{
+"id": "weer",
+"title": "Weer",
+"words": [
+"bliksem",
+"heet",
+"herfst",
+"koud",
+"lente",
+"lucht",
+"paraplu",
+"regen",
+"regenboog",
+"sneeuw",
+"sneeuwpop",
+"sneeuwvlok",
+"wind",
+"windhoos",
+"winter",
+"wolk",
+"zomer",
+"zon"
+]
+},
+{
+"id": "fruit",
+"title": "Fruit",
+"words": [
+"aardbei",
+"ananas",
+"appel",
+"avocado",
+"banaan",
+"bosbes",
+"citroen",
+"druif",
+"kers",
+"kiwi",
+"kokosnoot",
+"limoen",
+"mango",
+"meloen",
+"peer",
+"sinaasappel",
+"watermeloen"
+]
+},
+{
+"id": "sport",
+"title": "Sport",
+"words": [
+"bal",
+"basketbal",
+"brons",
+"doel",
+"frisbee",
+"goud",
+"honkbal",
+"medaille",
+"rolschaats",
+"schaats",
+"ski",
+"surfen",
+"tennis",
+"trofee",
+"voetbal",
+"volleybal",
+"zilver"
+]
+},
+{
+"id": "sprookjes",
+"title": "Sprookjes",
+"words": [
+"draak",
+"dwerg",
+"eenhoorn",
+"engel",
+"fee",
+"kasteel",
+"koning",
+"kroon",
+"prins",
+"prinses",
+"spook",
+"tovenaar",
+"toverstaf",
+"trol",
+"zeemeermin"
+]
+},
+{
+"id": "groente",
+"title": "Groente",
+"words": [
+"aardappel",
+"boon",
+"broccoli",
+"knoflook",
+"komkommer",
+"paddenstoel",
+"paprika",
+"peper",
+"peul",
+"pompoen",
+"salade",
+"sla",
+"tomaat",
+"ui",
+"wortel"
+]
+},
+{
+"id": "gereedschap",
+"title": "Gereedschap",
+"words": [
+"baksteen",
+"batterij",
+"haak",
+"hamer",
+"kijker",
+"kompas",
+"ladder",
+"loep",
+"magneet",
+"schep",
+"schroef",
+"stekker",
+"tandwiel",
+"zaag",
+"zaklamp"
+]
+},
+{
+"id": "muziek",
+"title": "Muziek",
+"words": [
+"bel",
+"fluit",
+"gitaar",
+"koptelefoon",
+"megafoon",
+"microfoon",
+"noot",
+"piano",
+"radio",
+"saxofoon",
+"trommel",
+"trompet",
+"viool",
+"xylofoon",
+"zanger"
+]
+},
+{
+"id": "kleuren",
+"title": "Kleuren",
+"words": [
+"blauw",
+"brons",
+"bruin",
+"geel",
+"goud",
+"grijs",
+"groen",
+"oranje",
+"paars",
+"rood",
+"roze",
+"wit",
+"zilver",
+"zwart"
+]
+},
+{
+"id": "beroepen",
+"title": "Beroepen",
+"words": [
+"agent",
+"astronaut",
+"boer",
+"bouwvakker",
+"brandweerman",
+"dokter",
+"doktersjas",
+"juf",
+"kok",
+"monteur",
+"piloot",
+"schilder",
+"zanger"
+]
+},
+{
+"id": "insecten",
+"title": "Kriebeldiertjes",
+"words": [
+"bij",
+"kever",
+"lieveheersbeestje",
+"mier",
+"mug",
+"slak",
+"spin",
+"spinnenweb",
+"sprinkhaan",
+"vlieg",
+"vlinder",
+"worm"
+]
+},
+{
+"id": "drinken",
+"title": "Drinken",
+"words": [
+"beker",
+"druppel",
+"fles",
+"glas",
+"kop",
+"melk",
+"mok",
+"thee",
+"theepot",
+"yoghurt"
+]
+},
+{
+"id": "getallen",
+"title": "Getallen",
+"words": [
+"acht",
+"drie",
+"negen",
+"tien",
+"twee",
+"vier",
+"vijf",
+"zes",
+"zeven"
+]
+},
+{
+"id": "ruimte",
+"title": "Ruimte",
+"words": [
+"aarde",
+"astronaut",
+"komeet",
+"maan",
+"melkweg",
+"planeet",
+"raket",
+"ster",
+"zon"
+]
+},
+{
+"id": "huisdieren",
+"title": "Huisdieren",
+"words": [
+"hamster",
+"hond",
+"kat",
+"konijn",
+"muis",
+"poes"
+]
+},
+{
+"id": "vormen",
+"title": "Vormen",
+"words": [
+"cirkel",
+"driehoek",
+"hart",
+"ruit",
+"ster",
+"vierkant"
+]
+},
+{
+"id": "richtingen",
+"title": "Richtingen",
+"words": [
+"boven",
+"links",
+"omhoog",
+"omlaag",
+"onder",
+"rechts"
+]
+}
+],
+"opposites": [
+{
+"a": "heet",
+"b": "koud"
+},
+{
+"a": "blij",
+"b": "boos"
+},
+{
+"a": "blij",
+"b": "ziek"
+},
+{
+"a": "open",
+"b": "dicht"
+},
+{
+"a": "boven",
+"b": "onder"
+},
+{
+"a": "links",
+"b": "rechts"
+},
+{
+"a": "ja",
+"b": "nee"
+},
+{
+"a": "goed",
+"b": "slecht"
+},
+{
+"a": "plus",
+"b": "min"
+},
+{
+"a": "start",
+"b": "stop"
+},
+{
+"a": "hard",
+"b": "zacht"
+},
+{
+"a": "groot",
+"b": "klein"
+},
+{
+"a": "dag",
+"b": "nacht"
+},
+{
+"a": "ochtend",
+"b": "avond"
+},
+{
+"a": "zomer",
+"b": "winter"
+},
+{
+"a": "zon",
+"b": "maan"
+},
+{
+"a": "lachen",
+"b": "huilen"
+},
+{
+"a": "omhoog",
+"b": "omlaag"
+},
+{
+"a": "man",
+"b": "vrouw"
+},
+{
+"a": "jongen",
+"b": "meisje"
+},
+{
+"a": "opa",
+"b": "oma"
+},
+{
+"a": "prins",
+"b": "prinses"
+},
+{
+"a": "haan",
+"b": "kip"
+},
+{
+"a": "ram",
+"b": "schaap"
+},
+{
+"a": "snel",
+"b": "langzaam"
+},
+{
+"a": "wit",
+"b": "zwart"
+},
+{
+"a": "lekker",
+"b": "vies"
+},
+{
+"a": "zon",
+"b": "regen"
+},
+{
+"a": "droog",
+"b": "nat"
+},
+{
+"a": "binnen",
+"b": "buiten"
+},
+{
+"a": "blij",
+"b": "bang"
+},
+{
+"a": "bang",
+"b": "stoer"
+},
+{
+"a": "ijs",
+"b": "vuur"
+},
+{
+"a": "hoog",
+"b": "laag"
+},
+{
+"a": "sterk",
+"b": "zwak"
+},
+{
+"a": "lente",
+"b": "herfst"
+},
+{
+"a": "slapen",
+"b": "rennen"
+},
+{
+"a": "moe",
+"b": "blij"
+},
+{
+"a": "stil",
+"b": "hard"
+},
+{
+"a": "boos",
+"b": "lief"
+},
+{
+"a": "mama",
+"b": "papa"
+},
+{
+"a": "baby",
+"b": "opa"
+}
+],
+"oddOneOut": [
+{
+"id": "natuur",
+"title": "Natuur",
+"words": [
+"baksteen",
+"berg",
+"boom",
+"bos",
+"cactus",
+"den",
+"druppel",
+"eik",
+"eiland",
+"golf",
+"gras",
+"heuvel",
+"hout",
+"kastanje",
+"kei",
+"lucht",
+"maan",
+"palmboom",
+"steen",
+"ster",
+"strand",
+"tak",
+"tuin",
+"vlam",
+"vulkaan",
+"vuur",
+"vuurtje",
+"woestijn",
+"zand",
+"zee",
+"zonsopgang"
+]
+},
+{
+"id": "huis",
+"title": "In huis",
+"words": [
+"bad",
+"bank",
+"bankbiljet",
+"batterij",
+"bed",
+"beker",
+"bestek",
+"bezem",
+"blik",
+"bon",
+"bord",
+"brief",
+"brievenbus",
+"camera",
+"computer",
+"dak",
+"deur",
+"deurbel",
+"deurmat",
+"doek",
+"doos",
+"douche",
+"emmer",
+"euro",
+"fles",
+"garen",
+"geld",
+"glas",
+"huis",
+"jampot",
+"kaars",
+"kalender",
+"kam",
+"kast",
+"kist",
+"klok",
+"kop",
+"krant",
+"kruk",
+"lamp",
+"laptop",
+"lepel",
+"leunstoel",
+"mand",
+"mat",
+"mes",
+"mobiel",
+"mok",
+"munt",
+"muur",
+"naald",
+"pan",
+"pinpas",
+"post",
+"pot",
+"printer",
+"prullenbak",
+"raam",
+"radio",
+"rol",
+"schilderij",
+"sleutel",
+"slot",
+"spiegel",
+"spons",
+"stekker",
+"stoel",
+"tandenborstel",
+"telefoon",
+"televisie",
+"theepot",
+"toilet",
+"touw",
+"vaas",
+"vat",
+"vork",
+"wekker",
+"winkelwagen",
+"wol",
+"zandloper",
+"zeep",
+"zeepbel"
+]
+},
+{
+"id": "boerderij",
+"title": "Boerderij",
+"words": [
+"eend",
+"ei",
+"ezel",
+"gans",
+"geit",
+"haan",
+"hek",
+"kalkoen",
+"kip",
+"koe",
+"kuiken",
+"os",
+"paard",
+"pony",
+"ram",
+"schaap",
+"schuur",
+"varken"
+]
+},
+{
+"id": "zee",
+"title": "Zee en water",
+"words": [
+"dolfijn",
+"garnaal",
+"haai",
+"inktvis",
+"kogelvis",
+"krab",
+"kreeft",
+"kwal",
+"octopus",
+"schelp",
+"schildpad",
+"vis",
+"walvis",
+"zeehond"
+]
+},
+{
+"id": "dieren",
+"title": "Dieren",
+"words": [
+"aap",
+"beer",
+"bever",
+"bizon",
+"buffel",
+"das",
+"dinosaurus",
+"dodo",
+"dromedaris",
+"eekhoorn",
+"egel",
+"eland",
+"giraf",
+"gorilla",
+"goudvis",
+"hagedis",
+"hert",
+"ijsbeer",
+"kameel",
+"kangoeroe",
+"kikker",
+"koala",
+"krokodil",
+"lama",
+"langhals",
+"leeuw",
+"luiaard",
+"luipaard",
+"mammoet",
+"mol",
+"muis",
+"neushoorn",
+"nijlpaard",
+"olifant",
+"otter",
+"panda",
+"pinguïn",
+"rat",
+"slang",
+"stinkdier",
+"tijger",
+"vleermuis",
+"vos",
+"wasbeer",
+"wolf",
+"zebra"
+]
+},
+{
+"id": "insecten",
+"title": "Kriebeldiertjes",
+"words": [
+"bij",
+"kever",
+"lieveheersbeestje",
+"mier",
+"mug",
+"slak",
+"spin",
+"spinnenweb",
+"sprinkhaan",
+"vlieg",
+"vlinder",
+"worm"
+]
+},
+{
+"id": "vogels",
+"title": "Vogels",
+"words": [
+"adelaar",
+"duif",
+"flamingo",
+"merel",
+"nest",
+"papegaai",
+"pauw",
+"uil",
+"veer",
+"vogel",
+"zwaan"
+]
+},
+{
+"id": "lichaam",
+"title": "Lichaam",
+"words": [
+"arm",
+"been",
+"bot",
+"duim",
+"hand",
+"hart",
+"long",
+"mond",
+"neus",
+"oog",
+"oor",
+"pleister",
+"tand",
+"thermometer",
+"tong",
+"vinger",
+"voet",
+"voetstappen"
+]
+},
+{
+"id": "fruit",
+"title": "Fruit",
+"words": [
+"aardbei",
+"ananas",
+"appel",
+"avocado",
+"banaan",
+"bosbes",
+"citroen",
+"druif",
+"kers",
+"kiwi",
+"kokosnoot",
+"limoen",
+"mango",
+"meloen",
+"peer",
+"sinaasappel",
+"watermeloen"
+]
+},
+{
+"id": "eten",
+"title": "Eten",
+"words": [
+"appeltaart",
+"boter",
+"boterham",
+"brood",
+"chocolade",
+"croissant",
+"cupcake",
+"donut",
+"eitje",
+"friet",
+"gebak",
+"hamburger",
+"honing",
+"hotdog",
+"ijs",
+"ijsblokje",
+"kaas",
+"kippenpoot",
+"koek",
+"koekje",
+"krakeling",
+"lolly",
+"melk",
+"olijf",
+"pannenkoek",
+"pasta",
+"pinda",
+"pizza",
+"popcorn",
+"pudding",
+"rijst",
+"snoep",
+"soep",
+"spek",
+"stokbrood",
+"taart",
+"vlees",
+"wafel",
+"yoghurt",
+"zout"
+]
+},
+{
+"id": "groente",
+"title": "Groente",
+"words": [
+"aardappel",
+"boon",
+"broccoli",
+"knoflook",
+"komkommer",
+"paddenstoel",
+"paprika",
+"peper",
+"peul",
+"salade",
+"sla",
+"tomaat",
+"ui",
+"wortel"
+]
+},
+{
+"id": "gereedschap",
+"title": "Gereedschap",
+"words": [
+"haak",
+"hamer",
+"kijker",
+"kompas",
+"ladder",
+"magneet",
+"schep",
+"schroef",
+"tandwiel",
+"zaag",
+"zaklamp"
+]
+},
+{
+"id": "school",
+"title": "School",
+"words": [
+"agenda",
+"boek",
+"gum",
+"kleur",
+"kleurboek",
+"kleurplaat",
+"kleurpotlood",
+"krijtje",
+"kwast",
+"leerling",
+"liniaal",
+"loep",
+"map",
+"microscoop",
+"palet",
+"paperclip",
+"pen",
+"potlood",
+"punaise",
+"schaar",
+"schrift",
+"vinkje",
+"vulpen",
+"wereldbol",
+"wereldkaart"
+]
+},
+{
+"id": "tijd",
+"title": "Tijd",
+"words": [
+"avond",
+"dag",
+"herfst",
+"lente",
+"minuut",
+"nacht",
+"ochtend",
+"uur",
+"uurtje",
+"uurwerk",
+"winter",
+"zomer"
+]
+},
+{
+"id": "kleding",
+"title": "Kleren",
+"words": [
+"badpak",
+"balletschoen",
+"bril",
+"broek",
+"diamant",
+"handschoen",
+"helm",
+"hesje",
+"hoed",
+"horloge",
+"jas",
+"jurk",
+"ketting",
+"koffer",
+"kous",
+"kroon",
+"laars",
+"lint",
+"muts",
+"pet",
+"riem",
+"ring",
+"rok",
+"rugzak",
+"schoen",
+"shirt",
+"sjaal",
+"slipper",
+"sok",
+"sportschoen",
+"stropdas",
+"tas",
+"zonnebril"
+]
+},
+{
+"id": "weer",
+"title": "Weer",
+"words": [
+"bliksem",
+"paraplu",
+"regen",
+"regenboog",
+"sneeuw",
+"sneeuwpop",
+"sneeuwvlok",
+"wind",
+"windhoos",
+"wolk",
+"zon"
+]
+},
+{
+"id": "beroepen",
+"title": "Beroepen",
+"words": [
+"agent",
+"astronaut",
+"boer",
+"bouwvakker",
+"brandweerman",
+"dokter",
+"doktersjas",
+"juf",
+"kok",
+"monteur",
+"piloot",
+"schilder",
+"zanger"
+]
+},
+{
+"id": "mensen",
+"title": "Mensen",
+"words": [
+"baby",
+"clown",
+"engel",
+"jongen",
+"kerstman",
+"kind",
+"koning",
+"mama",
+"man",
+"meisje",
+"oma",
+"opa",
+"papa",
+"prins",
+"prinses",
+"robot",
+"spook",
+"tovenaar",
+"vrouw"
+]
+},
+{
+"id": "plaatsen",
+"title": "Plaatsen",
+"words": [
+"bioscoop",
+"bouwplaats",
+"brug",
+"buurt",
+"circus",
+"dorp",
+"fabriek",
+"fontein",
+"gebouw",
+"hotel",
+"hut",
+"kasteel",
+"kerk",
+"lift",
+"school",
+"stad",
+"straat",
+"tent",
+"winkel",
+"ziekenhuis"
+]
+},
+{
+"id": "feest",
+"title": "Feest",
+"words": [
+"ballon",
+"bruiloft",
+"cadeau",
+"film",
+"kaartje",
+"kerstboom",
+"pompoen",
+"vuurpijl",
+"vuurwerk"
+]
+},
+{
+"id": "voertuigen",
+"title": "Voertuigen",
+"words": [
+"ambulance",
+"anker",
+"auto",
+"autobus",
+"autoped",
+"autosleutel",
+"benzinepomp",
+"bestelauto",
+"boot",
+"brandweerauto",
+"brommer",
+"bus",
+"bushalte",
+"fiets",
+"helikopter",
+"kabelbaan",
+"kano",
+"kar",
+"metro",
+"motor",
+"parachute",
+"politieauto",
+"raceauto",
+"raket",
+"schip",
+"slee",
+"sneltrein",
+"spoor",
+"station",
+"step",
+"stoomtrein",
+"stoplicht",
+"tankstation",
+"tankwagen",
+"taxi",
+"tractor",
+"tram",
+"trein",
+"veerboot",
+"vliegtuig",
+"vrachtwagen",
+"weg",
+"wiel",
+"zeilboot"
+]
+},
+{
+"id": "planten",
+"title": "Planten en bloemen",
+"words": [
+"blad",
+"bloem",
+"bloesem",
+"boeket",
+"klaver",
+"kruid",
+"plant",
+"plantje",
+"roos",
+"tulp",
+"zonnebloem"
+]
+},
+{
+"id": "speelgoed",
+"title": "Speelgoed",
+"words": [
+"achtbaan",
+"bal",
+"blok",
+"dobbelsteen",
+"draaimolen",
+"frisbee",
+"glijbaan",
+"jojo",
+"knuffel",
+"pion",
+"pop",
+"puzzel",
+"reuzenrad",
+"schommel",
+"spelcomputer",
+"tol",
+"toverstaf",
+"vlag",
+"vlieger"
+]
+},
+{
+"id": "muziek",
+"title": "Muziek",
+"words": [
+"bel",
+"fluit",
+"gitaar",
+"koptelefoon",
+"megafoon",
+"microfoon",
+"noot",
+"piano",
+"saxofoon",
+"trommel",
+"trompet",
+"viool",
+"xylofoon"
+]
+},
+{
+"id": "sport",
+"title": "Sport",
+"words": [
+"basketbal",
+"brons",
+"doel",
+"goud",
+"honkbal",
+"medaille",
+"rolschaats",
+"schaats",
+"ski",
+"tennis",
+"trofee",
+"voetbal",
+"volleybal",
+"zilver"
+]
+},
+{
+"id": "vliegen",
+"title": "Wie kan vliegen?",
+"words": [
+"vlinder",
+"vogel",
+"vliegtuig",
+"helikopter",
+"raket",
+"bij",
+"vlieg",
+"uil",
+"duif",
+"adelaar",
+"papegaai",
+"vleermuis",
+"mug"
+]
+},
+{
+"id": "zwemmen",
+"title": "Wie kan zwemmen?",
+"words": [
+"vis",
+"walvis",
+"dolfijn",
+"eend",
+"zwaan",
+"krab",
+"schildpad",
+"haai",
+"kwal",
+"kikker",
+"zeehond",
+"otter"
+]
+},
+{
+"id": "rood",
+"title": "Wat is rood?",
+"words": [
+"appel",
+"tomaat",
+"kers",
+"aardbei",
+"hart",
+"roos",
+"brandweerauto",
+"paprika"
+]
+},
+{
+"id": "geel",
+"title": "Wat is geel?",
+"words": [
+"banaan",
+"citroen",
+"zon",
+"kuiken",
+"zonnebloem"
+]
+},
+{
+"id": "groen",
+"title": "Wat is groen?",
+"words": [
+"kikker",
+"broccoli",
+"komkommer",
+"krokodil",
+"klaver",
+"sla",
+"kiwi"
+]
+},
+{
+"id": "rond",
+"title": "Wat is rond?",
+"words": [
+"bal",
+"zon",
+"maan",
+"pizza",
+"wiel",
+"ring",
+"donut",
+"cirkel",
+"klok"
+]
+},
+{
+"id": "koud",
+"title": "Wat is koud?",
+"words": [
+"ijs",
+"sneeuw",
+"sneeuwpop",
+"ijsblokje",
+"sneeuwvlok"
+]
+},
+{
+"id": "warm",
+"title": "Wat is warm?",
+"words": [
+"zon",
+"vuur",
+"soep",
+"kaars",
+"zomer"
+]
+},
+{
+"id": "eten-op-brood",
+"title": "Wat eet je op brood?",
+"words": [
+"kaas",
+"jam",
+"honing",
+"boter",
+"spek"
+]
+},
+{
+"id": "muziek-maken",
+"title": "Waarmee maak je muziek?",
+"words": [
+"gitaar",
+"viool",
+"trompet",
+"trommel",
+"fluit",
+"piano",
+"saxofoon"
+]
+},
+{
+"id": "schrijven",
+"title": "Waarmee schrijf of teken je?",
+"words": [
+"pen",
+"potlood",
+"krijtje",
+"kwast",
+"vulpen",
+"schrift"
+]
+},
+{
+"id": "aan-aan-doen",
+"title": "Wat trek je aan?",
+"words": [
+"jas",
+"broek",
+"shirt",
+"jurk",
+"sok",
+"pet",
+"schoen",
+"laars",
+"sjaal"
+]
+},
+{
+"id": "rijden",
+"title": "Waarmee ga je op reis?",
+"words": [
+"auto",
+"bus",
+"trein",
+"tram",
+"fiets",
+"vliegtuig",
+"boot",
+"step"
+]
+}
+],
+"minimalPairs": [
+{
+"a": "kat",
+"b": "kam"
+},
+{
+"a": "bus",
+"b": "bos"
+},
+{
+"a": "vis",
+"b": "vos"
+},
+{
+"a": "pen",
+"b": "pan"
+},
+{
+"a": "pet",
+"b": "pot"
+},
+{
+"a": "maan",
+"b": "man"
+},
+{
+"a": "bed",
+"b": "bad"
+},
+{
+"a": "boot",
+"b": "boom"
+},
+{
+"a": "kaas",
+"b": "kaars"
+},
+{
+"a": "tak",
+"b": "tas"
+},
+{
+"a": "ring",
+"b": "rang"
+},
+{
+"a": "bak",
+"b": "bek"
+},
+{
+"a": "dak",
+"b": "dik"
+},
+{
+"a": "zin",
+"b": "zon"
+},
+{
+"a": "bel",
+"b": "bal"
+},
+{
+"a": "hand",
+"b": "hond"
+},
+{
+"a": "wolk",
+"b": "wolf"
+},
+{
+"a": "huis",
+"b": "muis"
+},
+{
+"a": "kip",
+"b": "kop"
+},
+{
+"a": "bak",
+"b": "bal"
+},
+{
+"a": "hoed",
+"b": "hoek"
+},
+{
+"a": "pet",
+"b": "put"
+},
+{
+"a": "mes",
+"b": "met"
+},
+{
+"a": "kat",
+"b": "kar"
+},
+{
+"a": "pot",
+"b": "pop"
+},
+{
+"a": "boek",
+"b": "koek"
+},
+{
+"a": "haan",
+"b": "haar"
+},
+{
+"a": "beer",
+"b": "been"
+},
+{
+"a": "poes",
+"b": "poot"
+},
+{
+"a": "zeep",
+"b": "zee"
+},
+{
+"a": "ster",
+"b": "steen"
+},
+{
+"a": "kip",
+"b": "pip"
+},
+{
+"a": "neus",
+"b": "reus"
+},
+{
+"a": "deur",
+"b": "duur"
+}
+],
+"plurals": [
+{
+"w": "tak",
+"pl": "takken"
+},
+{
+"w": "mat",
+"pl": "matten"
+},
+{
+"w": "dak",
+"pl": "daken"
+},
+{
+"w": "muur",
+"pl": "muren"
+},
+{
+"w": "bos",
+"pl": "bossen"
+},
+{
+"w": "schuur",
+"pl": "schuren"
+},
+{
+"w": "kat",
+"pl": "katten"
+},
+{
+"w": "hond",
+"pl": "honden"
+},
+{
+"w": "vis",
+"pl": "vissen"
+},
+{
+"w": "vos",
+"pl": "vossen"
+},
+{
+"w": "muis",
+"pl": "muizen"
+},
+{
+"w": "rat",
+"pl": "ratten"
+},
+{
+"w": "konijn",
+"pl": "konijnen"
+},
+{
+"w": "koe",
+"pl": "koeien"
+},
+{
+"w": "paard",
+"pl": "paarden"
+},
+{
+"w": "varken",
+"pl": "varkens"
+},
+{
+"w": "schaap",
+"pl": "schapen"
+},
+{
+"w": "geit",
+"pl": "geiten"
+},
+{
+"w": "kip",
+"pl": "kippen"
+},
+{
+"w": "haan",
+"pl": "hanen"
+},
+{
+"w": "eend",
+"pl": "eenden"
+},
+{
+"w": "gans",
+"pl": "ganzen"
+},
+{
+"w": "kalkoen",
+"pl": "kalkoenen"
+},
+{
+"w": "ezel",
+"pl": "ezels"
+},
+{
+"w": "os",
+"pl": "ossen"
+},
+{
+"w": "ram",
+"pl": "rammen"
+},
+{
+"w": "kuiken",
+"pl": "kuikens"
+},
+{
+"w": "vlinder",
+"pl": "vlinders"
+},
+{
+"w": "bij",
+"pl": "bijen"
+},
+{
+"w": "mier",
+"pl": "mieren"
+},
+{
+"w": "vlieg",
+"pl": "vliegen"
+},
+{
+"w": "spin",
+"pl": "spinnen"
+},
+{
+"w": "lieveheersbeestje",
+"pl": "lieveheersbeestjes"
+},
+{
+"w": "worm",
+"pl": "wormen"
+},
+{
+"w": "slak",
+"pl": "slakken"
+},
+{
+"w": "kever",
+"pl": "kevers"
+},
+{
+"w": "mug",
+"pl": "muggen"
+},
+{
+"w": "sprinkhaan",
+"pl": "sprinkhanen"
+},
+{
+"w": "spinnenweb",
+"pl": "spinnenwebben"
+},
+{
+"w": "walvis",
+"pl": "walvissen"
+},
+{
+"w": "dolfijn",
+"pl": "dolfijnen"
+},
+{
+"w": "haai",
+"pl": "haaien"
+},
+{
+"w": "krab",
+"pl": "krabben"
+},
+{
+"w": "kwal",
+"pl": "kwallen"
+},
+{
+"w": "octopus",
+"pl": "octopussen"
+},
+{
+"w": "inktvis",
+"pl": "inktvissen"
+},
+{
+"w": "zeehond",
+"pl": "zeehonden"
+},
+{
+"w": "schildpad",
+"pl": "schildpadden"
+},
+{
+"w": "garnaal",
+"pl": "garnalen"
+},
+{
+"w": "kreeft",
+"pl": "kreeften"
+},
+{
+"w": "schelp",
+"pl": "schelpen"
+},
+{
+"w": "kogelvis",
+"pl": "kogelvissen"
+},
+{
+"w": "pinguïn",
+"pl": "pinguïns"
+},
+{
+"w": "otter",
+"pl": "otters"
+},
+{
+"w": "bever",
+"pl": "bevers"
+},
+{
+"w": "eekhoorn",
+"pl": "eekhoorns"
+},
+{
+"w": "egel",
+"pl": "egels"
+},
+{
+"w": "wasbeer",
+"pl": "wasberen"
+},
+{
+"w": "stinkdier",
+"pl": "stinkdieren"
+},
+{
+"w": "luiaard",
+"pl": "luiaards"
+},
+{
+"w": "koala",
+"pl": "koala's"
+},
+{
+"w": "kangoeroe",
+"pl": "kangoeroes"
+},
+{
+"w": "panda",
+"pl": "panda's"
+},
+{
+"w": "ijsbeer",
+"pl": "ijsberen"
+},
+{
+"w": "beer",
+"pl": "beren"
+},
+{
+"w": "wolf",
+"pl": "wolven"
+},
+{
+"w": "leeuw",
+"pl": "leeuwen"
+},
+{
+"w": "tijger",
+"pl": "tijgers"
+},
+{
+"w": "luipaard",
+"pl": "luipaarden"
+},
+{
+"w": "zebra",
+"pl": "zebra's"
+},
+{
+"w": "giraf",
+"pl": "giraffen"
+},
+{
+"w": "olifant",
+"pl": "olifanten"
+},
+{
+"w": "neushoorn",
+"pl": "neushoorns"
+},
+{
+"w": "nijlpaard",
+"pl": "nijlpaarden"
+},
+{
+"w": "aap",
+"pl": "apen"
+},
+{
+"w": "gorilla",
+"pl": "gorilla's"
+},
+{
+"w": "kameel",
+"pl": "kamelen"
+},
+{
+"w": "dromedaris",
+"pl": "dromedarissen"
+},
+{
+"w": "krokodil",
+"pl": "krokodillen"
+},
+{
+"w": "hagedis",
+"pl": "hagedissen"
+},
+{
+"w": "slang",
+"pl": "slangen"
+},
+{
+"w": "kikker",
+"pl": "kikkers"
+},
+{
+"w": "vleermuis",
+"pl": "vleermuizen"
+},
+{
+"w": "uil",
+"pl": "uilen"
+},
+{
+"w": "adelaar",
+"pl": "adelaars"
+},
+{
+"w": "papegaai",
+"pl": "papegaaien"
+},
+{
+"w": "flamingo",
+"pl": "flamingo's"
+},
+{
+"w": "pauw",
+"pl": "pauwen"
+},
+{
+"w": "zwaan",
+"pl": "zwanen"
+},
+{
+"w": "duif",
+"pl": "duiven"
+},
+{
+"w": "vogel",
+"pl": "vogels"
+},
+{
+"w": "merel",
+"pl": "merels"
+},
+{
+"w": "nest",
+"pl": "nesten"
+},
+{
+"w": "ei",
+"pl": "eieren"
+},
+{
+"w": "veer",
+"pl": "veren"
+},
+{
+"w": "bot",
+"pl": "botten"
+},
+{
+"w": "dinosaurus",
+"pl": "dinosaurussen"
+},
+{
+"w": "langhals",
+"pl": "langhalzen"
+},
+{
+"w": "draak",
+"pl": "draken"
+},
+{
+"w": "eenhoorn",
+"pl": "eenhoorns"
+},
+{
+"w": "mammoet",
+"pl": "mammoeten"
+},
+{
+"w": "dodo",
+"pl": "dodo's"
+},
+{
+"w": "hert",
+"pl": "herten"
+},
+{
+"w": "eland",
+"pl": "elanden"
+},
+{
+"w": "lama",
+"pl": "lama's"
+},
+{
+"w": "bizon",
+"pl": "bizons"
+},
+{
+"w": "buffel",
+"pl": "buffels"
+},
+{
+"w": "das",
+"pl": "dassen"
+},
+{
+"w": "hamster",
+"pl": "hamsters"
+},
+{
+"w": "zeemeermin",
+"pl": "zeemeerminnen"
+},
+{
+"w": "fee",
+"pl": "feeën"
+},
+{
+"w": "cirkel",
+"pl": "cirkels"
+},
+{
+"w": "vierkant",
+"pl": "vierkanten"
+},
+{
+"w": "driehoek",
+"pl": "driehoeken"
+},
+{
+"w": "ruit",
+"pl": "ruiten"
+},
+{
+"w": "gat",
+"pl": "gaten"
+},
+{
+"w": "appel",
+"pl": "appels"
+},
+{
+"w": "banaan",
+"pl": "bananen"
+},
+{
+"w": "peer",
+"pl": "peren"
+},
+{
+"w": "sinaasappel",
+"pl": "sinaasappels"
+},
+{
+"w": "citroen",
+"pl": "citroenen"
+},
+{
+"w": "limoen",
+"pl": "limoenen"
+},
+{
+"w": "druif",
+"pl": "druiven"
+},
+{
+"w": "aardbei",
+"pl": "aardbeien"
+},
+{
+"w": "kers",
+"pl": "kersen"
+},
+{
+"w": "meloen",
+"pl": "meloenen"
+},
+{
+"w": "watermeloen",
+"pl": "watermeloenen"
+},
+{
+"w": "ananas",
+"pl": "ananassen"
+},
+{
+"w": "kokosnoot",
+"pl": "kokosnoten"
+},
+{
+"w": "mango",
+"pl": "mango's"
+},
+{
+"w": "kiwi",
+"pl": "kiwi's"
+},
+{
+"w": "bosbes",
+"pl": "bosbessen"
+},
+{
+"w": "olijf",
+"pl": "olijven"
+},
+{
+"w": "tomaat",
+"pl": "tomaten"
+},
+{
+"w": "wortel",
+"pl": "wortels"
+},
+{
+"w": "komkommer",
+"pl": "komkommers"
+},
+{
+"w": "aardappel",
+"pl": "aardappels"
+},
+{
+"w": "ui",
+"pl": "uien"
+},
+{
+"w": "sla",
+"pl": "sla's"
+},
+{
+"w": "salade",
+"pl": "salades"
+},
+{
+"w": "paprika",
+"pl": "paprika's"
+},
+{
+"w": "peper",
+"pl": "pepers"
+},
+{
+"w": "paddenstoel",
+"pl": "paddenstoelen"
+},
+{
+"w": "peul",
+"pl": "peulen"
+},
+{
+"w": "pinda",
+"pl": "pinda's"
+},
+{
+"w": "kastanje",
+"pl": "kastanjes"
+},
+{
+"w": "avocado",
+"pl": "avocado's"
+},
+{
+"w": "brood",
+"pl": "broden"
+},
+{
+"w": "stokbrood",
+"pl": "stokbroden"
+},
+{
+"w": "croissant",
+"pl": "croissants"
+},
+{
+"w": "kaas",
+"pl": "kazen"
+},
+{
+"w": "koekje",
+"pl": "koekjes"
+},
+{
+"w": "taart",
+"pl": "taarten"
+},
+{
+"w": "gebak",
+"pl": "gebakken"
+},
+{
+"w": "cupcake",
+"pl": "cupcakes"
+},
+{
+"w": "lolly",
+"pl": "lolly's"
+},
+{
+"w": "ijsblokje",
+"pl": "ijsblokjes"
+},
+{
+"w": "donut",
+"pl": "donuts"
+},
+{
+"w": "pannenkoek",
+"pl": "pannenkoeken"
+},
+{
+"w": "wafel",
+"pl": "wafels"
+},
+{
+"w": "pizza",
+"pl": "pizza's"
+},
+{
+"w": "friet",
+"pl": "frieten"
+},
+{
+"w": "hamburger",
+"pl": "hamburgers"
+},
+{
+"w": "hotdog",
+"pl": "hotdogs"
+},
+{
+"w": "boterham",
+"pl": "boterhammen"
+},
+{
+"w": "pasta",
+"pl": "pasta's"
+},
+{
+"w": "pot",
+"pl": "potten"
+},
+{
+"w": "jampot",
+"pl": "jampotten"
+},
+{
+"w": "krakeling",
+"pl": "krakelingen"
+},
+{
+"w": "appeltaart",
+"pl": "appeltaarten"
+},
+{
+"w": "pudding",
+"pl": "puddingen"
+},
+{
+"w": "kippenpoot",
+"pl": "kippenpoten"
+},
+{
+"w": "boon",
+"pl": "bonen"
+},
+{
+"w": "blik",
+"pl": "blikken"
+},
+{
+"w": "kop",
+"pl": "koppen"
+},
+{
+"w": "theepot",
+"pl": "theepotten"
+},
+{
+"w": "beker",
+"pl": "bekers"
+},
+{
+"w": "fles",
+"pl": "flessen"
+},
+{
+"w": "druppel",
+"pl": "druppels"
+},
+{
+"w": "bord",
+"pl": "borden"
+},
+{
+"w": "lepel",
+"pl": "lepels"
+},
+{
+"w": "mes",
+"pl": "messen"
+},
+{
+"w": "pan",
+"pl": "pannen"
+},
+{
+"w": "mand",
+"pl": "manden"
+},
+{
+"w": "emmer",
+"pl": "emmers"
+},
+{
+"w": "huis",
+"pl": "huizen"
+},
+{
+"w": "deur",
+"pl": "deuren"
+},
+{
+"w": "raam",
+"pl": "ramen"
+},
+{
+"w": "bed",
+"pl": "bedden"
+},
+{
+"w": "stoel",
+"pl": "stoelen"
+},
+{
+"w": "bank",
+"pl": "banken"
+},
+{
+"w": "lamp",
+"pl": "lampen"
+},
+{
+"w": "klok",
+"pl": "klokken"
+},
+{
+"w": "wekker",
+"pl": "wekkers"
+},
+{
+"w": "sleutel",
+"pl": "sleutels"
+},
+{
+"w": "slot",
+"pl": "sloten"
+},
+{
+"w": "hamer",
+"pl": "hamers"
+},
+{
+"w": "zaag",
+"pl": "zagen"
+},
+{
+"w": "ladder",
+"pl": "ladders"
+},
+{
+"w": "magneet",
+"pl": "magneten"
+},
+{
+"w": "schroef",
+"pl": "schroeven"
+},
+{
+"w": "tandwiel",
+"pl": "tandwielen"
+},
+{
+"w": "haak",
+"pl": "haken"
+},
+{
+"w": "kaars",
+"pl": "kaarsen"
+},
+{
+"w": "bezem",
+"pl": "bezems"
+},
+{
+"w": "spiegel",
+"pl": "spiegels"
+},
+{
+"w": "televisie",
+"pl": "televisies"
+},
+{
+"w": "radio",
+"pl": "radio's"
+},
+{
+"w": "telefoon",
+"pl": "telefoons"
+},
+{
+"w": "mobiel",
+"pl": "mobielen"
+},
+{
+"w": "computer",
+"pl": "computers"
+},
+{
+"w": "laptop",
+"pl": "laptops"
+},
+{
+"w": "camera",
+"pl": "camera's"
+},
+{
+"w": "boek",
+"pl": "boeken"
+},
+{
+"w": "krant",
+"pl": "kranten"
+},
+{
+"w": "brief",
+"pl": "brieven"
+},
+{
+"w": "brievenbus",
+"pl": "brievenbussen"
+},
+{
+"w": "pen",
+"pl": "pennen"
+},
+{
+"w": "vulpen",
+"pl": "vulpennen"
+},
+{
+"w": "potlood",
+"pl": "potloden"
+},
+{
+"w": "krijtje",
+"pl": "krijtjes"
+},
+{
+"w": "kwast",
+"pl": "kwasten"
+},
+{
+"w": "palet",
+"pl": "paletten"
+},
+{
+"w": "liniaal",
+"pl": "linialen"
+},
+{
+"w": "map",
+"pl": "mappen"
+},
+{
+"w": "schrift",
+"pl": "schriften"
+},
+{
+"w": "loep",
+"pl": "loepen"
+},
+{
+"w": "printer",
+"pl": "printers"
+},
+{
+"w": "batterij",
+"pl": "batterijen"
+},
+{
+"w": "stekker",
+"pl": "stekkers"
+},
+{
+"w": "prullenbak",
+"pl": "prullenbakken"
+},
+{
+"w": "doos",
+"pl": "dozen"
+},
+{
+"w": "vat",
+"pl": "vaten"
+},
+{
+"w": "rol",
+"pl": "rollen"
+},
+{
+"w": "bon",
+"pl": "bonnen"
+},
+{
+"w": "pinpas",
+"pl": "pinpassen"
+},
+{
+"w": "munt",
+"pl": "munten"
+},
+{
+"w": "euro",
+"pl": "euro's"
+},
+{
+"w": "bankbiljet",
+"pl": "bankbiljetten"
+},
+{
+"w": "winkelwagen",
+"pl": "winkelwagens"
+},
+{
+"w": "kalender",
+"pl": "kalenders"
+},
+{
+"w": "zandloper",
+"pl": "zandlopers"
+},
+{
+"w": "minuut",
+"pl": "minuten"
+},
+{
+"w": "uur",
+"pl": "uren"
+},
+{
+"w": "uurwerk",
+"pl": "uurwerken"
+},
+{
+"w": "kleur",
+"pl": "kleuren"
+},
+{
+"w": "oog",
+"pl": "ogen"
+},
+{
+"w": "oor",
+"pl": "oren"
+},
+{
+"w": "neus",
+"pl": "neuzen"
+},
+{
+"w": "mond",
+"pl": "monden"
+},
+{
+"w": "tong",
+"pl": "tongen"
+},
+{
+"w": "tand",
+"pl": "tanden"
+},
+{
+"w": "been",
+"pl": "benen"
+},
+{
+"w": "voet",
+"pl": "voeten"
+},
+{
+"w": "hand",
+"pl": "handen"
+},
+{
+"w": "arm",
+"pl": "armen"
+},
+{
+"w": "vinger",
+"pl": "vingers"
+},
+{
+"w": "duim",
+"pl": "duimen"
+},
+{
+"w": "hart",
+"pl": "harten"
+},
+{
+"w": "long",
+"pl": "longen"
+},
+{
+"w": "bril",
+"pl": "brillen"
+},
+{
+"w": "zonnebril",
+"pl": "zonnebrillen"
+},
+{
+"w": "tandenborstel",
+"pl": "tandenborstels"
+},
+{
+"w": "zeep",
+"pl": "zepen"
+},
+{
+"w": "spons",
+"pl": "sponsen"
+},
+{
+"w": "bad",
+"pl": "baden"
+},
+{
+"w": "douche",
+"pl": "douches"
+},
+{
+"w": "toilet",
+"pl": "toiletten"
+},
+{
+"w": "pleister",
+"pl": "pleisters"
+},
+{
+"w": "thermometer",
+"pl": "thermometers"
+},
+{
+"w": "kam",
+"pl": "kammen"
+},
+{
+"w": "zeepbel",
+"pl": "zeepbellen"
+},
+{
+"w": "jas",
+"pl": "jassen"
+},
+{
+"w": "broek",
+"pl": "broeken"
+},
+{
+"w": "shirt",
+"pl": "shirts"
+},
+{
+"w": "jurk",
+"pl": "jurken"
+},
+{
+"w": "sok",
+"pl": "sokken"
+},
+{
+"w": "pet",
+"pl": "petten"
+},
+{
+"w": "hoed",
+"pl": "hoeden"
+},
+{
+"w": "kroon",
+"pl": "kronen"
+},
+{
+"w": "schoen",
+"pl": "schoenen"
+},
+{
+"w": "laars",
+"pl": "laarzen"
+},
+{
+"w": "slipper",
+"pl": "slippers"
+},
+{
+"w": "sportschoen",
+"pl": "sportschoenen"
+},
+{
+"w": "balletschoen",
+"pl": "balletschoenen"
+},
+{
+"w": "handschoen",
+"pl": "handschoenen"
+},
+{
+"w": "sjaal",
+"pl": "sjaals"
+},
+{
+"w": "stropdas",
+"pl": "stropdassen"
+},
+{
+"w": "badpak",
+"pl": "badpakken"
+},
+{
+"w": "rugzak",
+"pl": "rugzakken"
+},
+{
+"w": "tas",
+"pl": "tassen"
+},
+{
+"w": "koffer",
+"pl": "koffers"
+},
+{
+"w": "paraplu",
+"pl": "paraplu's"
+},
+{
+"w": "ring",
+"pl": "ringen"
+},
+{
+"w": "diamant",
+"pl": "diamanten"
+},
+{
+"w": "horloge",
+"pl": "horloges"
+},
+{
+"w": "schaar",
+"pl": "scharen"
+},
+{
+"w": "naald",
+"pl": "naalden"
+},
+{
+"w": "garen",
+"pl": "garens"
+},
+{
+"w": "wol",
+"pl": "wollen"
+},
+{
+"w": "lint",
+"pl": "linten"
+},
+{
+"w": "doktersjas",
+"pl": "doktersjassen"
+},
+{
+"w": "hesje",
+"pl": "hesjes"
+},
+{
+"w": "helm",
+"pl": "helmen"
+},
+{
+"w": "jongen",
+"pl": "jongens"
+},
+{
+"w": "meisje",
+"pl": "meisjes"
+},
+{
+"w": "man",
+"pl": "mannen"
+},
+{
+"w": "vrouw",
+"pl": "vrouwen"
+},
+{
+"w": "baby",
+"pl": "baby's"
+},
+{
+"w": "kind",
+"pl": "kinderen"
+},
+{
+"w": "opa",
+"pl": "opa's"
+},
+{
+"w": "oma",
+"pl": "oma's"
+},
+{
+"w": "prins",
+"pl": "prinsen"
+},
+{
+"w": "prinses",
+"pl": "prinsessen"
+},
+{
+"w": "koning",
+"pl": "koningen"
+},
+{
+"w": "tovenaar",
+"pl": "tovenaars"
+},
+{
+"w": "engel",
+"pl": "engels"
+},
+{
+"w": "spook",
+"pl": "spoken"
+},
+{
+"w": "robot",
+"pl": "robotten"
+},
+{
+"w": "kerstman",
+"pl": "kerstmannen"
+},
+{
+"w": "leerling",
+"pl": "leerlingen"
+},
+{
+"w": "juf",
+"pl": "juffen"
+},
+{
+"w": "kok",
+"pl": "kokken"
+},
+{
+"w": "dokter",
+"pl": "dokters"
+},
+{
+"w": "agent",
+"pl": "agenten"
+},
+{
+"w": "brandweerman",
+"pl": "brandweermannen"
+},
+{
+"w": "boer",
+"pl": "boeren"
+},
+{
+"w": "piloot",
+"pl": "piloten"
+},
+{
+"w": "astronaut",
+"pl": "astronauten"
+},
+{
+"w": "schilder",
+"pl": "schilders"
+},
+{
+"w": "bouwvakker",
+"pl": "bouwvakkers"
+},
+{
+"w": "monteur",
+"pl": "monteurs"
+},
+{
+"w": "zanger",
+"pl": "zangers"
+},
+{
+"w": "clown",
+"pl": "clowns"
+},
+{
+"w": "kleurpotlood",
+"pl": "kleurpotloden"
+},
+{
+"w": "leunstoel",
+"pl": "leunstoelen"
+},
+{
+"w": "deurbel",
+"pl": "deurbellen"
+},
+{
+"w": "deurmat",
+"pl": "deurmatten"
+},
+{
+"w": "kleurplaat",
+"pl": "kleurplaten"
+},
+{
+"w": "kleurboek",
+"pl": "kleurboeken"
+},
+{
+"w": "touw",
+"pl": "touwen"
+},
+{
+"w": "goudvis",
+"pl": "goudvissen"
+},
+{
+"w": "kous",
+"pl": "kousen"
+},
+{
+"w": "bouwplaats",
+"pl": "bouwplaatsen"
+},
+{
+"w": "bruiloft",
+"pl": "bruiloften"
+},
+{
+"w": "vuurtje",
+"pl": "vuurtjes"
+},
+{
+"w": "buurt",
+"pl": "buurten"
+},
+{
+"w": "vuurpijl",
+"pl": "vuurpijlen"
+},
+{
+"w": "autobus",
+"pl": "autobussen"
+},
+{
+"w": "autosleutel",
+"pl": "autosleutels"
+},
+{
+"w": "eitje",
+"pl": "eitjes"
+},
+{
+"w": "sneltrein",
+"pl": "sneltreinen"
+},
+{
+"w": "stoomtrein",
+"pl": "stoomtreinen"
+},
+{
+"w": "kei",
+"pl": "keien"
+},
+{
+"w": "vinkje",
+"pl": "vinkjes"
+},
+{
+"w": "tankwagen",
+"pl": "tankwagens"
+},
+{
+"w": "poes",
+"pl": "poezen"
+},
+{
+"w": "koek",
+"pl": "koeken"
+},
+{
+"w": "trol",
+"pl": "trollen"
+},
+{
+"w": "schilderij",
+"pl": "schilderijen"
+},
+{
+"w": "wereldbol",
+"pl": "wereldbollen"
+},
+{
+"w": "kaartje",
+"pl": "kaartjes"
+},
+{
+"w": "film",
+"pl": "filmen"
+},
+{
+"w": "bioscoop",
+"pl": "bioscopen"
+},
+{
+"w": "ketting",
+"pl": "kettingen"
+},
+{
+"w": "agenda",
+"pl": "agenda's"
+},
+{
+"w": "paperclip",
+"pl": "paperclips"
+},
+{
+"w": "punaise",
+"pl": "punaises"
+},
+{
+"w": "microscoop",
+"pl": "microscopen"
+},
+{
+"w": "kruid",
+"pl": "kruiden"
+},
+{
+"w": "zonsopgang",
+"pl": "zonsopgangen"
+},
+{
+"w": "windhoos",
+"pl": "windhozen"
+},
+{
+"w": "vlam",
+"pl": "vlammen"
+},
+{
+"w": "vaas",
+"pl": "vazen"
+},
+{
+"w": "vork",
+"pl": "vorken"
+},
+{
+"w": "glas",
+"pl": "glazen"
+},
+{
+"w": "kruk",
+"pl": "krukken"
+},
+{
+"w": "blok",
+"pl": "blokken"
+},
+{
+"w": "kist",
+"pl": "kisten"
+},
+{
+"w": "mok",
+"pl": "mokken"
+},
+{
+"w": "rok",
+"pl": "rokken"
+},
+{
+"w": "schep",
+"pl": "scheppen"
+},
+{
+"w": "hek",
+"pl": "hekken"
+},
+{
+"w": "tol",
+"pl": "tollen"
+},
+{
+"w": "muts",
+"pl": "mutsen"
+},
+{
+"w": "kast",
+"pl": "kasten"
+},
+{
+"w": "riem",
+"pl": "riemen"
+},
+{
+"w": "gum",
+"pl": "gummen"
+},
+{
+"w": "xylofoon",
+"pl": "xylofonen"
+},
+{
+"w": "schommel",
+"pl": "schommels"
+},
+{
+"w": "pop",
+"pl": "poppen"
+},
+{
+"w": "kar",
+"pl": "karren"
+},
+{
+"w": "golf",
+"pl": "golven"
+},
+{
+"w": "pony",
+"pl": "pony's"
+},
+{
+"w": "mama",
+"pl": "mama's"
+},
+{
+"w": "papa",
+"pl": "papa's"
+},
+{
+"w": "doek",
+"pl": "doeken"
+},
+{
+"w": "dwerg",
+"pl": "dwergen"
+},
+{
+"w": "mol",
+"pl": "mollen"
+},
+{
+"w": "straat",
+"pl": "straten"
+},
+{
+"w": "uurtje",
+"pl": "uurtjes"
+},
+{
+"w": "zon",
+"pl": "zonnen"
+},
+{
+"w": "maan",
+"pl": "manen"
+},
+{
+"w": "ster",
+"pl": "sterren"
+},
+{
+"w": "wolk",
+"pl": "wolken"
+},
+{
+"w": "sneeuwpop",
+"pl": "sneeuwpoppen"
+},
+{
+"w": "sneeuwvlok",
+"pl": "sneeuwvlokken"
+},
+{
+"w": "bliksem",
+"pl": "bliksems"
+},
+{
+"w": "regenboog",
+"pl": "regenbogen"
+},
+{
+"w": "vulkaan",
+"pl": "vulkanen"
+},
+{
+"w": "berg",
+"pl": "bergen"
+},
+{
+"w": "heuvel",
+"pl": "heuvels"
+},
+{
+"w": "woestijn",
+"pl": "woestijnen"
+},
+{
+"w": "eiland",
+"pl": "eilanden"
+},
+{
+"w": "strand",
+"pl": "stranden"
+},
+{
+"w": "zee",
+"pl": "zeeën"
+},
+{
+"w": "boom",
+"pl": "bomen"
+},
+{
+"w": "eik",
+"pl": "eiken"
+},
+{
+"w": "den",
+"pl": "dennen"
+},
+{
+"w": "kerstboom",
+"pl": "kerstbomen"
+},
+{
+"w": "palmboom",
+"pl": "palmbomen"
+},
+{
+"w": "cactus",
+"pl": "cactussen"
+},
+{
+"w": "tulp",
+"pl": "tulpen"
+},
+{
+"w": "roos",
+"pl": "rozen"
+},
+{
+"w": "zonnebloem",
+"pl": "zonnebloemen"
+},
+{
+"w": "bloem",
+"pl": "bloemen"
+},
+{
+"w": "bloesem",
+"pl": "bloesems"
+},
+{
+"w": "boeket",
+"pl": "boeketten"
+},
+{
+"w": "klaver",
+"pl": "klavers"
+},
+{
+"w": "blad",
+"pl": "bladeren"
+},
+{
+"w": "plant",
+"pl": "planten"
+},
+{
+"w": "plantje",
+"pl": "plantjes"
+},
+{
+"w": "steen",
+"pl": "stenen"
+},
+{
+"w": "baksteen",
+"pl": "bakstenen"
+},
+{
+"w": "komeet",
+"pl": "kometen"
+},
+{
+"w": "planeet",
+"pl": "planeten"
+},
+{
+"w": "tuin",
+"pl": "tuinen"
+},
+{
+"w": "dorp",
+"pl": "dorpen"
+},
+{
+"w": "stad",
+"pl": "steden"
+},
+{
+"w": "fontein",
+"pl": "fonteinen"
+},
+{
+"w": "kerk",
+"pl": "kerken"
+},
+{
+"w": "school",
+"pl": "scholen"
+},
+{
+"w": "ziekenhuis",
+"pl": "ziekenhuizen"
+},
+{
+"w": "winkel",
+"pl": "winkels"
+},
+{
+"w": "hotel",
+"pl": "hotels"
+},
+{
+"w": "kasteel",
+"pl": "kastelen"
+},
+{
+"w": "fabriek",
+"pl": "fabrieken"
+},
+{
+"w": "gebouw",
+"pl": "gebouwen"
+},
+{
+"w": "lift",
+"pl": "liften"
+},
+{
+"w": "hut",
+"pl": "hutten"
+},
+{
+"w": "tent",
+"pl": "tenten"
+},
+{
+"w": "voetbal",
+"pl": "voetballen"
+},
+{
+"w": "basketbal",
+"pl": "basketballen"
+},
+{
+"w": "honkbal",
+"pl": "honkballen"
+},
+{
+"w": "volleybal",
+"pl": "volleyballen"
+},
+{
+"w": "bal",
+"pl": "ballen"
+},
+{
+"w": "medaille",
+"pl": "medailles"
+},
+{
+"w": "trofee",
+"pl": "trofeeën"
+},
+{
+"w": "pion",
+"pl": "pions"
+},
+{
+"w": "doel",
+"pl": "doelen"
+},
+{
+"w": "frisbee",
+"pl": "frisbeeën"
+},
+{
+"w": "vlag",
+"pl": "vlaggen"
+},
+{
+"w": "dobbelsteen",
+"pl": "dobbelstenen"
+},
+{
+"w": "puzzel",
+"pl": "puzzels"
+},
+{
+"w": "knuffel",
+"pl": "knuffels"
+},
+{
+"w": "vlieger",
+"pl": "vliegers"
+},
+{
+"w": "jojo",
+"pl": "jojo's"
+},
+{
+"w": "toverstaf",
+"pl": "toverstaven"
+},
+{
+"w": "glijbaan",
+"pl": "glijbanen"
+},
+{
+"w": "draaimolen",
+"pl": "draaimolens"
+},
+{
+"w": "reuzenrad",
+"pl": "reuzenraden"
+},
+{
+"w": "achtbaan",
+"pl": "achtbanen"
+},
+{
+"w": "circus",
+"pl": "circussen"
+},
+{
+"w": "ballon",
+"pl": "ballonnen"
+},
+{
+"w": "cadeau",
+"pl": "cadeaus"
+},
+{
+"w": "vuurwerk",
+"pl": "vuurwerken"
+},
+{
+"w": "pompoen",
+"pl": "pompoenen"
+},
+{
+"w": "spelcomputer",
+"pl": "spelcomputers"
+},
+{
+"w": "wereldkaart",
+"pl": "wereldkaarten"
+},
+{
+"w": "kompas",
+"pl": "kompassen"
+},
+{
+"w": "kijker",
+"pl": "kijkers"
+},
+{
+"w": "zaklamp",
+"pl": "zaklampen"
+},
+{
+"w": "noot",
+"pl": "noten"
+},
+{
+"w": "gitaar",
+"pl": "gitaren"
+},
+{
+"w": "viool",
+"pl": "violen"
+},
+{
+"w": "trompet",
+"pl": "trompetten"
+},
+{
+"w": "trommel",
+"pl": "trommels"
+},
+{
+"w": "fluit",
+"pl": "fluiten"
+},
+{
+"w": "piano",
+"pl": "piano's"
+},
+{
+"w": "saxofoon",
+"pl": "saxofonen"
+},
+{
+"w": "microfoon",
+"pl": "microfonen"
+},
+{
+"w": "bel",
+"pl": "bellen"
+},
+{
+"w": "megafoon",
+"pl": "megafonen"
+},
+{
+"w": "koptelefoon",
+"pl": "koptelefoons"
+},
+{
+"w": "auto",
+"pl": "auto's"
+},
+{
+"w": "bus",
+"pl": "bussen"
+},
+{
+"w": "trein",
+"pl": "treinen"
+},
+{
+"w": "tram",
+"pl": "trammen"
+},
+{
+"w": "vliegtuig",
+"pl": "vliegtuigen"
+},
+{
+"w": "helikopter",
+"pl": "helikopters"
+},
+{
+"w": "boot",
+"pl": "boten"
+},
+{
+"w": "zeilboot",
+"pl": "zeilboten"
+},
+{
+"w": "schip",
+"pl": "schepen"
+},
+{
+"w": "kano",
+"pl": "kano's"
+},
+{
+"w": "veerboot",
+"pl": "veerboten"
+},
+{
+"w": "anker",
+"pl": "ankers"
+},
+{
+"w": "raket",
+"pl": "raketten"
+},
+{
+"w": "brommer",
+"pl": "brommers"
+},
+{
+"w": "motor",
+"pl": "motoren"
+},
+{
+"w": "fiets",
+"pl": "fietsen"
+},
+{
+"w": "step",
+"pl": "steppen"
+},
+{
+"w": "autoped",
+"pl": "autopeds"
+},
+{
+"w": "taxi",
+"pl": "taxi's"
+},
+{
+"w": "ambulance",
+"pl": "ambulances"
+},
+{
+"w": "brandweerauto",
+"pl": "brandweerauto's"
+},
+{
+"w": "politieauto",
+"pl": "politieauto's"
+},
+{
+"w": "raceauto",
+"pl": "raceauto's"
+},
+{
+"w": "bestelauto",
+"pl": "bestelauto's"
+},
+{
+"w": "vrachtwagen",
+"pl": "vrachtwagens"
+},
+{
+"w": "tractor",
+"pl": "tractoren"
+},
+{
+"w": "metro",
+"pl": "metro's"
+},
+{
+"w": "kabelbaan",
+"pl": "kabelbanen"
+},
+{
+"w": "slee",
+"pl": "sleeën"
+},
+{
+"w": "ski",
+"pl": "ski's"
+},
+{
+"w": "schaats",
+"pl": "schaatsen"
+},
+{
+"w": "rolschaats",
+"pl": "rolschaatsen"
+},
+{
+"w": "wiel",
+"pl": "wielen"
+},
+{
+"w": "benzinepomp",
+"pl": "benzinepompen"
+},
+{
+"w": "tankstation",
+"pl": "tankstations"
+},
+{
+"w": "stoplicht",
+"pl": "stoplichten"
+},
+{
+"w": "brug",
+"pl": "bruggen"
+},
+{
+"w": "weg",
+"pl": "wegen"
+},
+{
+"w": "spoor",
+"pl": "sporen"
+},
+{
+"w": "station",
+"pl": "stations"
+},
+{
+"w": "bushalte",
+"pl": "bushaltes"
+},
+{
+"w": "parachute",
+"pl": "parachutes"
+}
+],
+"diminutives": [
+{
+"w": "tak",
+"dim": "takje"
+},
+{
+"w": "mat",
+"dim": "matje"
+},
+{
+"w": "dak",
+"dim": "dakje"
+},
+{
+"w": "muur",
+"dim": "muurtje"
+},
+{
+"w": "bos",
+"dim": "bosje"
+},
+{
+"w": "schuur",
+"dim": "schuurtje"
+},
+{
+"w": "kat",
+"dim": "katje"
+},
+{
+"w": "hond",
+"dim": "hondje"
+},
+{
+"w": "vis",
+"dim": "visje"
+},
+{
+"w": "vos",
+"dim": "vosje"
+},
+{
+"w": "muis",
+"dim": "muisje"
+},
+{
+"w": "rat",
+"dim": "ratje"
+},
+{
+"w": "konijn",
+"dim": "konijntje"
+},
+{
+"w": "koe",
+"dim": "koetje"
+},
+{
+"w": "paard",
+"dim": "paardje"
+},
+{
+"w": "varken",
+"dim": "varkentje"
+},
+{
+"w": "schaap",
+"dim": "schaapje"
+},
+{
+"w": "geit",
+"dim": "geitje"
+},
+{
+"w": "kip",
+"dim": "kipje"
+},
+{
+"w": "haan",
+"dim": "haantje"
+},
+{
+"w": "eend",
+"dim": "eendje"
+},
+{
+"w": "gans",
+"dim": "gansje"
+},
+{
+"w": "kalkoen",
+"dim": "kalkoentje"
+},
+{
+"w": "ezel",
+"dim": "ezeltje"
+},
+{
+"w": "os",
+"dim": "osje"
+},
+{
+"w": "ram",
+"dim": "rammetje"
+},
+{
+"w": "kuiken",
+"dim": "kuikentje"
+},
+{
+"w": "vlinder",
+"dim": "vlindertje"
+},
+{
+"w": "bij",
+"dim": "bijtje"
+},
+{
+"w": "mier",
+"dim": "miertje"
+},
+{
+"w": "vlieg",
+"dim": "vliegje"
+},
+{
+"w": "spin",
+"dim": "spinnetje"
+},
+{
+"w": "worm",
+"dim": "wormpje"
+},
+{
+"w": "slak",
+"dim": "slakje"
+},
+{
+"w": "kever",
+"dim": "kevertje"
+},
+{
+"w": "mug",
+"dim": "muggetje"
+},
+{
+"w": "sprinkhaan",
+"dim": "sprinkhaantje"
+},
+{
+"w": "spinnenweb",
+"dim": "spinnenwebbetje"
+},
+{
+"w": "walvis",
+"dim": "walvisje"
+},
+{
+"w": "dolfijn",
+"dim": "dolfijntje"
+},
+{
+"w": "krab",
+"dim": "krabbetje"
+},
+{
+"w": "kwal",
+"dim": "kwalletje"
+},
+{
+"w": "octopus",
+"dim": "octopusje"
+},
+{
+"w": "inktvis",
+"dim": "inktvisje"
+},
+{
+"w": "zeehond",
+"dim": "zeehondje"
+},
+{
+"w": "schildpad",
+"dim": "schildpadje"
+},
+{
+"w": "garnaal",
+"dim": "garnaaltje"
+},
+{
+"w": "kreeft",
+"dim": "kreeftje"
+},
+{
+"w": "schelp",
+"dim": "schelpje"
+},
+{
+"w": "kogelvis",
+"dim": "kogelvisje"
+},
+{
+"w": "pinguïn",
+"dim": "pinguïntje"
+},
+{
+"w": "otter",
+"dim": "ottertje"
+},
+{
+"w": "bever",
+"dim": "bevertje"
+},
+{
+"w": "eekhoorn",
+"dim": "eekhoornje"
+},
+{
+"w": "egel",
+"dim": "egeltje"
+},
+{
+"w": "wasbeer",
+"dim": "wasbeertje"
+},
+{
+"w": "stinkdier",
+"dim": "stinkdiertje"
+},
+{
+"w": "luiaard",
+"dim": "luiaardje"
+},
+{
+"w": "kangoeroe",
+"dim": "kangoeroetje"
+},
+{
+"w": "ijsbeer",
+"dim": "ijsbeertje"
+},
+{
+"w": "beer",
+"dim": "beertje"
+},
+{
+"w": "wolf",
+"dim": "wolfje"
+},
+{
+"w": "leeuw",
+"dim": "leeuwtje"
+},
+{
+"w": "tijger",
+"dim": "tijgertje"
+},
+{
+"w": "luipaard",
+"dim": "luipaardje"
+},
+{
+"w": "giraf",
+"dim": "giraffetje"
+},
+{
+"w": "olifant",
+"dim": "olifantje"
+},
+{
+"w": "neushoorn",
+"dim": "neushoornje"
+},
+{
+"w": "nijlpaard",
+"dim": "nijlpaardje"
+},
+{
+"w": "aap",
+"dim": "aapje"
+},
+{
+"w": "kameel",
+"dim": "kameeltje"
+},
+{
+"w": "dromedaris",
+"dim": "dromedarisje"
+},
+{
+"w": "krokodil",
+"dim": "krokodilletje"
+},
+{
+"w": "hagedis",
+"dim": "hagedisje"
+},
+{
+"w": "slang",
+"dim": "slangetje"
+},
+{
+"w": "kikker",
+"dim": "kikkertje"
+},
+{
+"w": "vleermuis",
+"dim": "vleermuisje"
+},
+{
+"w": "uil",
+"dim": "uiltje"
+},
+{
+"w": "adelaar",
+"dim": "adelaartje"
+},
+{
+"w": "pauw",
+"dim": "pauwtje"
+},
+{
+"w": "zwaan",
+"dim": "zwaantje"
+},
+{
+"w": "duif",
+"dim": "duifje"
+},
+{
+"w": "vogel",
+"dim": "vogeltje"
+},
+{
+"w": "merel",
+"dim": "mereltje"
+},
+{
+"w": "nest",
+"dim": "nestje"
+},
+{
+"w": "ei",
+"dim": "eitje"
+},
+{
+"w": "veer",
+"dim": "veertje"
+},
+{
+"w": "bot",
+"dim": "botje"
+},
+{
+"w": "dinosaurus",
+"dim": "dinosaurusje"
+},
+{
+"w": "langhals",
+"dim": "langhalsje"
+},
+{
+"w": "draak",
+"dim": "draakje"
+},
+{
+"w": "eenhoorn",
+"dim": "eenhoornje"
+},
+{
+"w": "mammoet",
+"dim": "mammoetje"
+},
+{
+"w": "hert",
+"dim": "hertje"
+},
+{
+"w": "eland",
+"dim": "elandje"
+},
+{
+"w": "bizon",
+"dim": "bizonnetje"
+},
+{
+"w": "buffel",
+"dim": "buffeltje"
+},
+{
+"w": "das",
+"dim": "dasje"
+},
+{
+"w": "hamster",
+"dim": "hamstertje"
+},
+{
+"w": "zeemeermin",
+"dim": "zeemeerminnetje"
+},
+{
+"w": "fee",
+"dim": "feetje"
+},
+{
+"w": "cirkel",
+"dim": "cirkeltje"
+},
+{
+"w": "vierkant",
+"dim": "vierkantje"
+},
+{
+"w": "driehoek",
+"dim": "driehoekje"
+},
+{
+"w": "ruit",
+"dim": "ruitje"
+},
+{
+"w": "gat",
+"dim": "gatje"
+},
+{
+"w": "appel",
+"dim": "appeltje"
+},
+{
+"w": "banaan",
+"dim": "banaantje"
+},
+{
+"w": "peer",
+"dim": "peertje"
+},
+{
+"w": "sinaasappel",
+"dim": "sinaasappeltje"
+},
+{
+"w": "citroen",
+"dim": "citroentje"
+},
+{
+"w": "limoen",
+"dim": "limoentje"
+},
+{
+"w": "druif",
+"dim": "druifje"
+},
+{
+"w": "aardbei",
+"dim": "aardbeitje"
+},
+{
+"w": "kers",
+"dim": "kersje"
+},
+{
+"w": "meloen",
+"dim": "meloentje"
+},
+{
+"w": "watermeloen",
+"dim": "watermeloentje"
+},
+{
+"w": "ananas",
+"dim": "ananasje"
+},
+{
+"w": "kokosnoot",
+"dim": "kokosnootje"
+},
+{
+"w": "bosbes",
+"dim": "bosbesje"
+},
+{
+"w": "olijf",
+"dim": "olijfje"
+},
+{
+"w": "tomaat",
+"dim": "tomaatje"
+},
+{
+"w": "wortel",
+"dim": "worteltje"
+},
+{
+"w": "komkommer",
+"dim": "komkommertje"
+},
+{
+"w": "aardappel",
+"dim": "aardappeltje"
+},
+{
+"w": "ui",
+"dim": "uitje"
+},
+{
+"w": "salade",
+"dim": "saladetje"
+},
+{
+"w": "peper",
+"dim": "pepertje"
+},
+{
+"w": "paddenstoel",
+"dim": "paddenstoeltje"
+},
+{
+"w": "knoflook",
+"dim": "knoflookje"
+},
+{
+"w": "peul",
+"dim": "peultje"
+},
+{
+"w": "brood",
+"dim": "broodje"
+},
+{
+"w": "stokbrood",
+"dim": "stokbroodje"
+},
+{
+"w": "croissant",
+"dim": "croissantje"
+},
+{
+"w": "kaas",
+"dim": "kaasje"
+},
+{
+"w": "taart",
+"dim": "taartje"
+},
+{
+"w": "gebak",
+"dim": "gebakje"
+},
+{
+"w": "cupcake",
+"dim": "cupcaketje"
+},
+{
+"w": "chocolade",
+"dim": "chocoladetje"
+},
+{
+"w": "donut",
+"dim": "donutje"
+},
+{
+"w": "pannenkoek",
+"dim": "pannenkoekje"
+},
+{
+"w": "wafel",
+"dim": "wafeltje"
+},
+{
+"w": "friet",
+"dim": "frietje"
+},
+{
+"w": "hamburger",
+"dim": "hamburgertje"
+},
+{
+"w": "hotdog",
+"dim": "hotdogje"
+},
+{
+"w": "boterham",
+"dim": "boterhammetje"
+},
+{
+"w": "pot",
+"dim": "potje"
+},
+{
+"w": "jampot",
+"dim": "jampotje"
+},
+{
+"w": "krakeling",
+"dim": "krakelingetje"
+},
+{
+"w": "appeltaart",
+"dim": "appeltaartje"
+},
+{
+"w": "pudding",
+"dim": "puddingetje"
+},
+{
+"w": "spek",
+"dim": "spekje"
+},
+{
+"w": "kippenpoot",
+"dim": "kippenpootje"
+},
+{
+"w": "boon",
+"dim": "boontje"
+},
+{
+"w": "blik",
+"dim": "blikje"
+},
+{
+"w": "kop",
+"dim": "kopje"
+},
+{
+"w": "theepot",
+"dim": "theepotje"
+},
+{
+"w": "beker",
+"dim": "bekertje"
+},
+{
+"w": "fles",
+"dim": "flesje"
+},
+{
+"w": "druppel",
+"dim": "druppeltje"
+},
+{
+"w": "bord",
+"dim": "bordje"
+},
+{
+"w": "bestek",
+"dim": "bestekje"
+},
+{
+"w": "lepel",
+"dim": "lepeltje"
+},
+{
+"w": "mes",
+"dim": "mesje"
+},
+{
+"w": "pan",
+"dim": "pannetje"
+},
+{
+"w": "mand",
+"dim": "mandje"
+},
+{
+"w": "emmer",
+"dim": "emmertje"
+},
+{
+"w": "huis",
+"dim": "huisje"
+},
+{
+"w": "deur",
+"dim": "deurtje"
+},
+{
+"w": "raam",
+"dim": "raampje"
+},
+{
+"w": "bed",
+"dim": "bedje"
+},
+{
+"w": "stoel",
+"dim": "stoeltje"
+},
+{
+"w": "bank",
+"dim": "bankje"
+},
+{
+"w": "lamp",
+"dim": "lampje"
+},
+{
+"w": "klok",
+"dim": "klokje"
+},
+{
+"w": "wekker",
+"dim": "wekkertje"
+},
+{
+"w": "sleutel",
+"dim": "sleuteltje"
+},
+{
+"w": "slot",
+"dim": "slotje"
+},
+{
+"w": "hamer",
+"dim": "hamertje"
+},
+{
+"w": "zaag",
+"dim": "zaagje"
+},
+{
+"w": "ladder",
+"dim": "laddertje"
+},
+{
+"w": "magneet",
+"dim": "magneetje"
+},
+{
+"w": "schroef",
+"dim": "schroefje"
+},
+{
+"w": "tandwiel",
+"dim": "tandwieltje"
+},
+{
+"w": "haak",
+"dim": "haakje"
+},
+{
+"w": "kaars",
+"dim": "kaarsje"
+},
+{
+"w": "bezem",
+"dim": "bezempje"
+},
+{
+"w": "spiegel",
+"dim": "spiegeltje"
+},
+{
+"w": "televisie",
+"dim": "televisietje"
+},
+{
+"w": "telefoon",
+"dim": "telefoontje"
+},
+{
+"w": "mobiel",
+"dim": "mobieltje"
+},
+{
+"w": "computer",
+"dim": "computertje"
+},
+{
+"w": "laptop",
+"dim": "laptopje"
+},
+{
+"w": "boek",
+"dim": "boekje"
+},
+{
+"w": "krant",
+"dim": "krantje"
+},
+{
+"w": "brief",
+"dim": "briefje"
+},
+{
+"w": "post",
+"dim": "postje"
+},
+{
+"w": "brievenbus",
+"dim": "brievenbusje"
+},
+{
+"w": "pen",
+"dim": "pennetje"
+},
+{
+"w": "vulpen",
+"dim": "vulpennetje"
+},
+{
+"w": "potlood",
+"dim": "potloodje"
+},
+{
+"w": "kwast",
+"dim": "kwastje"
+},
+{
+"w": "palet",
+"dim": "paletje"
+},
+{
+"w": "liniaal",
+"dim": "liniaaltje"
+},
+{
+"w": "map",
+"dim": "mapje"
+},
+{
+"w": "schrift",
+"dim": "schriftje"
+},
+{
+"w": "loep",
+"dim": "loepje"
+},
+{
+"w": "printer",
+"dim": "printertje"
+},
+{
+"w": "batterij",
+"dim": "batterijtje"
+},
+{
+"w": "stekker",
+"dim": "stekkertje"
+},
+{
+"w": "prullenbak",
+"dim": "prullenbakje"
+},
+{
+"w": "doos",
+"dim": "doosje"
+},
+{
+"w": "vat",
+"dim": "vatje"
+},
+{
+"w": "rol",
+"dim": "rolletje"
+},
+{
+"w": "bon",
+"dim": "bonnetje"
+},
+{
+"w": "pinpas",
+"dim": "pinpasje"
+},
+{
+"w": "munt",
+"dim": "muntje"
+},
+{
+"w": "bankbiljet",
+"dim": "bankbiljetje"
+},
+{
+"w": "winkelwagen",
+"dim": "winkelwagentje"
+},
+{
+"w": "kalender",
+"dim": "kalendertje"
+},
+{
+"w": "zandloper",
+"dim": "zandlopertje"
+},
+{
+"w": "minuut",
+"dim": "minuutje"
+},
+{
+"w": "uur",
+"dim": "uurtje"
+},
+{
+"w": "kleur",
+"dim": "kleurtje"
+},
+{
+"w": "oog",
+"dim": "oogje"
+},
+{
+"w": "oor",
+"dim": "oortje"
+},
+{
+"w": "neus",
+"dim": "neusje"
+},
+{
+"w": "mond",
+"dim": "mondje"
+},
+{
+"w": "tong",
+"dim": "tongetje"
+},
+{
+"w": "tand",
+"dim": "tandje"
+},
+{
+"w": "been",
+"dim": "beentje"
+},
+{
+"w": "voet",
+"dim": "voetje"
+},
+{
+"w": "hand",
+"dim": "handje"
+},
+{
+"w": "arm",
+"dim": "armpje"
+},
+{
+"w": "vinger",
+"dim": "vingertje"
+},
+{
+"w": "duim",
+"dim": "duimpje"
+},
+{
+"w": "hart",
+"dim": "hartje"
+},
+{
+"w": "long",
+"dim": "longetje"
+},
+{
+"w": "bril",
+"dim": "brilletje"
+},
+{
+"w": "zonnebril",
+"dim": "zonnebrilletje"
+},
+{
+"w": "tandenborstel",
+"dim": "tandenborsteltje"
+},
+{
+"w": "zeep",
+"dim": "zeepje"
+},
+{
+"w": "spons",
+"dim": "sponsje"
+},
+{
+"w": "bad",
+"dim": "badje"
+},
+{
+"w": "douche",
+"dim": "douchetje"
+},
+{
+"w": "toilet",
+"dim": "toiletje"
+},
+{
+"w": "pleister",
+"dim": "pleistertje"
+},
+{
+"w": "thermometer",
+"dim": "thermometertje"
+},
+{
+"w": "kam",
+"dim": "kammetje"
+},
+{
+"w": "zeepbel",
+"dim": "zeepbelletje"
+},
+{
+"w": "jas",
+"dim": "jasje"
+},
+{
+"w": "broek",
+"dim": "broekje"
+},
+{
+"w": "shirt",
+"dim": "shirtje"
+},
+{
+"w": "jurk",
+"dim": "jurkje"
+},
+{
+"w": "sok",
+"dim": "sokje"
+},
+{
+"w": "pet",
+"dim": "petje"
+},
+{
+"w": "hoed",
+"dim": "hoedje"
+},
+{
+"w": "kroon",
+"dim": "kroontje"
+},
+{
+"w": "schoen",
+"dim": "schoentje"
+},
+{
+"w": "laars",
+"dim": "laarsje"
+},
+{
+"w": "slipper",
+"dim": "slippertje"
+},
+{
+"w": "sportschoen",
+"dim": "sportschoentje"
+},
+{
+"w": "balletschoen",
+"dim": "balletschoentje"
+},
+{
+"w": "handschoen",
+"dim": "handschoentje"
+},
+{
+"w": "sjaal",
+"dim": "sjaaltje"
+},
+{
+"w": "stropdas",
+"dim": "stropdasje"
+},
+{
+"w": "badpak",
+"dim": "badpakje"
+},
+{
+"w": "rugzak",
+"dim": "rugzakje"
+},
+{
+"w": "tas",
+"dim": "tasje"
+},
+{
+"w": "koffer",
+"dim": "koffertje"
+},
+{
+"w": "ring",
+"dim": "ringetje"
+},
+{
+"w": "diamant",
+"dim": "diamantje"
+},
+{
+"w": "horloge",
+"dim": "horlogetje"
+},
+{
+"w": "schaar",
+"dim": "schaartje"
+},
+{
+"w": "naald",
+"dim": "naaldje"
+},
+{
+"w": "garen",
+"dim": "garentje"
+},
+{
+"w": "wol",
+"dim": "wolletje"
+},
+{
+"w": "lint",
+"dim": "lintje"
+},
+{
+"w": "doktersjas",
+"dim": "doktersjasje"
+},
+{
+"w": "helm",
+"dim": "helmpje"
+},
+{
+"w": "jongen",
+"dim": "jongentje"
+},
+{
+"w": "man",
+"dim": "mannetje"
+},
+{
+"w": "vrouw",
+"dim": "vrouwtje"
+},
+{
+"w": "kind",
+"dim": "kindje"
+},
+{
+"w": "prins",
+"dim": "prinsje"
+},
+{
+"w": "prinses",
+"dim": "prinsesje"
+},
+{
+"w": "koning",
+"dim": "koninkje"
+},
+{
+"w": "tovenaar",
+"dim": "tovenaartje"
+},
+{
+"w": "engel",
+"dim": "engeltje"
+},
+{
+"w": "spook",
+"dim": "spookje"
+},
+{
+"w": "robot",
+"dim": "robotje"
+},
+{
+"w": "kerstman",
+"dim": "kerstmannetje"
+},
+{
+"w": "leerling",
+"dim": "leerlingetje"
+},
+{
+"w": "dokter",
+"dim": "doktertje"
+},
+{
+"w": "agent",
+"dim": "agentje"
+},
+{
+"w": "brandweerman",
+"dim": "brandweermannetje"
+},
+{
+"w": "boer",
+"dim": "boertje"
+},
+{
+"w": "piloot",
+"dim": "pilootje"
+},
+{
+"w": "astronaut",
+"dim": "astronautje"
+},
+{
+"w": "schilder",
+"dim": "schildertje"
+},
+{
+"w": "bouwvakker",
+"dim": "bouwvakkertje"
+},
+{
+"w": "monteur",
+"dim": "monteurtje"
+},
+{
+"w": "zanger",
+"dim": "zangertje"
+},
+{
+"w": "clown",
+"dim": "clownje"
+},
+{
+"w": "kleurpotlood",
+"dim": "kleurpotloodje"
+},
+{
+"w": "leunstoel",
+"dim": "leunstoeltje"
+},
+{
+"w": "deurbel",
+"dim": "deurbeltje"
+},
+{
+"w": "deurmat",
+"dim": "deurmatje"
+},
+{
+"w": "kleurplaat",
+"dim": "kleurplaatje"
+},
+{
+"w": "kleurboek",
+"dim": "kleurboekje"
+},
+{
+"w": "touw",
+"dim": "touwtje"
+},
+{
+"w": "goudvis",
+"dim": "goudvisje"
+},
+{
+"w": "kous",
+"dim": "kousje"
+},
+{
+"w": "buurt",
+"dim": "buurtje"
+},
+{
+"w": "autobus",
+"dim": "autobusje"
+},
+{
+"w": "autosleutel",
+"dim": "autosleuteltje"
+},
+{
+"w": "kei",
+"dim": "keitje"
+},
+{
+"w": "poes",
+"dim": "poesje"
+},
+{
+"w": "koek",
+"dim": "koekje"
+},
+{
+"w": "trol",
+"dim": "trolletje"
+},
+{
+"w": "schilderij",
+"dim": "schilderijtje"
+},
+{
+"w": "wereldbol",
+"dim": "wereldbolletje"
+},
+{
+"w": "bioscoop",
+"dim": "bioscoopje"
+},
+{
+"w": "ketting",
+"dim": "kettingetje"
+},
+{
+"w": "paperclip",
+"dim": "paperclipje"
+},
+{
+"w": "punaise",
+"dim": "punaisetje"
+},
+{
+"w": "microscoop",
+"dim": "microscoopje"
+},
+{
+"w": "kruid",
+"dim": "kruidje"
+},
+{
+"w": "vaas",
+"dim": "vaasje"
+},
+{
+"w": "vork",
+"dim": "vorkje"
+},
+{
+"w": "glas",
+"dim": "glasje"
+},
+{
+"w": "kruk",
+"dim": "krukje"
+},
+{
+"w": "blok",
+"dim": "blokje"
+},
+{
+"w": "kist",
+"dim": "kistje"
+},
+{
+"w": "mok",
+"dim": "mokje"
+},
+{
+"w": "rok",
+"dim": "rokje"
+},
+{
+"w": "schep",
+"dim": "schepje"
+},
+{
+"w": "hek",
+"dim": "hekje"
+},
+{
+"w": "tol",
+"dim": "tolletje"
+},
+{
+"w": "muts",
+"dim": "mutsje"
+},
+{
+"w": "kast",
+"dim": "kastje"
+},
+{
+"w": "riem",
+"dim": "riempje"
+},
+{
+"w": "gum",
+"dim": "gummetje"
+},
+{
+"w": "xylofoon",
+"dim": "xylofoontje"
+},
+{
+"w": "schommel",
+"dim": "schommeltje"
+},
+{
+"w": "pop",
+"dim": "popje"
+},
+{
+"w": "kar",
+"dim": "karretje"
+},
+{
+"w": "doek",
+"dim": "doekje"
+},
+{
+"w": "dwerg",
+"dim": "dwergje"
+},
+{
+"w": "mol",
+"dim": "molletje"
+},
+{
+"w": "yoghurt",
+"dim": "yoghurtje"
+},
+{
+"w": "zon",
+"dim": "zonnetje"
+},
+{
+"w": "maan",
+"dim": "maantje"
+},
+{
+"w": "ster",
+"dim": "sterretje"
+},
+{
+"w": "wolk",
+"dim": "wolkje"
+},
+{
+"w": "sneeuwpop",
+"dim": "sneeuwpopje"
+},
+{
+"w": "sneeuwvlok",
+"dim": "sneeuwvlokje"
+},
+{
+"w": "regenboog",
+"dim": "regenboogje"
+},
+{
+"w": "berg",
+"dim": "bergje"
+},
+{
+"w": "heuvel",
+"dim": "heuveltje"
+},
+{
+"w": "woestijn",
+"dim": "woestijntje"
+},
+{
+"w": "eiland",
+"dim": "eilandje"
+},
+{
+"w": "strand",
+"dim": "strandje"
+},
+{
+"w": "boom",
+"dim": "boompje"
+},
+{
+"w": "eik",
+"dim": "eikje"
+},
+{
+"w": "den",
+"dim": "dennetje"
+},
+{
+"w": "kerstboom",
+"dim": "kerstboompje"
+},
+{
+"w": "palmboom",
+"dim": "palmboompje"
+},
+{
+"w": "cactus",
+"dim": "cactusje"
+},
+{
+"w": "tulp",
+"dim": "tulpje"
+},
+{
+"w": "roos",
+"dim": "roosje"
+},
+{
+"w": "zonnebloem",
+"dim": "zonnebloempje"
+},
+{
+"w": "bloem",
+"dim": "bloempje"
+},
+{
+"w": "bloesem",
+"dim": "bloesempje"
+},
+{
+"w": "boeket",
+"dim": "boeketje"
+},
+{
+"w": "klaver",
+"dim": "klavertje"
+},
+{
+"w": "blad",
+"dim": "bladje"
+},
+{
+"w": "plant",
+"dim": "plantje"
+},
+{
+"w": "steen",
+"dim": "steentje"
+},
+{
+"w": "baksteen",
+"dim": "baksteentje"
+},
+{
+"w": "komeet",
+"dim": "komeetje"
+},
+{
+"w": "planeet",
+"dim": "planeetje"
+},
+{
+"w": "tuin",
+"dim": "tuintje"
+},
+{
+"w": "dorp",
+"dim": "dorpje"
+},
+{
+"w": "stad",
+"dim": "stadje"
+},
+{
+"w": "fontein",
+"dim": "fonteintje"
+},
+{
+"w": "kerk",
+"dim": "kerkje"
+},
+{
+"w": "school",
+"dim": "schooltje"
+},
+{
+"w": "ziekenhuis",
+"dim": "ziekenhuisje"
+},
+{
+"w": "winkel",
+"dim": "winkeltje"
+},
+{
+"w": "hotel",
+"dim": "hoteltje"
+},
+{
+"w": "kasteel",
+"dim": "kasteeltje"
+},
+{
+"w": "fabriek",
+"dim": "fabriekje"
+},
+{
+"w": "gebouw",
+"dim": "gebouwtje"
+},
+{
+"w": "lift",
+"dim": "liftje"
+},
+{
+"w": "hut",
+"dim": "hutje"
+},
+{
+"w": "tent",
+"dim": "tentje"
+},
+{
+"w": "voetbal",
+"dim": "voetballetje"
+},
+{
+"w": "basketbal",
+"dim": "basketballetje"
+},
+{
+"w": "honkbal",
+"dim": "honkballetje"
+},
+{
+"w": "volleybal",
+"dim": "volleyballetje"
+},
+{
+"w": "bal",
+"dim": "balletje"
+},
+{
+"w": "medaille",
+"dim": "medailletje"
+},
+{
+"w": "trofee",
+"dim": "trofeetje"
+},
+{
+"w": "pion",
+"dim": "piontje"
+},
+{
+"w": "doel",
+"dim": "doeltje"
+},
+{
+"w": "frisbee",
+"dim": "frisbeetje"
+},
+{
+"w": "vlag",
+"dim": "vlaggetje"
+},
+{
+"w": "dobbelsteen",
+"dim": "dobbelsteentje"
+},
+{
+"w": "puzzel",
+"dim": "puzzeltje"
+},
+{
+"w": "knuffel",
+"dim": "knuffeltje"
+},
+{
+"w": "vlieger",
+"dim": "vliegertje"
+},
+{
+"w": "toverstaf",
+"dim": "toverstafje"
+},
+{
+"w": "glijbaan",
+"dim": "glijbaantje"
+},
+{
+"w": "draaimolen",
+"dim": "draaimolentje"
+},
+{
+"w": "reuzenrad",
+"dim": "reuzenradje"
+},
+{
+"w": "achtbaan",
+"dim": "achtbaantje"
+},
+{
+"w": "ballon",
+"dim": "ballonnetje"
+},
+{
+"w": "cadeau",
+"dim": "cadeautje"
+},
+{
+"w": "pompoen",
+"dim": "pompoentje"
+},
+{
+"w": "wereldkaart",
+"dim": "wereldkaartje"
+},
+{
+"w": "kijker",
+"dim": "kijkertje"
+},
+{
+"w": "zaklamp",
+"dim": "zaklampje"
+},
+{
+"w": "noot",
+"dim": "nootje"
+},
+{
+"w": "gitaar",
+"dim": "gitaartje"
+},
+{
+"w": "viool",
+"dim": "viooltje"
+},
+{
+"w": "trompet",
+"dim": "trompetje"
+},
+{
+"w": "trommel",
+"dim": "trommeltje"
+},
+{
+"w": "fluit",
+"dim": "fluitje"
+},
+{
+"w": "saxofoon",
+"dim": "saxofoontje"
+},
+{
+"w": "microfoon",
+"dim": "microfoontje"
+},
+{
+"w": "bel",
+"dim": "belletje"
+},
+{
+"w": "koptelefoon",
+"dim": "koptelefoontje"
+},
+{
+"w": "bus",
+"dim": "busje"
+},
+{
+"w": "trein",
+"dim": "treintje"
+},
+{
+"w": "tram",
+"dim": "trammetje"
+},
+{
+"w": "vliegtuig",
+"dim": "vliegtuigje"
+},
+{
+"w": "helikopter",
+"dim": "helikoptertje"
+},
+{
+"w": "boot",
+"dim": "bootje"
+},
+{
+"w": "zeilboot",
+"dim": "zeilbootje"
+},
+{
+"w": "schip",
+"dim": "schipje"
+},
+{
+"w": "veerboot",
+"dim": "veerbootje"
+},
+{
+"w": "anker",
+"dim": "ankertje"
+},
+{
+"w": "raket",
+"dim": "raketje"
+},
+{
+"w": "brommer",
+"dim": "brommertje"
+},
+{
+"w": "motor",
+"dim": "motortje"
+},
+{
+"w": "fiets",
+"dim": "fietsje"
+},
+{
+"w": "step",
+"dim": "stepje"
+},
+{
+"w": "autoped",
+"dim": "autopedje"
+},
+{
+"w": "kabelbaan",
+"dim": "kabelbaantje"
+},
+{
+"w": "slee",
+"dim": "sleetje"
+},
+{
+"w": "schaats",
+"dim": "schaatsje"
+},
+{
+"w": "rolschaats",
+"dim": "rolschaatsje"
+},
+{
+"w": "wiel",
+"dim": "wieltje"
+},
+{
+"w": "stoplicht",
+"dim": "stoplichtje"
+},
+{
+"w": "brug",
+"dim": "bruggetje"
+},
+{
+"w": "weg",
+"dim": "weggetje"
+},
+{
+"w": "spoor",
+"dim": "spoortje"
+},
+{
+"w": "bushalte",
+"dim": "bushaltetje"
+},
+{
+"w": "parachute",
+"dim": "parachutetje"
+}
+]
+}

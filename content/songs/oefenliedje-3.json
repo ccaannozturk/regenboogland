@@ -1,0 +1,45 @@
+{
+  "id": "oefenliedje-3",
+  "title": "Regenboogdans",
+  "bpm": 100,
+  "beats": 3,
+  "level": 2,
+  "key": "G",
+  "source": "Regenboogland (eigen oefenliedje)",
+  "pic": "vlinder",
+  "lines": [6, 5, 7, 5],
+  "verses": [
+    "Draai een rondje mee,",
+    "zwaai maar met de zee.",
+    "Kijk de regenboog schijnt klaar,",
+    "dans nu hand in hand."
+  ],
+  "notes": [
+    { "m": 67, "d": 1, "l": "Draai" },
+    { "m": 69, "d": 1, "l": "een" },
+    { "m": 71, "d": 1, "l": "rond-" },
+    { "m": 74, "d": 1, "l": "je" },
+    { "m": 71, "d": 1, "l": "mee," },
+    { "m": 67, "d": 1, "l": "" },
+
+    { "m": 69, "d": 1, "l": "zwaai" },
+    { "m": 71, "d": 1, "l": "maar" },
+    { "m": 72, "d": 1, "l": "met" },
+    { "m": 71, "d": 1, "l": "de" },
+    { "m": 69, "d": 2, "l": "zee." },
+
+    { "m": 67, "d": 1, "l": "Kijk" },
+    { "m": 71, "d": 1, "l": "de" },
+    { "m": 74, "d": 1, "l": "re-" },
+    { "m": 76, "d": 1, "l": "gen-" },
+    { "m": 74, "d": 1, "l": "boog" },
+    { "m": 72, "d": 1, "l": "schijnt" },
+    { "m": 71, "d": 3, "l": "klaar," },
+
+    { "m": 72, "d": 1, "l": "dans" },
+    { "m": 71, "d": 1, "l": "nu" },
+    { "m": 69, "d": 1, "l": "hand" },
+    { "m": 66, "d": 1, "l": "in" },
+    { "m": 67, "d": 2, "l": "hand." }
+  ]
+}

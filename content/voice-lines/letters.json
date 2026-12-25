@@ -1,0 +1,154 @@
+[
+ {
+  "id": "letters.meet.intro",
+  "text": "Kijk eens, een nieuw lettervriendje!"
+ },
+ {
+  "id": "letters.meet.hello1",
+  "text": "Hallo! Dit is mijn klank."
+ },
+ {
+  "id": "letters.meet.hello2",
+  "text": "Hoi! Hoor je mijn klank?"
+ },
+ {
+  "id": "letters.meet.words",
+  "text": "Tik op de plaatjes en luister."
+ },
+ {
+  "id": "letters.meet.find1",
+  "text": "Zoek nu mijn letter!"
+ },
+ {
+  "id": "letters.meet.find2",
+  "text": "Welke letter hoort bij mijn klank?"
+ },
+ {
+  "id": "letters.balloons.intro",
+  "text": "Ballonnen! Knal de goede."
+ },
+ {
+  "id": "letters.balloons.ask1",
+  "text": "Knal de ballonnen met deze klank."
+ },
+ {
+  "id": "letters.balloons.ask2",
+  "text": "Welke ballonnen hebben deze klank?"
+ },
+ {
+  "id": "letters.balloons.ask3",
+  "text": "Prik alle ballonnen met deze klank."
+ },
+ {
+  "id": "letters.memory.intro",
+  "text": "Draai de kaartjes om en zoek de setjes."
+ },
+ {
+  "id": "letters.memory.ask1",
+  "text": "Zoek de twee dezelfde letters."
+ },
+ {
+  "id": "letters.memory.ask2",
+  "text": "Zoek de grote en de kleine letter."
+ },
+ {
+  "id": "letters.memory.ask3",
+  "text": "Zoek de letter bij het plaatje."
+ },
+ {
+  "id": "letters.memory.ask4",
+  "text": "Zoek alle kaartjes die bij elkaar horen."
+ },
+ {
+  "id": "letters.baskets.intro",
+  "text": "Vul de mandjes met de plaatjes!"
+ },
+ {
+  "id": "letters.baskets.start1",
+  "text": "Sleep elk plaatje naar de eerste klank."
+ },
+ {
+  "id": "letters.baskets.start2",
+  "text": "In welk mandje past het plaatje? Luister naar het begin."
+ },
+ {
+  "id": "letters.baskets.end1",
+  "text": "Sleep elk plaatje naar de laatste klank."
+ },
+ {
+  "id": "letters.baskets.end2",
+  "text": "Luister naar het eind van het woord."
+ },
+ {
+  "id": "letters.baskets.mid1",
+  "text": "Welke klank hoor je in het midden?"
+ },
+ {
+  "id": "letters.baskets.mid2",
+  "text": "Sleep het plaatje naar de klank in het midden."
+ },
+ {
+  "id": "letters.inword.intro",
+  "text": "Zoek de letter in het woord!"
+ },
+ {
+  "id": "letters.inword.ask1",
+  "text": "Zoek deze letter in het woord."
+ },
+ {
+  "id": "letters.inword.ask2",
+  "text": "Waar zit deze letter in het woord?"
+ },
+ {
+  "id": "letters.inword.ask3",
+  "text": "Tik op elke plek waar je de letter ziet."
+ },
+ {
+  "id": "letters.bigsmall.intro",
+  "text": "Welke letters horen bij elkaar?"
+ },
+ {
+  "id": "letters.bigsmall.trein1",
+  "text": "Koppel de kleine letter achter de grote."
+ },
+ {
+  "id": "letters.bigsmall.trein2",
+  "text": "Sleep elke kleine letter naar de grote letter."
+ },
+ {
+  "id": "letters.bigsmall.sleutel1",
+  "text": "Welke sleutel past op welk slot?"
+ },
+ {
+  "id": "letters.bigsmall.sleutel2",
+  "text": "Sleep de kleine letter naar de grote letter."
+ },
+ {
+  "id": "letters.monster.intro",
+  "text": "Een hongerig monster! Geef het te eten."
+ },
+ {
+  "id": "letters.monster.start1",
+  "text": "Ik lust alleen plaatjes die beginnen met"
+ },
+ {
+  "id": "letters.monster.start2",
+  "text": "Mijn buik wil plaatjes die beginnen met"
+ },
+ {
+  "id": "letters.monster.end1",
+  "text": "Ik lust alleen plaatjes die eindigen op"
+ },
+ {
+  "id": "letters.monster.end2",
+  "text": "Voer mij met plaatjes die eindigen op"
+ },
+ {
+  "id": "letters.monster.has1",
+  "text": "Ik lust plaatjes met deze klank erin"
+ },
+ {
+  "id": "letters.monster.has2",
+  "text": "Geef mij alles waar deze klank in zit"
+ }
+]

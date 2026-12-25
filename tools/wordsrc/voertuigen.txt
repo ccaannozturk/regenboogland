@@ -1,0 +1,42 @@
+au-to|de|voertuigen|Automobile|irr
+bus|de|voertuigen|Bus
+trein|de|voertuigen|Train
+tram|de|voertuigen|Tram
+vlieg-tuig|het|voertuigen|Airplane|irr
+he-li-*kop-ter|de|voertuigen|Helicopter|irr
+boot|de|voertuigen,zee|Speedboat
+zeil-boot|de|voertuigen,zee|Sailboat|alt=boot
+schip|het|voertuigen,zee|Ship|alt=boot
+ka-no|de|voertuigen,zee|Canoe|irr;alt=boot
+veer-boot|de|voertuigen,zee|Ferry|alt=boot,schip
+an-ker|het|voertuigen,zee|Anchor|irr
+ra-*ket|de|voertuigen,ruimte|Rocket|irr
+brom-mer|de|voertuigen|Motor scooter|alt=scooter
+mo-tor|de|voertuigen|Motorcycle|irr
+fiets|de|voertuigen|Bicycle
+step|de|voertuigen,speelgoed|Kick scooter|alt=autoped
+au-to-ped|de|voertuigen,speelgoed|Kick scooter|alt=step;irr
+ta-xi|de|voertuigen|Taxi|irr
+am-bu-lan-ce|de|voertuigen|Ambulance|irr
+brand-weer-*au-to|de|voertuigen|Fire engine|irr
+po-li-*tie-au-to|de|voertuigen|Police car|irr
+race-au-to|de|voertuigen|Racing car|alt=auto;irr
+be-stel-au-to|de|voertuigen|Delivery truck|alt=auto;irr
+vracht-wa-gen|de|voertuigen|Articulated lorry|irr
+trac-tor|de|voertuigen,boerderij|Tractor|irr
+me-tro|de|voertuigen|Metro|irr
+ka-bel-baan|de|voertuigen|Mountain cableway|irr
+slee|de|voertuigen,speelgoed|Sled
+ski|de|sport|Skis|irr
+schaats|de|sport|Ice skate
+rol-*schaats|de|sport|Roller skate|alt=schaats
+wiel|het|voertuigen|Wheel
+ben-zi-ne-pomp|de|voertuigen|Fuel pump|irr;alt=tankstation
+tank-sta-tion|het|voertuigen|Fuel pump|irr;alt=benzinepomp
+stop-licht|het|voertuigen|Vertical traffic light|alt=verkeerslicht
+brug|de|plaatsen|Bridge at night|irr
+weg|de|voertuigen|Motorway|irr
+spoor|het|voertuigen|Railway track
+sta-tion|het|voertuigen,plaatsen|Station|irr
+bus-hal-te|de|voertuigen,plaatsen|Bus stop|alt=bus
+pa-ra-chu-te|de|voertuigen|Parachute|irr

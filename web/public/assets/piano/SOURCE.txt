@@ -1,0 +1,2 @@
+Salamander Grand Piano V3 by Alexander Holm, licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+Mp3 renderings from https://tonejs.github.io/audio/salamander/ (Tone.js project). Notes A, C, D#, F# from C2 to C7; other notes are pitch shifted.

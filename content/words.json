@@ -1,0 +1,17746 @@
+[
+{
+"w": "ski",
+"g": [
+"s",
+"k",
+"i"
+],
+"syl": [
+"ski"
+],
+"art": "de",
+"theme": [
+"sport"
+],
+"group": 0,
+"rhyme": "i",
+"first": "s",
+"last": "i",
+"irr": true,
+"pos": "noun",
+"pic": "ski"
+},
+{
+"w": "aap",
+"g": [
+"aa",
+"p"
+],
+"syl": [
+"aap"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 1,
+"rhyme": "aap",
+"first": "aa",
+"last": "p",
+"pos": "noun",
+"pic": "aap",
+"alt": [
+"gorilla"
+]
+},
+{
+"w": "emmer",
+"g": [
+"e",
+"m",
+"m",
+"e",
+"r"
+],
+"syl": [
+"em",
+"mer"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 1,
+"rhyme": "emmer",
+"first": "e",
+"last": "r",
+"pos": "noun",
+"pic": "emmer"
+},
+{
+"w": "kaars",
+"g": [
+"k",
+"aa",
+"r",
+"s"
+],
+"syl": [
+"kaars"
+],
+"art": "de",
+"theme": [
+"huis",
+"feest"
+],
+"group": 1,
+"rhyme": "aars",
+"first": "k",
+"last": "s",
+"pos": "noun",
+"pic": "kaars"
+},
+{
+"w": "kaas",
+"g": [
+"k",
+"aa",
+"s"
+],
+"syl": [
+"kaas"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 1,
+"rhyme": "aas",
+"first": "k",
+"last": "s",
+"pos": "noun",
+"pic": "kaas"
+},
+{
+"w": "kerk",
+"g": [
+"k",
+"e",
+"r",
+"k"
+],
+"syl": [
+"kerk"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 1,
+"rhyme": "erk",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "kerk"
+},
+{
+"w": "kers",
+"g": [
+"k",
+"e",
+"r",
+"s"
+],
+"syl": [
+"kers"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 1,
+"rhyme": "ers",
+"first": "k",
+"last": "s",
+"pos": "noun",
+"pic": "kers"
+},
+{
+"w": "kever",
+"g": [
+"k",
+"e",
+"v",
+"e",
+"r"
+],
+"syl": [
+"ke",
+"ver"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 1,
+"rhyme": "ever",
+"first": "k",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "kever",
+"alt": [
+"lieveheersbeestje"
+]
+},
+{
+"w": "kikker",
+"g": [
+"k",
+"i",
+"k",
+"k",
+"e",
+"r"
+],
+"syl": [
+"kik",
+"ker"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 1,
+"rhyme": "ikker",
+"first": "k",
+"last": "r",
+"pos": "noun",
+"pic": "kikker"
+},
+{
+"w": "kip",
+"g": [
+"k",
+"i",
+"p"
+],
+"syl": [
+"kip"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"vogels"
+],
+"group": 1,
+"rhyme": "ip",
+"first": "k",
+"last": "p",
+"pos": "noun",
+"pic": "kip",
+"alt": [
+"hen"
+]
+},
+{
+"w": "mes",
+"g": [
+"m",
+"e",
+"s"
+],
+"syl": [
+"mes"
+],
+"art": "het",
+"theme": [
+"huis",
+"eten"
+],
+"group": 1,
+"rhyme": "es",
+"first": "m",
+"last": "s",
+"pos": "noun",
+"pic": "mes"
+},
+{
+"w": "paars",
+"g": [
+"p",
+"aa",
+"r",
+"s"
+],
+"syl": [
+"paars"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 1,
+"rhyme": "aars",
+"first": "p",
+"last": "s",
+"pos": "colour",
+"pic": "paars"
+},
+{
+"w": "peper",
+"g": [
+"p",
+"e",
+"p",
+"e",
+"r"
+],
+"syl": [
+"pe",
+"per"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 1,
+"rhyme": "eper",
+"first": "p",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "peper"
+},
+{
+"w": "raam",
+"g": [
+"r",
+"aa",
+"m"
+],
+"syl": [
+"raam"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 1,
+"rhyme": "aam",
+"first": "r",
+"last": "m",
+"pos": "noun",
+"pic": "raam"
+},
+{
+"w": "spek",
+"g": [
+"s",
+"p",
+"e",
+"k"
+],
+"syl": [
+"spek"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 1,
+"rhyme": "ek",
+"first": "s",
+"last": "k",
+"pos": "noun",
+"pic": "spek"
+},
+{
+"w": "vaas",
+"g": [
+"v",
+"aa",
+"s"
+],
+"syl": [
+"vaas"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 1,
+"rhyme": "aas",
+"first": "v",
+"last": "s",
+"pos": "noun",
+"pic": "vaas"
+},
+{
+"w": "vis",
+"g": [
+"v",
+"i",
+"s"
+],
+"syl": [
+"vis"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 1,
+"rhyme": "is",
+"first": "v",
+"last": "s",
+"pos": "noun",
+"pic": "vis"
+},
+{
+"w": "been",
+"g": [
+"b",
+"ee",
+"n"
+],
+"syl": [
+"been"
+],
+"art": "het",
+"theme": [
+"lichaam"
+],
+"group": 2,
+"rhyme": "een",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "been"
+},
+{
+"w": "beer",
+"g": [
+"b",
+"ee",
+"r"
+],
+"syl": [
+"beer"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 2,
+"rhyme": "eer",
+"first": "b",
+"last": "r",
+"pos": "noun",
+"pic": "beer",
+"alt": [
+"ijsbeer"
+]
+},
+{
+"w": "beker",
+"g": [
+"b",
+"e",
+"k",
+"e",
+"r"
+],
+"syl": [
+"be",
+"ker"
+],
+"art": "de",
+"theme": [
+"huis",
+"drinken"
+],
+"group": 2,
+"rhyme": "eker",
+"first": "b",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "beker"
+},
+{
+"w": "bestek",
+"g": [
+"b",
+"e",
+"s",
+"t",
+"e",
+"k"
+],
+"syl": [
+"be",
+"stek"
+],
+"art": "het",
+"theme": [
+"huis",
+"eten"
+],
+"group": 2,
+"rhyme": "estek",
+"first": "b",
+"last": "k",
+"irr": true,
+"pos": "noun",
+"pic": "bestek",
+"alt": [
+"vork",
+"mes",
+"lepel"
+]
+},
+{
+"w": "bever",
+"g": [
+"b",
+"e",
+"v",
+"e",
+"r"
+],
+"syl": [
+"be",
+"ver"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 2,
+"rhyme": "ever",
+"first": "b",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "bever"
+},
+{
+"w": "binnen",
+"g": [
+"b",
+"i",
+"n",
+"n",
+"e",
+"n"
+],
+"syl": [
+"bin",
+"nen"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 2,
+"rhyme": "innen",
+"first": "b",
+"last": "n",
+"pos": "other",
+"pic": "binnen",
+"alt": [
+"huis"
+]
+},
+{
+"w": "boom",
+"g": [
+"b",
+"oo",
+"m"
+],
+"syl": [
+"boom"
+],
+"art": "de",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 2,
+"rhyme": "oom",
+"first": "b",
+"last": "m",
+"pos": "noun",
+"pic": "boom",
+"alt": [
+"eik"
+]
+},
+{
+"w": "boon",
+"g": [
+"b",
+"oo",
+"n"
+],
+"syl": [
+"boon"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 2,
+"rhyme": "oon",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "boon"
+},
+{
+"w": "boos",
+"g": [
+"b",
+"oo",
+"s"
+],
+"syl": [
+"boos"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 2,
+"rhyme": "oos",
+"first": "b",
+"last": "s",
+"pos": "adj",
+"pic": "boos"
+},
+{
+"w": "boot",
+"g": [
+"b",
+"oo",
+"t"
+],
+"syl": [
+"boot"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"zee"
+],
+"group": 2,
+"rhyme": "oot",
+"first": "b",
+"last": "t",
+"pos": "noun",
+"pic": "boot"
+},
+{
+"w": "kerstboom",
+"g": [
+"k",
+"e",
+"r",
+"s",
+"t",
+"b",
+"oo",
+"m"
+],
+"syl": [
+"kerst",
+"boom"
+],
+"art": "de",
+"theme": [
+"feest",
+"planten"
+],
+"group": 2,
+"rhyme": "erstboom",
+"first": "k",
+"last": "m",
+"pos": "noun",
+"pic": "kerstboom",
+"alt": [
+"den"
+]
+},
+{
+"w": "kippenpoot",
+"g": [
+"k",
+"i",
+"p",
+"p",
+"e",
+"n",
+"p",
+"oo",
+"t"
+],
+"syl": [
+"kip",
+"pen",
+"poot"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 2,
+"rhyme": "oot",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kippenpoot",
+"alt": [
+"kippenbout"
+]
+},
+{
+"w": "kist",
+"g": [
+"k",
+"i",
+"s",
+"t"
+],
+"syl": [
+"kist"
+],
+"art": "de",
+"theme": [
+"huis",
+"speelgoed"
+],
+"group": 2,
+"rhyme": "ist",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kist"
+},
+{
+"w": "knippen",
+"g": [
+"k",
+"n",
+"i",
+"p",
+"p",
+"e",
+"n"
+],
+"syl": [
+"knip",
+"pen"
+],
+"art": null,
+"theme": [
+"acties",
+"school"
+],
+"group": 2,
+"rhyme": "ippen",
+"first": "k",
+"last": "n",
+"pos": "verb",
+"pic": "knippen",
+"alt": [
+"schaar"
+]
+},
+{
+"w": "kroon",
+"g": [
+"k",
+"r",
+"oo",
+"n"
+],
+"syl": [
+"kroon"
+],
+"art": "de",
+"theme": [
+"kleding",
+"sprookjes"
+],
+"group": 2,
+"rhyme": "oon",
+"first": "k",
+"last": "n",
+"pos": "noun",
+"pic": "kroon"
+},
+{
+"w": "maan",
+"g": [
+"m",
+"aa",
+"n"
+],
+"syl": [
+"maan"
+],
+"art": "de",
+"theme": [
+"natuur",
+"ruimte"
+],
+"group": 2,
+"rhyme": "aan",
+"first": "m",
+"last": "n",
+"pos": "noun",
+"pic": "maan"
+},
+{
+"w": "min",
+"g": [
+"m",
+"i",
+"n"
+],
+"syl": [
+"min"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 2,
+"rhyme": "in",
+"first": "m",
+"last": "n",
+"pos": "other",
+"pic": "min"
+},
+{
+"w": "nee",
+"g": [
+"n",
+"ee"
+],
+"syl": [
+"nee"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 2,
+"rhyme": "ee",
+"first": "n",
+"last": "ee",
+"pos": "other",
+"pic": "nee"
+},
+{
+"w": "nest",
+"g": [
+"n",
+"e",
+"s",
+"t"
+],
+"syl": [
+"nest"
+],
+"art": "het",
+"theme": [
+"vogels",
+"natuur"
+],
+"group": 2,
+"rhyme": "est",
+"first": "n",
+"last": "t",
+"pos": "noun",
+"pic": "nest"
+},
+{
+"w": "noot",
+"g": [
+"n",
+"oo",
+"t"
+],
+"syl": [
+"noot"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 2,
+"rhyme": "oot",
+"first": "n",
+"last": "t",
+"pos": "noun",
+"pic": "noot",
+"alt": [
+"muzieknoot"
+]
+},
+{
+"w": "oor",
+"g": [
+"oo",
+"r"
+],
+"syl": [
+"oor"
+],
+"art": "het",
+"theme": [
+"lichaam"
+],
+"group": 2,
+"rhyme": "oor",
+"first": "oo",
+"last": "r",
+"pos": "noun",
+"pic": "oor"
+},
+{
+"w": "peer",
+"g": [
+"p",
+"ee",
+"r"
+],
+"syl": [
+"peer"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 2,
+"rhyme": "eer",
+"first": "p",
+"last": "r",
+"pos": "noun",
+"pic": "peer"
+},
+{
+"w": "pen",
+"g": [
+"p",
+"e",
+"n"
+],
+"syl": [
+"pen"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 2,
+"rhyme": "en",
+"first": "p",
+"last": "n",
+"pos": "noun",
+"pic": "pen",
+"alt": [
+"balpen"
+]
+},
+{
+"w": "pet",
+"g": [
+"p",
+"e",
+"t"
+],
+"syl": [
+"pet"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 2,
+"rhyme": "et",
+"first": "p",
+"last": "t",
+"pos": "noun",
+"pic": "pet",
+"alt": [
+"muts"
+]
+},
+{
+"w": "prins",
+"g": [
+"p",
+"r",
+"i",
+"n",
+"s"
+],
+"syl": [
+"prins"
+],
+"art": "de",
+"theme": [
+"mensen",
+"sprookjes"
+],
+"group": 2,
+"rhyme": "ins",
+"first": "p",
+"last": "s",
+"pos": "noun",
+"pic": "prins"
+},
+{
+"w": "prinses",
+"g": [
+"p",
+"r",
+"i",
+"n",
+"s",
+"e",
+"s"
+],
+"syl": [
+"prin",
+"ses"
+],
+"art": "de",
+"theme": [
+"mensen",
+"sprookjes"
+],
+"group": 2,
+"rhyme": "inses",
+"first": "p",
+"last": "s",
+"pos": "noun",
+"pic": "prinses"
+},
+{
+"w": "printer",
+"g": [
+"p",
+"r",
+"i",
+"n",
+"t",
+"e",
+"r"
+],
+"syl": [
+"print",
+"er"
+],
+"art": "de",
+"theme": [
+"huis",
+"school"
+],
+"group": 2,
+"rhyme": "inter",
+"first": "p",
+"last": "r",
+"pos": "noun",
+"pic": "printer"
+},
+{
+"w": "rennen",
+"g": [
+"r",
+"e",
+"n",
+"n",
+"e",
+"n"
+],
+"syl": [
+"ren",
+"nen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 2,
+"rhyme": "ennen",
+"first": "r",
+"last": "n",
+"pos": "verb",
+"pic": "rennen",
+"alt": [
+"hollen"
+]
+},
+{
+"w": "roos",
+"g": [
+"r",
+"oo",
+"s"
+],
+"syl": [
+"roos"
+],
+"art": "de",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 2,
+"rhyme": "oos",
+"first": "r",
+"last": "s",
+"pos": "noun",
+"pic": "roos",
+"alt": [
+"bloem"
+]
+},
+{
+"w": "spin",
+"g": [
+"s",
+"p",
+"i",
+"n"
+],
+"syl": [
+"spin"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 2,
+"rhyme": "in",
+"first": "s",
+"last": "n",
+"pos": "noun",
+"pic": "spin"
+},
+{
+"w": "spook",
+"g": [
+"s",
+"p",
+"oo",
+"k"
+],
+"syl": [
+"spook"
+],
+"art": "het",
+"theme": [
+"mensen",
+"sprookjes"
+],
+"group": 2,
+"rhyme": "ook",
+"first": "s",
+"last": "k",
+"pos": "noun",
+"pic": "spook",
+"alt": [
+"geest"
+]
+},
+{
+"w": "spoor",
+"g": [
+"s",
+"p",
+"oo",
+"r"
+],
+"syl": [
+"spoor"
+],
+"art": "het",
+"theme": [
+"voertuigen"
+],
+"group": 2,
+"rhyme": "oor",
+"first": "s",
+"last": "r",
+"pos": "noun",
+"pic": "spoor"
+},
+{
+"w": "staan",
+"g": [
+"s",
+"t",
+"aa",
+"n"
+],
+"syl": [
+"staan"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 2,
+"rhyme": "aan",
+"first": "s",
+"last": "n",
+"pos": "verb",
+"pic": "staan"
+},
+{
+"w": "steen",
+"g": [
+"s",
+"t",
+"ee",
+"n"
+],
+"syl": [
+"steen"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 2,
+"rhyme": "een",
+"first": "s",
+"last": "n",
+"pos": "noun",
+"pic": "steen",
+"alt": [
+"rots"
+]
+},
+{
+"w": "stekker",
+"g": [
+"s",
+"t",
+"e",
+"k",
+"k",
+"e",
+"r"
+],
+"syl": [
+"stek",
+"ker"
+],
+"art": "de",
+"theme": [
+"huis",
+"gereedschap"
+],
+"group": 2,
+"rhyme": "ekker",
+"first": "s",
+"last": "r",
+"pos": "noun",
+"pic": "stekker"
+},
+{
+"w": "step",
+"g": [
+"s",
+"t",
+"e",
+"p"
+],
+"syl": [
+"step"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"speelgoed"
+],
+"group": 2,
+"rhyme": "ep",
+"first": "s",
+"last": "p",
+"pos": "noun",
+"pic": "step",
+"alt": [
+"autoped"
+]
+},
+{
+"w": "ster",
+"g": [
+"s",
+"t",
+"e",
+"r"
+],
+"syl": [
+"ster"
+],
+"art": "de",
+"theme": [
+"natuur",
+"ruimte",
+"vormen"
+],
+"group": 2,
+"rhyme": "er",
+"first": "s",
+"last": "r",
+"pos": "noun",
+"pic": "ster"
+},
+{
+"w": "sterk",
+"g": [
+"s",
+"t",
+"e",
+"r",
+"k"
+],
+"syl": [
+"sterk"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 2,
+"rhyme": "erk",
+"first": "s",
+"last": "k",
+"pos": "other",
+"pic": "sterk",
+"alt": [
+"arm"
+]
+},
+{
+"w": "straat",
+"g": [
+"s",
+"t",
+"r",
+"aa",
+"t"
+],
+"syl": [
+"straat"
+],
+"art": "de",
+"theme": [
+"plaatsen",
+"voertuigen"
+],
+"group": 2,
+"rhyme": "aat",
+"first": "s",
+"last": "t",
+"pos": "noun",
+"pic": "straat"
+},
+{
+"w": "taart",
+"g": [
+"t",
+"aa",
+"r",
+"t"
+],
+"syl": [
+"taart"
+],
+"art": "de",
+"theme": [
+"eten",
+"feest"
+],
+"group": 2,
+"rhyme": "aart",
+"first": "t",
+"last": "t",
+"pos": "noun",
+"pic": "taart",
+"alt": [
+"cake"
+]
+},
+{
+"w": "tekenen",
+"g": [
+"t",
+"e",
+"k",
+"e",
+"n",
+"e",
+"n"
+],
+"syl": [
+"te",
+"ke",
+"nen"
+],
+"art": null,
+"theme": [
+"acties",
+"school"
+],
+"group": 2,
+"rhyme": "ekenen",
+"first": "t",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "tekenen",
+"alt": [
+"potlood"
+]
+},
+{
+"w": "tennis",
+"g": [
+"t",
+"e",
+"n",
+"n",
+"i",
+"s"
+],
+"syl": [
+"ten",
+"nis"
+],
+"art": "het",
+"theme": [
+"sport"
+],
+"group": 2,
+"rhyme": "ennis",
+"first": "t",
+"last": "s",
+"pos": "noun",
+"pic": "tennis",
+"alt": [
+"tennisbal"
+]
+},
+{
+"w": "tent",
+"g": [
+"t",
+"e",
+"n",
+"t"
+],
+"syl": [
+"tent"
+],
+"art": "de",
+"theme": [
+"plaatsen",
+"natuur"
+],
+"group": 2,
+"rhyme": "ent",
+"first": "t",
+"last": "t",
+"pos": "noun",
+"pic": "tent"
+},
+{
+"w": "veer",
+"g": [
+"v",
+"ee",
+"r"
+],
+"syl": [
+"veer"
+],
+"art": "de",
+"theme": [
+"vogels",
+"natuur"
+],
+"group": 2,
+"rhyme": "eer",
+"first": "v",
+"last": "r",
+"pos": "noun",
+"pic": "veer"
+},
+{
+"w": "veerboot",
+"g": [
+"v",
+"ee",
+"r",
+"b",
+"oo",
+"t"
+],
+"syl": [
+"veer",
+"boot"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"zee"
+],
+"group": 2,
+"rhyme": "eerboot",
+"first": "v",
+"last": "t",
+"pos": "noun",
+"pic": "veerboot",
+"alt": [
+"boot",
+"schip"
+]
+},
+{
+"w": "vissen",
+"g": [
+"v",
+"i",
+"s",
+"s",
+"e",
+"n"
+],
+"syl": [
+"vis",
+"sen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 2,
+"rhyme": "issen",
+"first": "v",
+"last": "n",
+"pos": "verb",
+"pic": "vissen",
+"alt": [
+"hengelen"
+]
+},
+{
+"w": "aarde",
+"g": [
+"aa",
+"r",
+"d",
+"e"
+],
+"syl": [
+"aar",
+"de"
+],
+"art": "de",
+"theme": [
+"ruimte",
+"natuur"
+],
+"group": 3,
+"rhyme": "aarde",
+"first": "aa",
+"last": "e",
+"pos": "noun",
+"pic": "aarde",
+"alt": [
+"wereld"
+]
+},
+{
+"w": "bed",
+"g": [
+"b",
+"e",
+"d"
+],
+"syl": [
+"bed"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 3,
+"rhyme": "et",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "bed"
+},
+{
+"w": "bezem",
+"g": [
+"b",
+"e",
+"z",
+"e",
+"m"
+],
+"syl": [
+"be",
+"zem"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 3,
+"rhyme": "ezem",
+"first": "b",
+"last": "m",
+"irr": true,
+"pos": "noun",
+"pic": "bezem"
+},
+{
+"w": "bij",
+"g": [
+"b",
+"ij"
+],
+"syl": [
+"bij"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 3,
+"rhyme": "ij",
+"first": "b",
+"last": "ij",
+"pos": "noun",
+"pic": "bij",
+"alt": [
+"honingbij"
+],
+"sight": true
+},
+{
+"w": "boek",
+"g": [
+"b",
+"oe",
+"k"
+],
+"syl": [
+"boek"
+],
+"art": "het",
+"theme": [
+"school",
+"huis"
+],
+"group": 3,
+"rhyme": "oek",
+"first": "b",
+"last": "k",
+"pos": "noun",
+"pic": "boek"
+},
+{
+"w": "boeket",
+"g": [
+"b",
+"oe",
+"k",
+"e",
+"t"
+],
+"syl": [
+"boe",
+"ket"
+],
+"art": "het",
+"theme": [
+"planten"
+],
+"group": 3,
+"rhyme": "et",
+"first": "b",
+"last": "t",
+"pos": "noun",
+"pic": "boeket",
+"alt": [
+"bloemen"
+]
+},
+{
+"w": "boer",
+"g": [
+"b",
+"oe",
+"r"
+],
+"syl": [
+"boer"
+],
+"art": "de",
+"theme": [
+"beroepen",
+"boerderij"
+],
+"group": 3,
+"rhyme": "oer",
+"first": "b",
+"last": "r",
+"pos": "noun",
+"pic": "boer"
+},
+{
+"w": "broek",
+"g": [
+"b",
+"r",
+"oe",
+"k"
+],
+"syl": [
+"broek"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 3,
+"rhyme": "oek",
+"first": "b",
+"last": "k",
+"pos": "noun",
+"pic": "broek"
+},
+{
+"w": "brood",
+"g": [
+"b",
+"r",
+"oo",
+"d"
+],
+"syl": [
+"brood"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "oot",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "brood",
+"alt": [
+"boterham"
+]
+},
+{
+"w": "den",
+"g": [
+"d",
+"e",
+"n"
+],
+"syl": [
+"den"
+],
+"art": "de",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 3,
+"rhyme": "en",
+"first": "d",
+"last": "n",
+"pos": "noun",
+"pic": "den",
+"alt": [
+"dennenboom"
+]
+},
+{
+"w": "doek",
+"g": [
+"d",
+"oe",
+"k"
+],
+"syl": [
+"doek"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 3,
+"rhyme": "oek",
+"first": "d",
+"last": "k",
+"pos": "noun",
+"pic": "doek"
+},
+{
+"w": "doos",
+"g": [
+"d",
+"oo",
+"s"
+],
+"syl": [
+"doos"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 3,
+"rhyme": "oos",
+"first": "d",
+"last": "s",
+"pos": "noun",
+"pic": "doos",
+"alt": [
+"pakket"
+]
+},
+{
+"w": "draak",
+"g": [
+"d",
+"r",
+"aa",
+"k"
+],
+"syl": [
+"draak"
+],
+"art": "de",
+"theme": [
+"sprookjes",
+"dieren"
+],
+"group": 3,
+"rhyme": "aak",
+"first": "d",
+"last": "k",
+"pos": "noun",
+"pic": "draak"
+},
+{
+"w": "eekhoorn",
+"g": [
+"ee",
+"k",
+"h",
+"oo",
+"r",
+"n"
+],
+"syl": [
+"eek",
+"hoorn"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 3,
+"rhyme": "eekhoorn",
+"first": "ee",
+"last": "n",
+"pos": "noun",
+"pic": "eekhoorn",
+"alt": [
+"streepeekhoorn"
+]
+},
+{
+"w": "eend",
+"g": [
+"ee",
+"n",
+"d"
+],
+"syl": [
+"eend"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"vogels"
+],
+"group": 3,
+"rhyme": "eent",
+"first": "ee",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "eend"
+},
+{
+"w": "eenhoorn",
+"g": [
+"ee",
+"n",
+"h",
+"oo",
+"r",
+"n"
+],
+"syl": [
+"een",
+"hoorn"
+],
+"art": "de",
+"theme": [
+"sprookjes",
+"dieren"
+],
+"group": 3,
+"rhyme": "eenhoorn",
+"first": "ee",
+"last": "n",
+"pos": "noun",
+"pic": "eenhoorn"
+},
+{
+"w": "haai",
+"g": [
+"h",
+"aa",
+"i"
+],
+"syl": [
+"haai"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 3,
+"rhyme": "aai",
+"first": "h",
+"last": "i",
+"pos": "noun",
+"pic": "haai",
+"alt": [
+"vis"
+]
+},
+{
+"w": "haak",
+"g": [
+"h",
+"aa",
+"k"
+],
+"syl": [
+"haak"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 3,
+"rhyme": "aak",
+"first": "h",
+"last": "k",
+"pos": "noun",
+"pic": "haak"
+},
+{
+"w": "haan",
+"g": [
+"h",
+"aa",
+"n"
+],
+"syl": [
+"haan"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"vogels"
+],
+"group": 3,
+"rhyme": "aan",
+"first": "h",
+"last": "n",
+"pos": "noun",
+"pic": "haan"
+},
+{
+"w": "heet",
+"g": [
+"h",
+"ee",
+"t"
+],
+"syl": [
+"heet"
+],
+"art": null,
+"theme": [
+"gevoelens",
+"weer"
+],
+"group": 3,
+"rhyme": "eet",
+"first": "h",
+"last": "t",
+"pos": "adj",
+"pic": "heet",
+"alt": [
+"warm"
+]
+},
+{
+"w": "hek",
+"g": [
+"h",
+"e",
+"k"
+],
+"syl": [
+"hek"
+],
+"art": "het",
+"theme": [
+"boerderij",
+"plaatsen"
+],
+"group": 3,
+"rhyme": "ek",
+"first": "h",
+"last": "k",
+"pos": "noun",
+"pic": "hek"
+},
+{
+"w": "hert",
+"g": [
+"h",
+"e",
+"r",
+"t"
+],
+"syl": [
+"hert"
+],
+"art": "het",
+"theme": [
+"dieren",
+"natuur"
+],
+"group": 3,
+"rhyme": "ert",
+"first": "h",
+"last": "t",
+"pos": "noun",
+"pic": "hert",
+"alt": [
+"rendier"
+]
+},
+{
+"w": "hoed",
+"g": [
+"h",
+"oe",
+"d"
+],
+"syl": [
+"hoed"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 3,
+"rhyme": "oet",
+"first": "h",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "hoed"
+},
+{
+"w": "ijs",
+"g": [
+"ij",
+"s"
+],
+"syl": [
+"ijs"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "ijs",
+"first": "ij",
+"last": "s",
+"pos": "noun",
+"pic": "ijs",
+"alt": [
+"ijsje"
+]
+},
+{
+"w": "ijsbeer",
+"g": [
+"ij",
+"s",
+"b",
+"ee",
+"r"
+],
+"syl": [
+"ijs",
+"beer"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 3,
+"rhyme": "ijsbeer",
+"first": "ij",
+"last": "r",
+"pos": "noun",
+"pic": "ijsbeer",
+"alt": [
+"beer"
+]
+},
+{
+"w": "kijken",
+"g": [
+"k",
+"ij",
+"k",
+"e",
+"n"
+],
+"syl": [
+"kij",
+"ken"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 3,
+"rhyme": "ijken",
+"first": "k",
+"last": "n",
+"pos": "verb",
+"pic": "kijken",
+"alt": [
+"ogen"
+]
+},
+{
+"w": "kijker",
+"g": [
+"k",
+"ij",
+"k",
+"e",
+"r"
+],
+"syl": [
+"kij",
+"ker"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 3,
+"rhyme": "ijker",
+"first": "k",
+"last": "r",
+"pos": "noun",
+"pic": "kijker"
+},
+{
+"w": "kind",
+"g": [
+"k",
+"i",
+"n",
+"d"
+],
+"syl": [
+"kind"
+],
+"art": "het",
+"theme": [
+"mensen"
+],
+"group": 3,
+"rhyme": "int",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "kind"
+},
+{
+"w": "koe",
+"g": [
+"k",
+"oe"
+],
+"syl": [
+"koe"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 3,
+"rhyme": "oe",
+"first": "k",
+"last": "oe",
+"pos": "noun",
+"pic": "koe"
+},
+{
+"w": "koek",
+"g": [
+"k",
+"oe",
+"k"
+],
+"syl": [
+"koek"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "oek",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "koek",
+"alt": [
+"koekje"
+]
+},
+{
+"w": "moe",
+"g": [
+"m",
+"oe"
+],
+"syl": [
+"moe"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 3,
+"rhyme": "oe",
+"first": "m",
+"last": "oe",
+"pos": "adj",
+"pic": "moe",
+"alt": [
+"slaperig"
+]
+},
+{
+"w": "paard",
+"g": [
+"p",
+"aa",
+"r",
+"d"
+],
+"syl": [
+"paard"
+],
+"art": "het",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 3,
+"rhyme": "aart",
+"first": "p",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "paard",
+"alt": [
+"pony"
+]
+},
+{
+"w": "poes",
+"g": [
+"p",
+"oe",
+"s"
+],
+"syl": [
+"poes"
+],
+"art": "de",
+"theme": [
+"huisdieren",
+"dieren"
+],
+"group": 3,
+"rhyme": "oes",
+"first": "p",
+"last": "s",
+"pos": "noun",
+"pic": "poes",
+"alt": [
+"kat"
+]
+},
+{
+"w": "poetsen",
+"g": [
+"p",
+"oe",
+"t",
+"s",
+"e",
+"n"
+],
+"syl": [
+"poet",
+"sen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 3,
+"rhyme": "oetsen",
+"first": "p",
+"last": "n",
+"pos": "verb",
+"pic": "poetsen",
+"alt": [
+"tandenborstel"
+]
+},
+{
+"w": "rijst",
+"g": [
+"r",
+"ij",
+"s",
+"t"
+],
+"syl": [
+"rijst"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "ijst",
+"first": "r",
+"last": "t",
+"pos": "noun",
+"pic": "rijst"
+},
+{
+"w": "rood",
+"g": [
+"r",
+"oo",
+"d"
+],
+"syl": [
+"rood"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 3,
+"rhyme": "oot",
+"first": "r",
+"last": "t",
+"irr": true,
+"pos": "colour",
+"pic": "rood"
+},
+{
+"w": "shirt",
+"g": [
+"s",
+"h",
+"i",
+"r",
+"t"
+],
+"syl": [
+"shirt"
+],
+"art": "het",
+"theme": [
+"kleding"
+],
+"group": 3,
+"rhyme": "irt",
+"first": "s",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "shirt"
+},
+{
+"w": "snoep",
+"g": [
+"s",
+"n",
+"oe",
+"p"
+],
+"syl": [
+"snoep"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "oep",
+"first": "s",
+"last": "p",
+"pos": "noun",
+"pic": "snoep",
+"alt": [
+"snoepje"
+]
+},
+{
+"w": "soep",
+"g": [
+"s",
+"oe",
+"p"
+],
+"syl": [
+"soep"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 3,
+"rhyme": "oep",
+"first": "s",
+"last": "p",
+"pos": "noun",
+"pic": "soep"
+},
+{
+"w": "stoer",
+"g": [
+"s",
+"t",
+"oe",
+"r"
+],
+"syl": [
+"stoer"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 3,
+"rhyme": "oer",
+"first": "s",
+"last": "r",
+"pos": "adj",
+"pic": "stoer",
+"alt": [
+"cool"
+]
+},
+{
+"w": "thee",
+"g": [
+"t",
+"h",
+"ee"
+],
+"syl": [
+"thee"
+],
+"art": "de",
+"theme": [
+"drinken"
+],
+"group": 3,
+"rhyme": "ee",
+"first": "t",
+"last": "ee",
+"irr": true,
+"pos": "noun",
+"pic": "thee"
+},
+{
+"w": "verbaasd",
+"g": [
+"v",
+"e",
+"r",
+"b",
+"aa",
+"s",
+"d"
+],
+"syl": [
+"ver",
+"baasd"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 3,
+"rhyme": "aast",
+"first": "v",
+"last": "t",
+"irr": true,
+"pos": "adj",
+"pic": "verbaasd",
+"alt": [
+"verrast"
+]
+},
+{
+"w": "voet",
+"g": [
+"v",
+"oe",
+"t"
+],
+"syl": [
+"voet"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 3,
+"rhyme": "oet",
+"first": "v",
+"last": "t",
+"pos": "noun",
+"pic": "voet"
+},
+{
+"w": "zee",
+"g": [
+"z",
+"ee"
+],
+"syl": [
+"zee"
+],
+"art": "de",
+"theme": [
+"natuur",
+"zee"
+],
+"group": 3,
+"rhyme": "ee",
+"first": "z",
+"last": "ee",
+"pos": "noun",
+"pic": "zee",
+"alt": [
+"water"
+]
+},
+{
+"w": "zeemeermin",
+"g": [
+"z",
+"ee",
+"m",
+"ee",
+"r",
+"m",
+"i",
+"n"
+],
+"syl": [
+"zee",
+"meer",
+"min"
+],
+"art": "de",
+"theme": [
+"sprookjes"
+],
+"group": 3,
+"rhyme": "eemeermin",
+"first": "z",
+"last": "n",
+"pos": "noun",
+"pic": "zeemeermin"
+},
+{
+"w": "zeep",
+"g": [
+"z",
+"ee",
+"p"
+],
+"syl": [
+"zeep"
+],
+"art": "de",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 3,
+"rhyme": "eep",
+"first": "z",
+"last": "p",
+"pos": "noun",
+"pic": "zeep"
+},
+{
+"w": "zes",
+"g": [
+"z",
+"e",
+"s"
+],
+"syl": [
+"zes"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 3,
+"rhyme": "es",
+"first": "z",
+"last": "s",
+"pos": "num",
+"pic": "zes"
+},
+{
+"w": "zeven",
+"g": [
+"z",
+"e",
+"v",
+"e",
+"n"
+],
+"syl": [
+"ze",
+"ven"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 3,
+"rhyme": "even",
+"first": "z",
+"last": "n",
+"irr": true,
+"pos": "num",
+"pic": "zeven"
+},
+{
+"w": "zoeken",
+"g": [
+"z",
+"oe",
+"k",
+"e",
+"n"
+],
+"syl": [
+"zoe",
+"ken"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 3,
+"rhyme": "oeken",
+"first": "z",
+"last": "n",
+"pos": "verb",
+"pic": "zoeken",
+"alt": [
+"loep"
+]
+},
+{
+"w": "ananas",
+"g": [
+"a",
+"n",
+"a",
+"n",
+"a",
+"s"
+],
+"syl": [
+"a",
+"na",
+"nas"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 4,
+"rhyme": "ananas",
+"first": "a",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "ananas"
+},
+{
+"w": "anker",
+"g": [
+"a",
+"n",
+"k",
+"e",
+"r"
+],
+"syl": [
+"an",
+"ker"
+],
+"art": "het",
+"theme": [
+"voertuigen",
+"zee"
+],
+"group": 4,
+"rhyme": "anker",
+"first": "a",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "anker"
+},
+{
+"w": "arm",
+"g": [
+"a",
+"r",
+"m"
+],
+"syl": [
+"arm"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "arm",
+"first": "a",
+"last": "m",
+"pos": "noun",
+"pic": "arm",
+"alt": [
+"spier"
+]
+},
+{
+"w": "avond",
+"g": [
+"a",
+"v",
+"o",
+"n",
+"d"
+],
+"syl": [
+"a",
+"vond"
+],
+"art": "de",
+"theme": [
+"tijd"
+],
+"group": 4,
+"rhyme": "avont",
+"first": "a",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "avond"
+},
+{
+"w": "bad",
+"g": [
+"b",
+"a",
+"d"
+],
+"syl": [
+"bad"
+],
+"art": "het",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 4,
+"rhyme": "at",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "bad"
+},
+{
+"w": "badpak",
+"g": [
+"b",
+"a",
+"d",
+"p",
+"a",
+"k"
+],
+"syl": [
+"bad",
+"pak"
+],
+"art": "het",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "adpak",
+"first": "b",
+"last": "k",
+"irr": true,
+"pos": "noun",
+"pic": "badpak"
+},
+{
+"w": "baksteen",
+"g": [
+"b",
+"a",
+"k",
+"s",
+"t",
+"ee",
+"n"
+],
+"syl": [
+"bak",
+"steen"
+],
+"art": "de",
+"theme": [
+"natuur",
+"gereedschap"
+],
+"group": 4,
+"rhyme": "aksteen",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "baksteen",
+"alt": [
+"steen"
+]
+},
+{
+"w": "banaan",
+"g": [
+"b",
+"a",
+"n",
+"aa",
+"n"
+],
+"syl": [
+"ba",
+"naan"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 4,
+"rhyme": "aan",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "banaan"
+},
+{
+"w": "batterij",
+"g": [
+"b",
+"a",
+"t",
+"t",
+"e",
+"r",
+"ij"
+],
+"syl": [
+"bat",
+"te",
+"rij"
+],
+"art": "de",
+"theme": [
+"huis",
+"gereedschap"
+],
+"group": 4,
+"rhyme": "ij",
+"first": "b",
+"last": "ij",
+"pos": "noun",
+"pic": "batterij"
+},
+{
+"w": "benzinepomp",
+"g": [
+"b",
+"e",
+"n",
+"z",
+"i",
+"n",
+"e",
+"p",
+"o",
+"m",
+"p"
+],
+"syl": [
+"ben",
+"zi",
+"ne",
+"pomp"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "enzinepomp",
+"first": "b",
+"last": "p",
+"irr": true,
+"pos": "noun",
+"pic": "benzinepomp",
+"alt": [
+"tankstation"
+]
+},
+{
+"w": "bizon",
+"g": [
+"b",
+"i",
+"z",
+"o",
+"n"
+],
+"syl": [
+"bi",
+"zon"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "izon",
+"first": "b",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "bizon",
+"alt": [
+"buffel"
+]
+},
+{
+"w": "bon",
+"g": [
+"b",
+"o",
+"n"
+],
+"syl": [
+"bon"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "on",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "bon"
+},
+{
+"w": "bord",
+"g": [
+"b",
+"o",
+"r",
+"d"
+],
+"syl": [
+"bord"
+],
+"art": "het",
+"theme": [
+"huis",
+"eten"
+],
+"group": 4,
+"rhyme": "ort",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "bord"
+},
+{
+"w": "bos",
+"g": [
+"b",
+"o",
+"s"
+],
+"syl": [
+"bos"
+],
+"art": "het",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 4,
+"rhyme": "os",
+"first": "b",
+"last": "s",
+"pos": "noun",
+"pic": "bos"
+},
+{
+"w": "bosbes",
+"g": [
+"b",
+"o",
+"s",
+"b",
+"e",
+"s"
+],
+"syl": [
+"bos",
+"bes"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 4,
+"rhyme": "osbes",
+"first": "b",
+"last": "s",
+"pos": "noun",
+"pic": "bosbes",
+"alt": [
+"bes"
+]
+},
+{
+"w": "bot",
+"g": [
+"b",
+"o",
+"t"
+],
+"syl": [
+"bot"
+],
+"art": "het",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "ot",
+"first": "b",
+"last": "t",
+"pos": "noun",
+"pic": "bot"
+},
+{
+"w": "boter",
+"g": [
+"b",
+"o",
+"t",
+"e",
+"r"
+],
+"syl": [
+"bo",
+"ter"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "oter",
+"first": "b",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "boter"
+},
+{
+"w": "boterham",
+"g": [
+"b",
+"o",
+"t",
+"e",
+"r",
+"h",
+"a",
+"m"
+],
+"syl": [
+"bo",
+"ter",
+"ham"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "oterham",
+"first": "b",
+"last": "m",
+"irr": true,
+"pos": "noun",
+"pic": "boterham",
+"alt": [
+"broodje"
+]
+},
+{
+"w": "boven",
+"g": [
+"b",
+"o",
+"v",
+"e",
+"n"
+],
+"syl": [
+"bo",
+"ven"
+],
+"art": null,
+"theme": [
+"richtingen"
+],
+"group": 4,
+"rhyme": "oven",
+"first": "b",
+"last": "n",
+"irr": true,
+"pos": "other",
+"pic": "boven"
+},
+{
+"w": "brandweerman",
+"g": [
+"b",
+"r",
+"a",
+"n",
+"d",
+"w",
+"ee",
+"r",
+"m",
+"a",
+"n"
+],
+"syl": [
+"brand",
+"weer",
+"man"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 4,
+"rhyme": "andweerman",
+"first": "b",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "brandweerman"
+},
+{
+"w": "brommer",
+"g": [
+"b",
+"r",
+"o",
+"m",
+"m",
+"e",
+"r"
+],
+"syl": [
+"brom",
+"mer"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "ommer",
+"first": "b",
+"last": "r",
+"pos": "noun",
+"pic": "brommer",
+"alt": [
+"scooter"
+]
+},
+{
+"w": "brons",
+"g": [
+"b",
+"r",
+"o",
+"n",
+"s"
+],
+"syl": [
+"brons"
+],
+"art": "het",
+"theme": [
+"sport",
+"kleuren"
+],
+"group": 4,
+"rhyme": "ons",
+"first": "b",
+"last": "s",
+"pos": "noun",
+"pic": "brons",
+"alt": [
+"medaille"
+]
+},
+{
+"w": "bus",
+"g": [
+"b",
+"u",
+"s"
+],
+"syl": [
+"bus"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "us",
+"first": "b",
+"last": "s",
+"pos": "noun",
+"pic": "bus"
+},
+{
+"w": "dak",
+"g": [
+"d",
+"a",
+"k"
+],
+"syl": [
+"dak"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "ak",
+"first": "d",
+"last": "k",
+"pos": "noun",
+"pic": "dak"
+},
+{
+"w": "dansen",
+"g": [
+"d",
+"a",
+"n",
+"s",
+"e",
+"n"
+],
+"syl": [
+"dan",
+"sen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 4,
+"rhyme": "ansen",
+"first": "d",
+"last": "n",
+"pos": "verb",
+"pic": "dansen"
+},
+{
+"w": "das",
+"g": [
+"d",
+"a",
+"s"
+],
+"syl": [
+"das"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "as",
+"first": "d",
+"last": "s",
+"pos": "noun",
+"pic": "das"
+},
+{
+"w": "diamant",
+"g": [
+"d",
+"i",
+"a",
+"m",
+"a",
+"n",
+"t"
+],
+"syl": [
+"di",
+"a",
+"mant"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "d",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "diamant",
+"alt": [
+"juweel"
+]
+},
+{
+"w": "dodo",
+"g": [
+"d",
+"o",
+"d",
+"o"
+],
+"syl": [
+"do",
+"do"
+],
+"art": "de",
+"theme": [
+"dieren",
+"vogels"
+],
+"group": 4,
+"rhyme": "odo",
+"first": "d",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "dodo"
+},
+{
+"w": "dokter",
+"g": [
+"d",
+"o",
+"k",
+"t",
+"e",
+"r"
+],
+"syl": [
+"dok",
+"ter"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 4,
+"rhyme": "okter",
+"first": "d",
+"last": "r",
+"pos": "noun",
+"pic": "dokter",
+"alt": []
+},
+{
+"w": "doktersjas",
+"g": [
+"d",
+"o",
+"k",
+"t",
+"e",
+"r",
+"s",
+"j",
+"a",
+"s"
+],
+"syl": [
+"dok",
+"ters",
+"jas"
+],
+"art": "de",
+"theme": [
+"beroepen",
+"kleding"
+],
+"group": 4,
+"rhyme": "oktersjas",
+"first": "d",
+"last": "s",
+"pos": "noun",
+"pic": "doktersjas",
+"alt": [
+"jas"
+]
+},
+{
+"w": "donut",
+"g": [
+"d",
+"o",
+"n",
+"u",
+"t"
+],
+"syl": [
+"do",
+"nut"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "onut",
+"first": "d",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "donut"
+},
+{
+"w": "dorp",
+"g": [
+"d",
+"o",
+"r",
+"p"
+],
+"syl": [
+"dorp"
+],
+"art": "het",
+"theme": [
+"plaatsen"
+],
+"group": 4,
+"rhyme": "orp",
+"first": "d",
+"last": "p",
+"pos": "noun",
+"pic": "dorp",
+"alt": [
+"huizen"
+]
+},
+{
+"w": "dromedaris",
+"g": [
+"d",
+"r",
+"o",
+"m",
+"e",
+"d",
+"a",
+"r",
+"i",
+"s"
+],
+"syl": [
+"dro",
+"me",
+"da",
+"ris"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "aris",
+"first": "d",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "dromedaris",
+"alt": [
+"kameel"
+]
+},
+{
+"w": "hamer",
+"g": [
+"h",
+"a",
+"m",
+"e",
+"r"
+],
+"syl": [
+"ha",
+"mer"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 4,
+"rhyme": "amer",
+"first": "h",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "hamer"
+},
+{
+"w": "hamster",
+"g": [
+"h",
+"a",
+"m",
+"s",
+"t",
+"e",
+"r"
+],
+"syl": [
+"ham",
+"ster"
+],
+"art": "de",
+"theme": [
+"huisdieren",
+"dieren"
+],
+"group": 4,
+"rhyme": "amster",
+"first": "h",
+"last": "r",
+"pos": "noun",
+"pic": "hamster"
+},
+{
+"w": "hand",
+"g": [
+"h",
+"a",
+"n",
+"d"
+],
+"syl": [
+"hand"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "h",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "hand"
+},
+{
+"w": "hard",
+"g": [
+"h",
+"a",
+"r",
+"d"
+],
+"syl": [
+"hard"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "art",
+"first": "h",
+"last": "t",
+"irr": true,
+"pos": "other",
+"pic": "hard",
+"alt": [
+"luid",
+"hart"
+]
+},
+{
+"w": "hart",
+"g": [
+"h",
+"a",
+"r",
+"t"
+],
+"syl": [
+"hart"
+],
+"art": "het",
+"theme": [
+"lichaam",
+"vormen"
+],
+"group": 4,
+"rhyme": "art",
+"first": "h",
+"last": "t",
+"pos": "noun",
+"pic": "hart",
+"alt": [
+"hard"
+]
+},
+{
+"w": "hesje",
+"g": [
+"h",
+"e",
+"s",
+"j",
+"e"
+],
+"syl": [
+"he",
+"sje"
+],
+"art": "het",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "esje",
+"first": "h",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "hesje",
+"alt": [
+"jas"
+]
+},
+{
+"w": "hond",
+"g": [
+"h",
+"o",
+"n",
+"d"
+],
+"syl": [
+"hond"
+],
+"art": "de",
+"theme": [
+"huisdieren",
+"dieren"
+],
+"group": 4,
+"rhyme": "ont",
+"first": "h",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "hond",
+"alt": [
+"pup"
+]
+},
+{
+"w": "hut",
+"g": [
+"h",
+"u",
+"t"
+],
+"syl": [
+"hut"
+],
+"art": "de",
+"theme": [
+"plaatsen",
+"natuur"
+],
+"group": 4,
+"rhyme": "ut",
+"first": "h",
+"last": "t",
+"pos": "noun",
+"pic": "hut"
+},
+{
+"w": "ja",
+"g": [
+"j",
+"a"
+],
+"syl": [
+"ja"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "a",
+"first": "j",
+"last": "a",
+"irr": true,
+"pos": "other",
+"pic": "ja"
+},
+{
+"w": "jammer",
+"g": [
+"j",
+"a",
+"m",
+"m",
+"e",
+"r"
+],
+"syl": [
+"jam",
+"mer"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 4,
+"rhyme": "ammer",
+"first": "j",
+"last": "r",
+"pos": "adj",
+"pic": "jammer",
+"alt": [
+"teleurgesteld"
+]
+},
+{
+"w": "jampot",
+"g": [
+"j",
+"a",
+"m",
+"p",
+"o",
+"t"
+],
+"syl": [
+"jam",
+"pot"
+],
+"art": "de",
+"theme": [
+"huis",
+"eten"
+],
+"group": 4,
+"rhyme": "ampot",
+"first": "j",
+"last": "t",
+"pos": "noun",
+"pic": "jampot",
+"alt": [
+"pot"
+]
+},
+{
+"w": "jas",
+"g": [
+"j",
+"a",
+"s"
+],
+"syl": [
+"jas"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "as",
+"first": "j",
+"last": "s",
+"pos": "noun",
+"pic": "jas"
+},
+{
+"w": "jojo",
+"g": [
+"j",
+"o",
+"j",
+"o"
+],
+"syl": [
+"jo",
+"jo"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 4,
+"rhyme": "ojo",
+"first": "j",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "jojo"
+},
+{
+"w": "jurk",
+"g": [
+"j",
+"u",
+"r",
+"k"
+],
+"syl": [
+"jurk"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "urk",
+"first": "j",
+"last": "k",
+"pos": "noun",
+"pic": "jurk"
+},
+{
+"w": "kaartje",
+"g": [
+"k",
+"aa",
+"r",
+"t",
+"j",
+"e"
+],
+"syl": [
+"kaart",
+"je"
+],
+"art": "het",
+"theme": [
+"feest"
+],
+"group": 4,
+"rhyme": "aartje",
+"first": "k",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "kaartje"
+},
+{
+"w": "kam",
+"g": [
+"k",
+"a",
+"m"
+],
+"syl": [
+"kam"
+],
+"art": "de",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 4,
+"rhyme": "am",
+"first": "k",
+"last": "m",
+"pos": "noun",
+"pic": "kam",
+"alt": [
+"borstel"
+]
+},
+{
+"w": "kano",
+"g": [
+"k",
+"a",
+"n",
+"o"
+],
+"syl": [
+"ka",
+"no"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"zee"
+],
+"group": 4,
+"rhyme": "ano",
+"first": "k",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "kano",
+"alt": [
+"boot"
+]
+},
+{
+"w": "kar",
+"g": [
+"k",
+"a",
+"r"
+],
+"syl": [
+"kar"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "ar",
+"first": "k",
+"last": "r",
+"pos": "noun",
+"pic": "kar",
+"alt": [
+"winkelwagen"
+]
+},
+{
+"w": "kast",
+"g": [
+"k",
+"a",
+"s",
+"t"
+],
+"syl": [
+"kast"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "ast",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kast"
+},
+{
+"w": "kastanje",
+"g": [
+"k",
+"a",
+"s",
+"t",
+"a",
+"n",
+"j",
+"e"
+],
+"syl": [
+"ka",
+"stan",
+"je"
+],
+"art": "de",
+"theme": [
+"natuur",
+"eten"
+],
+"group": 4,
+"rhyme": "astanje",
+"first": "k",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "kastanje"
+},
+{
+"w": "kat",
+"g": [
+"k",
+"a",
+"t"
+],
+"syl": [
+"kat"
+],
+"art": "de",
+"theme": [
+"huisdieren",
+"dieren"
+],
+"group": 4,
+"rhyme": "at",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kat",
+"alt": [
+"poes"
+]
+},
+{
+"w": "kerstman",
+"g": [
+"k",
+"e",
+"r",
+"s",
+"t",
+"m",
+"a",
+"n"
+],
+"syl": [
+"kerst",
+"man"
+],
+"art": "de",
+"theme": [
+"mensen",
+"feest"
+],
+"group": 4,
+"rhyme": "erstman",
+"first": "k",
+"last": "n",
+"pos": "noun",
+"pic": "kerstman",
+"alt": [
+"sinterklaas"
+]
+},
+{
+"w": "kiwi",
+"g": [
+"k",
+"i",
+"w",
+"i"
+],
+"syl": [
+"ki",
+"wi"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 4,
+"rhyme": "iwi",
+"first": "k",
+"last": "i",
+"irr": true,
+"pos": "noun",
+"pic": "kiwi"
+},
+{
+"w": "koekje",
+"g": [
+"k",
+"oe",
+"k",
+"j",
+"e"
+],
+"syl": [
+"koek",
+"je"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "oekje",
+"first": "k",
+"last": "e",
+"pos": "noun",
+"pic": "koekje",
+"alt": [
+"koek"
+]
+},
+{
+"w": "kok",
+"g": [
+"k",
+"o",
+"k"
+],
+"syl": [
+"kok"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 4,
+"rhyme": "ok",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "kok"
+},
+{
+"w": "kokosnoot",
+"g": [
+"k",
+"o",
+"k",
+"o",
+"s",
+"n",
+"oo",
+"t"
+],
+"syl": [
+"ko",
+"kos",
+"noot"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 4,
+"rhyme": "oot",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "kokosnoot"
+},
+{
+"w": "komeet",
+"g": [
+"k",
+"o",
+"m",
+"ee",
+"t"
+],
+"syl": [
+"ko",
+"meet"
+],
+"art": "de",
+"theme": [
+"ruimte"
+],
+"group": 4,
+"rhyme": "eet",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "komeet"
+},
+{
+"w": "komkommer",
+"g": [
+"k",
+"o",
+"m",
+"k",
+"o",
+"m",
+"m",
+"e",
+"r"
+],
+"syl": [
+"kom",
+"kom",
+"mer"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 4,
+"rhyme": "omkommer",
+"first": "k",
+"last": "r",
+"pos": "noun",
+"pic": "komkommer"
+},
+{
+"w": "kompas",
+"g": [
+"k",
+"o",
+"m",
+"p",
+"a",
+"s"
+],
+"syl": [
+"kom",
+"pas"
+],
+"art": "het",
+"theme": [
+"gereedschap"
+],
+"group": 4,
+"rhyme": "ompas",
+"first": "k",
+"last": "s",
+"pos": "noun",
+"pic": "kompas"
+},
+{
+"w": "konijn",
+"g": [
+"k",
+"o",
+"n",
+"ij",
+"n"
+],
+"syl": [
+"ko",
+"nijn"
+],
+"art": "het",
+"theme": [
+"huisdieren",
+"dieren"
+],
+"group": 4,
+"rhyme": "onijn",
+"first": "k",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "konijn",
+"alt": [
+"haas"
+]
+},
+{
+"w": "kop",
+"g": [
+"k",
+"o",
+"p"
+],
+"syl": [
+"kop"
+],
+"art": "de",
+"theme": [
+"huis",
+"drinken"
+],
+"group": 4,
+"rhyme": "op",
+"first": "k",
+"last": "p",
+"pos": "noun",
+"pic": "kop",
+"alt": [
+"kopje"
+]
+},
+{
+"w": "krab",
+"g": [
+"k",
+"r",
+"a",
+"b"
+],
+"syl": [
+"krab"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 4,
+"rhyme": "ap",
+"first": "k",
+"last": "p",
+"irr": true,
+"pos": "noun",
+"pic": "krab"
+},
+{
+"w": "krant",
+"g": [
+"k",
+"r",
+"a",
+"n",
+"t"
+],
+"syl": [
+"krant"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "krant"
+},
+{
+"w": "krijtje",
+"g": [
+"k",
+"r",
+"ij",
+"t",
+"j",
+"e"
+],
+"syl": [
+"krijt",
+"je"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 4,
+"rhyme": "ijtje",
+"first": "k",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "krijtje",
+"alt": [
+"krijt"
+]
+},
+{
+"w": "kruk",
+"g": [
+"k",
+"r",
+"u",
+"k"
+],
+"syl": [
+"kruk"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "uk",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "kruk"
+},
+{
+"w": "kussen",
+"g": [
+"k",
+"u",
+"s",
+"s",
+"e",
+"n"
+],
+"syl": [
+"kus",
+"sen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 4,
+"rhyme": "ussen",
+"first": "k",
+"last": "n",
+"pos": "verb",
+"pic": "kussen"
+},
+{
+"w": "kwast",
+"g": [
+"k",
+"w",
+"a",
+"s",
+"t"
+],
+"syl": [
+"kwast"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 4,
+"rhyme": "ast",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kwast",
+"alt": [
+"verfkwast"
+]
+},
+{
+"w": "mama",
+"g": [
+"m",
+"a",
+"m",
+"a"
+],
+"syl": [
+"ma",
+"ma"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 4,
+"rhyme": "ama",
+"first": "m",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "mama",
+"alt": [
+"vrouw"
+]
+},
+{
+"w": "mammoet",
+"g": [
+"m",
+"a",
+"m",
+"m",
+"oe",
+"t"
+],
+"syl": [
+"mam",
+"moet"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "ammoet",
+"first": "m",
+"last": "t",
+"pos": "noun",
+"pic": "mammoet"
+},
+{
+"w": "man",
+"g": [
+"m",
+"a",
+"n"
+],
+"syl": [
+"man"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 4,
+"rhyme": "an",
+"first": "m",
+"last": "n",
+"pos": "noun",
+"pic": "man",
+"alt": [
+"meneer"
+]
+},
+{
+"w": "mand",
+"g": [
+"m",
+"a",
+"n",
+"d"
+],
+"syl": [
+"mand"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "m",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "mand"
+},
+{
+"w": "map",
+"g": [
+"m",
+"a",
+"p"
+],
+"syl": [
+"map"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 4,
+"rhyme": "ap",
+"first": "m",
+"last": "p",
+"pos": "noun",
+"pic": "map"
+},
+{
+"w": "mat",
+"g": [
+"m",
+"a",
+"t"
+],
+"syl": [
+"mat"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "at",
+"first": "m",
+"last": "t",
+"pos": "noun",
+"pic": "mat",
+"alt": [
+"deurmat"
+]
+},
+{
+"w": "metro",
+"g": [
+"m",
+"e",
+"t",
+"r",
+"o"
+],
+"syl": [
+"me",
+"tro"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "etro",
+"first": "m",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "metro"
+},
+{
+"w": "mok",
+"g": [
+"m",
+"o",
+"k"
+],
+"syl": [
+"mok"
+],
+"art": "de",
+"theme": [
+"huis",
+"drinken"
+],
+"group": 4,
+"rhyme": "ok",
+"first": "m",
+"last": "k",
+"pos": "noun",
+"pic": "mok"
+},
+{
+"w": "mond",
+"g": [
+"m",
+"o",
+"n",
+"d"
+],
+"syl": [
+"mond"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "ont",
+"first": "m",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "mond"
+},
+{
+"w": "motor",
+"g": [
+"m",
+"o",
+"t",
+"o",
+"r"
+],
+"syl": [
+"mo",
+"tor"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "otor",
+"first": "m",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "motor"
+},
+{
+"w": "munt",
+"g": [
+"m",
+"u",
+"n",
+"t"
+],
+"syl": [
+"munt"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "unt",
+"first": "m",
+"last": "t",
+"pos": "noun",
+"pic": "munt",
+"alt": [
+"geld"
+]
+},
+{
+"w": "muts",
+"g": [
+"m",
+"u",
+"t",
+"s"
+],
+"syl": [
+"muts"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "uts",
+"first": "m",
+"last": "s",
+"pos": "noun",
+"pic": "muts",
+"alt": [
+"pet"
+]
+},
+{
+"w": "nat",
+"g": [
+"n",
+"a",
+"t"
+],
+"syl": [
+"nat"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "at",
+"first": "n",
+"last": "t",
+"pos": "other",
+"pic": "nat",
+"alt": [
+"druppel"
+]
+},
+{
+"w": "oma",
+"g": [
+"o",
+"m",
+"a"
+],
+"syl": [
+"o",
+"ma"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 4,
+"rhyme": "oma",
+"first": "o",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "oma",
+"alt": [
+"grootmoeder"
+]
+},
+{
+"w": "onder",
+"g": [
+"o",
+"n",
+"d",
+"e",
+"r"
+],
+"syl": [
+"on",
+"der"
+],
+"art": null,
+"theme": [
+"richtingen"
+],
+"group": 4,
+"rhyme": "onder",
+"first": "o",
+"last": "r",
+"pos": "other",
+"pic": "onder"
+},
+{
+"w": "opa",
+"g": [
+"o",
+"p",
+"a"
+],
+"syl": [
+"o",
+"pa"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 4,
+"rhyme": "opa",
+"first": "o",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "opa",
+"alt": [
+"grootvader"
+]
+},
+{
+"w": "open",
+"g": [
+"o",
+"p",
+"e",
+"n"
+],
+"syl": [
+"o",
+"pen"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "open",
+"first": "o",
+"last": "n",
+"irr": true,
+"pos": "other",
+"pic": "open",
+"alt": [
+"los"
+]
+},
+{
+"w": "oranje",
+"g": [
+"o",
+"r",
+"a",
+"n",
+"j",
+"e"
+],
+"syl": [
+"o",
+"ran",
+"je"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 4,
+"rhyme": "oranje",
+"first": "o",
+"last": "e",
+"irr": true,
+"pos": "colour",
+"pic": "oranje"
+},
+{
+"w": "os",
+"g": [
+"o",
+"s"
+],
+"syl": [
+"os"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 4,
+"rhyme": "os",
+"first": "o",
+"last": "s",
+"pos": "noun",
+"pic": "os",
+"alt": [
+"stier"
+]
+},
+{
+"w": "otter",
+"g": [
+"o",
+"t",
+"t",
+"e",
+"r"
+],
+"syl": [
+"ot",
+"ter"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "otter",
+"first": "o",
+"last": "r",
+"pos": "noun",
+"pic": "otter"
+},
+{
+"w": "pan",
+"g": [
+"p",
+"a",
+"n"
+],
+"syl": [
+"pan"
+],
+"art": "de",
+"theme": [
+"huis",
+"eten"
+],
+"group": 4,
+"rhyme": "an",
+"first": "p",
+"last": "n",
+"pos": "noun",
+"pic": "pan",
+"alt": [
+"koekenpan"
+]
+},
+{
+"w": "panda",
+"g": [
+"p",
+"a",
+"n",
+"d",
+"a"
+],
+"syl": [
+"pan",
+"da"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "anda",
+"first": "p",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "panda"
+},
+{
+"w": "pannenkoek",
+"g": [
+"p",
+"a",
+"n",
+"n",
+"e",
+"n",
+"k",
+"oe",
+"k"
+],
+"syl": [
+"pan",
+"nen",
+"koek"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "oek",
+"first": "p",
+"last": "k",
+"pos": "noun",
+"pic": "pannenkoek"
+},
+{
+"w": "papa",
+"g": [
+"p",
+"a",
+"p",
+"a"
+],
+"syl": [
+"pa",
+"pa"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 4,
+"rhyme": "apa",
+"first": "p",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "papa",
+"alt": [
+"man"
+]
+},
+{
+"w": "paprika",
+"g": [
+"p",
+"a",
+"p",
+"r",
+"i",
+"k",
+"a"
+],
+"syl": [
+"pa",
+"pri",
+"ka"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 4,
+"rhyme": "ika",
+"first": "p",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "paprika"
+},
+{
+"w": "pasta",
+"g": [
+"p",
+"a",
+"s",
+"t",
+"a"
+],
+"syl": [
+"pas",
+"ta"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "asta",
+"first": "p",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "pasta",
+"alt": [
+"spaghetti"
+]
+},
+{
+"w": "piano",
+"g": [
+"p",
+"i",
+"a",
+"n",
+"o"
+],
+"syl": [
+"pi",
+"a",
+"no"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 4,
+"rhyme": "iano",
+"first": "p",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "piano"
+},
+{
+"w": "pinda",
+"g": [
+"p",
+"i",
+"n",
+"d",
+"a"
+],
+"syl": [
+"pin",
+"da"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "inda",
+"first": "p",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "pinda",
+"alt": [
+"noot"
+]
+},
+{
+"w": "pinpas",
+"g": [
+"p",
+"i",
+"n",
+"p",
+"a",
+"s"
+],
+"syl": [
+"pin",
+"pas"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "inpas",
+"first": "p",
+"last": "s",
+"pos": "noun",
+"pic": "pinpas",
+"alt": [
+"creditcard"
+]
+},
+{
+"w": "pion",
+"g": [
+"p",
+"i",
+"o",
+"n"
+],
+"syl": [
+"pi",
+"on"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 4,
+"rhyme": "ion",
+"first": "p",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "pion"
+},
+{
+"w": "pizza",
+"g": [
+"p",
+"i",
+"z",
+"z",
+"a"
+],
+"syl": [
+"pi",
+"zza"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "izza",
+"first": "p",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "pizza"
+},
+{
+"w": "pompoen",
+"g": [
+"p",
+"o",
+"m",
+"p",
+"oe",
+"n"
+],
+"syl": [
+"pom",
+"poen"
+],
+"art": "de",
+"theme": [
+"feest",
+"groente"
+],
+"group": 4,
+"rhyme": "ompoen",
+"first": "p",
+"last": "n",
+"pos": "noun",
+"pic": "pompoen",
+"alt": []
+},
+{
+"w": "pop",
+"g": [
+"p",
+"o",
+"p"
+],
+"syl": [
+"pop"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 4,
+"rhyme": "op",
+"first": "p",
+"last": "p",
+"pos": "noun",
+"pic": "pop"
+},
+{
+"w": "post",
+"g": [
+"p",
+"o",
+"s",
+"t"
+],
+"syl": [
+"post"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "ost",
+"first": "p",
+"last": "t",
+"pos": "noun",
+"pic": "post",
+"alt": [
+"brievenbus"
+]
+},
+{
+"w": "pot",
+"g": [
+"p",
+"o",
+"t"
+],
+"syl": [
+"pot"
+],
+"art": "de",
+"theme": [
+"huis",
+"eten"
+],
+"group": 4,
+"rhyme": "ot",
+"first": "p",
+"last": "t",
+"pos": "noun",
+"pic": "pot",
+"alt": [
+"jampot"
+]
+},
+{
+"w": "punaise",
+"g": [
+"p",
+"u",
+"n",
+"a",
+"i",
+"s",
+"e"
+],
+"syl": [
+"pu",
+"nai",
+"se"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 4,
+"rhyme": "unaise",
+"first": "p",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "punaise"
+},
+{
+"w": "radio",
+"g": [
+"r",
+"a",
+"d",
+"i",
+"o"
+],
+"syl": [
+"ra",
+"di",
+"o"
+],
+"art": "de",
+"theme": [
+"huis",
+"muziek"
+],
+"group": 4,
+"rhyme": "adio",
+"first": "r",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "radio"
+},
+{
+"w": "raket",
+"g": [
+"r",
+"a",
+"k",
+"e",
+"t"
+],
+"syl": [
+"ra",
+"ket"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"ruimte"
+],
+"group": 4,
+"rhyme": "et",
+"first": "r",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "raket"
+},
+{
+"w": "ram",
+"g": [
+"r",
+"a",
+"m"
+],
+"syl": [
+"ram"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 4,
+"rhyme": "am",
+"first": "r",
+"last": "m",
+"pos": "noun",
+"pic": "ram",
+"alt": [
+"schaap"
+]
+},
+{
+"w": "rat",
+"g": [
+"r",
+"a",
+"t"
+],
+"syl": [
+"rat"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "at",
+"first": "r",
+"last": "t",
+"pos": "noun",
+"pic": "rat"
+},
+{
+"w": "robot",
+"g": [
+"r",
+"o",
+"b",
+"o",
+"t"
+],
+"syl": [
+"ro",
+"bot"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 4,
+"rhyme": "obot",
+"first": "r",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "robot"
+},
+{
+"w": "rok",
+"g": [
+"r",
+"o",
+"k"
+],
+"syl": [
+"rok"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "ok",
+"first": "r",
+"last": "k",
+"pos": "noun",
+"pic": "rok"
+},
+{
+"w": "roze",
+"g": [
+"r",
+"o",
+"z",
+"e"
+],
+"syl": [
+"ro",
+"ze"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 4,
+"rhyme": "oze",
+"first": "r",
+"last": "e",
+"irr": true,
+"pos": "colour",
+"pic": "roze"
+},
+{
+"w": "sneeuw",
+"g": [
+"s",
+"n",
+"ee",
+"u",
+"w"
+],
+"syl": [
+"sneeuw"
+],
+"art": "de",
+"theme": [
+"weer",
+"natuur"
+],
+"group": 4,
+"rhyme": "eeuw",
+"first": "s",
+"last": "w",
+"pos": "noun",
+"pic": "sneeuw"
+},
+{
+"w": "sneeuwpop",
+"g": [
+"s",
+"n",
+"ee",
+"u",
+"w",
+"p",
+"o",
+"p"
+],
+"syl": [
+"sneeuw",
+"pop"
+],
+"art": "de",
+"theme": [
+"weer",
+"feest"
+],
+"group": 4,
+"rhyme": "eeuwpop",
+"first": "s",
+"last": "p",
+"pos": "noun",
+"pic": "sneeuwpop",
+"alt": [
+"sneeuwman"
+]
+},
+{
+"w": "sok",
+"g": [
+"s",
+"o",
+"k"
+],
+"syl": [
+"sok"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "ok",
+"first": "s",
+"last": "k",
+"pos": "noun",
+"pic": "sok",
+"alt": [
+"sokken"
+]
+},
+{
+"w": "spinnenweb",
+"g": [
+"s",
+"p",
+"i",
+"n",
+"n",
+"e",
+"n",
+"w",
+"e",
+"b"
+],
+"syl": [
+"spin",
+"nen",
+"web"
+],
+"art": "het",
+"theme": [
+"insecten"
+],
+"group": 4,
+"rhyme": "ep",
+"first": "s",
+"last": "p",
+"irr": true,
+"pos": "noun",
+"pic": "spinnenweb"
+},
+{
+"w": "spons",
+"g": [
+"s",
+"p",
+"o",
+"n",
+"s"
+],
+"syl": [
+"spons"
+],
+"art": "de",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 4,
+"rhyme": "ons",
+"first": "s",
+"last": "s",
+"pos": "noun",
+"pic": "spons"
+},
+{
+"w": "stad",
+"g": [
+"s",
+"t",
+"a",
+"d"
+],
+"syl": [
+"stad"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 4,
+"rhyme": "at",
+"first": "s",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "stad"
+},
+{
+"w": "start",
+"g": [
+"s",
+"t",
+"a",
+"r",
+"t"
+],
+"syl": [
+"start"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "art",
+"first": "s",
+"last": "t",
+"pos": "other",
+"pic": "start"
+},
+{
+"w": "station",
+"g": [
+"s",
+"t",
+"a",
+"t",
+"i",
+"o",
+"n"
+],
+"syl": [
+"sta",
+"tion"
+],
+"art": "het",
+"theme": [
+"voertuigen",
+"plaatsen"
+],
+"group": 4,
+"rhyme": "ation",
+"first": "s",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "station"
+},
+{
+"w": "stokbrood",
+"g": [
+"s",
+"t",
+"o",
+"k",
+"b",
+"r",
+"oo",
+"d"
+],
+"syl": [
+"stok",
+"brood"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 4,
+"rhyme": "oot",
+"first": "s",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "stokbrood",
+"alt": [
+"brood"
+]
+},
+{
+"w": "stop",
+"g": [
+"s",
+"t",
+"o",
+"p"
+],
+"syl": [
+"stop"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "op",
+"first": "s",
+"last": "p",
+"pos": "other",
+"pic": "stop",
+"alt": [
+"stoppen"
+]
+},
+{
+"w": "strand",
+"g": [
+"s",
+"t",
+"r",
+"a",
+"n",
+"d"
+],
+"syl": [
+"strand"
+],
+"art": "het",
+"theme": [
+"natuur",
+"plaatsen"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "s",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "strand"
+},
+{
+"w": "stropdas",
+"g": [
+"s",
+"t",
+"r",
+"o",
+"p",
+"d",
+"a",
+"s"
+],
+"syl": [
+"strop",
+"das"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "as",
+"first": "s",
+"last": "s",
+"pos": "noun",
+"pic": "stropdas"
+},
+{
+"w": "tak",
+"g": [
+"t",
+"a",
+"k"
+],
+"syl": [
+"tak"
+],
+"art": "de",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 4,
+"rhyme": "ak",
+"first": "t",
+"last": "k",
+"pos": "noun",
+"pic": "tak"
+},
+{
+"w": "tand",
+"g": [
+"t",
+"a",
+"n",
+"d"
+],
+"syl": [
+"tand"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "t",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "tand"
+},
+{
+"w": "tas",
+"g": [
+"t",
+"a",
+"s"
+],
+"syl": [
+"tas"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 4,
+"rhyme": "as",
+"first": "t",
+"last": "s",
+"pos": "noun",
+"pic": "tas"
+},
+{
+"w": "theepot",
+"g": [
+"t",
+"h",
+"ee",
+"p",
+"o",
+"t"
+],
+"syl": [
+"thee",
+"pot"
+],
+"art": "de",
+"theme": [
+"huis",
+"drinken"
+],
+"group": 4,
+"rhyme": "eepot",
+"first": "t",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "theepot",
+"alt": [
+"kan"
+]
+},
+{
+"w": "thermometer",
+"g": [
+"t",
+"h",
+"e",
+"r",
+"m",
+"o",
+"m",
+"e",
+"t",
+"e",
+"r"
+],
+"syl": [
+"ther",
+"mo",
+"me",
+"ter"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "eter",
+"first": "t",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "thermometer"
+},
+{
+"w": "tomaat",
+"g": [
+"t",
+"o",
+"m",
+"aa",
+"t"
+],
+"syl": [
+"to",
+"maat"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 4,
+"rhyme": "aat",
+"first": "t",
+"last": "t",
+"pos": "noun",
+"pic": "tomaat"
+},
+{
+"w": "tovenaar",
+"g": [
+"t",
+"o",
+"v",
+"e",
+"n",
+"aa",
+"r"
+],
+"syl": [
+"to",
+"ve",
+"naar"
+],
+"art": "de",
+"theme": [
+"mensen",
+"sprookjes"
+],
+"group": 4,
+"rhyme": "aar",
+"first": "t",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "tovenaar",
+"alt": [
+"tovenares"
+]
+},
+{
+"w": "tram",
+"g": [
+"t",
+"r",
+"a",
+"m"
+],
+"syl": [
+"tram"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 4,
+"rhyme": "am",
+"first": "t",
+"last": "m",
+"pos": "noun",
+"pic": "tram"
+},
+{
+"w": "trompet",
+"g": [
+"t",
+"r",
+"o",
+"m",
+"p",
+"e",
+"t"
+],
+"syl": [
+"trom",
+"pet"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 4,
+"rhyme": "ompet",
+"first": "t",
+"last": "t",
+"pos": "noun",
+"pic": "trompet"
+},
+{
+"w": "twee",
+"g": [
+"t",
+"w",
+"ee"
+],
+"syl": [
+"twee"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 4,
+"rhyme": "ee",
+"first": "t",
+"last": "ee",
+"pos": "num",
+"pic": "twee"
+},
+{
+"w": "varken",
+"g": [
+"v",
+"a",
+"r",
+"k",
+"e",
+"n"
+],
+"syl": [
+"var",
+"ken"
+],
+"art": "het",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 4,
+"rhyme": "arken",
+"first": "v",
+"last": "n",
+"pos": "noun",
+"pic": "varken",
+"alt": [
+"zwijn"
+]
+},
+{
+"w": "vat",
+"g": [
+"v",
+"a",
+"t"
+],
+"syl": [
+"vat"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 4,
+"rhyme": "at",
+"first": "v",
+"last": "t",
+"pos": "noun",
+"pic": "vat",
+"alt": [
+"ton"
+]
+},
+{
+"w": "voetstappen",
+"g": [
+"v",
+"oe",
+"t",
+"s",
+"t",
+"a",
+"p",
+"p",
+"e",
+"n"
+],
+"syl": [
+"voet",
+"stap",
+"pen"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 4,
+"rhyme": "appen",
+"first": "v",
+"last": "n",
+"pos": "noun",
+"pic": "voetstappen",
+"alt": [
+"voetstap"
+]
+},
+{
+"w": "vork",
+"g": [
+"v",
+"o",
+"r",
+"k"
+],
+"syl": [
+"vork"
+],
+"art": "de",
+"theme": [
+"huis",
+"eten"
+],
+"group": 4,
+"rhyme": "ork",
+"first": "v",
+"last": "k",
+"pos": "noun",
+"pic": "vork"
+},
+{
+"w": "vos",
+"g": [
+"v",
+"o",
+"s"
+],
+"syl": [
+"vos"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "os",
+"first": "v",
+"last": "s",
+"pos": "noun",
+"pic": "vos"
+},
+{
+"w": "wasbeer",
+"g": [
+"w",
+"a",
+"s",
+"b",
+"ee",
+"r"
+],
+"syl": [
+"was",
+"beer"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "asbeer",
+"first": "w",
+"last": "r",
+"pos": "noun",
+"pic": "wasbeer"
+},
+{
+"w": "wekker",
+"g": [
+"w",
+"e",
+"k",
+"k",
+"e",
+"r"
+],
+"syl": [
+"wek",
+"ker"
+],
+"art": "de",
+"theme": [
+"huis",
+"tijd"
+],
+"group": 4,
+"rhyme": "ekker",
+"first": "w",
+"last": "r",
+"pos": "noun",
+"pic": "wekker"
+},
+{
+"w": "wijzen",
+"g": [
+"w",
+"ij",
+"z",
+"e",
+"n"
+],
+"syl": [
+"wij",
+"zen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 4,
+"rhyme": "ijzen",
+"first": "w",
+"last": "n",
+"pos": "verb",
+"pic": "wijzen"
+},
+{
+"w": "wind",
+"g": [
+"w",
+"i",
+"n",
+"d"
+],
+"syl": [
+"wind"
+],
+"art": "de",
+"theme": [
+"weer"
+],
+"group": 4,
+"rhyme": "int",
+"first": "w",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "wind"
+},
+{
+"w": "windhoos",
+"g": [
+"w",
+"i",
+"n",
+"d",
+"h",
+"oo",
+"s"
+],
+"syl": [
+"wind",
+"hoos"
+],
+"art": "de",
+"theme": [
+"weer"
+],
+"group": 4,
+"rhyme": "indhoos",
+"first": "w",
+"last": "s",
+"pos": "noun",
+"pic": "windhoos"
+},
+{
+"w": "winter",
+"g": [
+"w",
+"i",
+"n",
+"t",
+"e",
+"r"
+],
+"syl": [
+"win",
+"ter"
+],
+"art": "de",
+"theme": [
+"tijd",
+"weer"
+],
+"group": 4,
+"rhyme": "inter",
+"first": "w",
+"last": "r",
+"pos": "noun",
+"pic": "winter",
+"alt": [
+"sneeuwpop"
+]
+},
+{
+"w": "wit",
+"g": [
+"w",
+"i",
+"t"
+],
+"syl": [
+"wit"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 4,
+"rhyme": "it",
+"first": "w",
+"last": "t",
+"pos": "colour",
+"pic": "wit"
+},
+{
+"w": "woestijn",
+"g": [
+"w",
+"oe",
+"s",
+"t",
+"ij",
+"n"
+],
+"syl": [
+"woes",
+"tijn"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 4,
+"rhyme": "oestijn",
+"first": "w",
+"last": "n",
+"pos": "noun",
+"pic": "woestijn"
+},
+{
+"w": "worm",
+"g": [
+"w",
+"o",
+"r",
+"m"
+],
+"syl": [
+"worm"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 4,
+"rhyme": "orm",
+"first": "w",
+"last": "m",
+"pos": "noun",
+"pic": "worm"
+},
+{
+"w": "zand",
+"g": [
+"z",
+"a",
+"n",
+"d"
+],
+"syl": [
+"zand"
+],
+"art": "het",
+"theme": [
+"natuur"
+],
+"group": 4,
+"rhyme": "ant",
+"first": "z",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "zand"
+},
+{
+"w": "zebra",
+"g": [
+"z",
+"e",
+"b",
+"r",
+"a"
+],
+"syl": [
+"ze",
+"bra"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 4,
+"rhyme": "ebra",
+"first": "z",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "zebra"
+},
+{
+"w": "zeehond",
+"g": [
+"z",
+"ee",
+"h",
+"o",
+"n",
+"d"
+],
+"syl": [
+"zee",
+"hond"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 4,
+"rhyme": "eehont",
+"first": "z",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "zeehond",
+"alt": [
+"zeeleeuw"
+]
+},
+{
+"w": "zomer",
+"g": [
+"z",
+"o",
+"m",
+"e",
+"r"
+],
+"syl": [
+"zo",
+"mer"
+],
+"art": "de",
+"theme": [
+"tijd",
+"weer"
+],
+"group": 4,
+"rhyme": "omer",
+"first": "z",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "zomer",
+"alt": [
+"strand"
+]
+},
+{
+"w": "zon",
+"g": [
+"z",
+"o",
+"n"
+],
+"syl": [
+"zon"
+],
+"art": "de",
+"theme": [
+"weer",
+"natuur",
+"ruimte"
+],
+"group": 4,
+"rhyme": "on",
+"first": "z",
+"last": "n",
+"pos": "noun",
+"pic": "zon",
+"alt": [
+"dag"
+]
+},
+{
+"w": "zwaaien",
+"g": [
+"z",
+"w",
+"aa",
+"i",
+"e",
+"n"
+],
+"syl": [
+"zwaai",
+"en"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 4,
+"rhyme": "aaien",
+"first": "z",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "zwaaien",
+"alt": [
+"gedag"
+]
+},
+{
+"w": "zwaan",
+"g": [
+"z",
+"w",
+"aa",
+"n"
+],
+"syl": [
+"zwaan"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 4,
+"rhyme": "aan",
+"first": "z",
+"last": "n",
+"pos": "noun",
+"pic": "zwaan"
+},
+{
+"w": "zwak",
+"g": [
+"z",
+"w",
+"a",
+"k"
+],
+"syl": [
+"zwak"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 4,
+"rhyme": "ak",
+"first": "z",
+"last": "k",
+"pos": "other",
+"pic": "zwak",
+"alt": [
+"leeg"
+]
+},
+{
+"w": "zwart",
+"g": [
+"z",
+"w",
+"a",
+"r",
+"t"
+],
+"syl": [
+"zwart"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 4,
+"rhyme": "art",
+"first": "z",
+"last": "t",
+"pos": "colour",
+"pic": "zwart"
+},
+{
+"w": "zwemmen",
+"g": [
+"z",
+"w",
+"e",
+"m",
+"m",
+"e",
+"n"
+],
+"syl": [
+"zwem",
+"men"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 4,
+"rhyme": "emmen",
+"first": "z",
+"last": "n",
+"pos": "verb",
+"pic": "zwemmen"
+},
+{
+"w": "aardappel",
+"g": [
+"aa",
+"r",
+"d",
+"a",
+"p",
+"p",
+"e",
+"l"
+],
+"syl": [
+"aard",
+"ap",
+"pel"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 5,
+"rhyme": "aardappel",
+"first": "aa",
+"last": "l",
+"pos": "noun",
+"pic": "aardappel"
+},
+{
+"w": "adelaar",
+"g": [
+"a",
+"d",
+"e",
+"l",
+"aa",
+"r"
+],
+"syl": [
+"a",
+"de",
+"laar"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 5,
+"rhyme": "aar",
+"first": "a",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "adelaar",
+"alt": [
+"arend"
+]
+},
+{
+"w": "appel",
+"g": [
+"a",
+"p",
+"p",
+"e",
+"l"
+],
+"syl": [
+"ap",
+"pel"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 5,
+"rhyme": "appel",
+"first": "a",
+"last": "l",
+"pos": "noun",
+"pic": "appel"
+},
+{
+"w": "appeltaart",
+"g": [
+"a",
+"p",
+"p",
+"e",
+"l",
+"t",
+"aa",
+"r",
+"t"
+],
+"syl": [
+"ap",
+"pel",
+"taart"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 5,
+"rhyme": "aart",
+"first": "a",
+"last": "t",
+"pos": "noun",
+"pic": "appeltaart",
+"alt": [
+"taart"
+]
+},
+{
+"w": "bal",
+"g": [
+"b",
+"a",
+"l"
+],
+"syl": [
+"bal"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"sport"
+],
+"group": 5,
+"rhyme": "al",
+"first": "b",
+"last": "l",
+"pos": "noun",
+"pic": "bal",
+"alt": [
+"voetbal"
+]
+},
+{
+"w": "ballon",
+"g": [
+"b",
+"a",
+"l",
+"l",
+"o",
+"n"
+],
+"syl": [
+"bal",
+"lon"
+],
+"art": "de",
+"theme": [
+"feest"
+],
+"group": 5,
+"rhyme": "allon",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "ballon"
+},
+{
+"w": "basketbal",
+"g": [
+"b",
+"a",
+"s",
+"k",
+"e",
+"t",
+"b",
+"a",
+"l"
+],
+"syl": [
+"bas",
+"ket",
+"bal"
+],
+"art": "de",
+"theme": [
+"sport",
+"speelgoed"
+],
+"group": 5,
+"rhyme": "asketbal",
+"first": "b",
+"last": "l",
+"pos": "noun",
+"pic": "basketbal",
+"alt": [
+"bal"
+]
+},
+{
+"w": "bel",
+"g": [
+"b",
+"e",
+"l"
+],
+"syl": [
+"bel"
+],
+"art": "de",
+"theme": [
+"muziek",
+"huis"
+],
+"group": 5,
+"rhyme": "el",
+"first": "b",
+"last": "l",
+"pos": "noun",
+"pic": "bel"
+},
+{
+"w": "bellen",
+"g": [
+"b",
+"e",
+"l",
+"l",
+"e",
+"n"
+],
+"syl": [
+"bel",
+"len"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "ellen",
+"first": "b",
+"last": "n",
+"pos": "verb",
+"pic": "bellen"
+},
+{
+"w": "blad",
+"g": [
+"b",
+"l",
+"a",
+"d"
+],
+"syl": [
+"blad"
+],
+"art": "het",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 5,
+"rhyme": "at",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "blad"
+},
+{
+"w": "blij",
+"g": [
+"b",
+"l",
+"ij"
+],
+"syl": [
+"blij"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 5,
+"rhyme": "ij",
+"first": "b",
+"last": "ij",
+"pos": "adj",
+"pic": "blij",
+"alt": [
+"vrolijk"
+]
+},
+{
+"w": "blik",
+"g": [
+"b",
+"l",
+"i",
+"k"
+],
+"syl": [
+"blik"
+],
+"art": "het",
+"theme": [
+"huis",
+"eten"
+],
+"group": 5,
+"rhyme": "ik",
+"first": "b",
+"last": "k",
+"pos": "noun",
+"pic": "blik",
+"alt": [
+"conserven"
+]
+},
+{
+"w": "bliksem",
+"g": [
+"b",
+"l",
+"i",
+"k",
+"s",
+"e",
+"m"
+],
+"syl": [
+"blik",
+"sem"
+],
+"art": "de",
+"theme": [
+"weer"
+],
+"group": 5,
+"rhyme": "iksem",
+"first": "b",
+"last": "m",
+"pos": "noun",
+"pic": "bliksem"
+},
+{
+"w": "bloem",
+"g": [
+"b",
+"l",
+"oe",
+"m"
+],
+"syl": [
+"bloem"
+],
+"art": "de",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 5,
+"rhyme": "oem",
+"first": "b",
+"last": "m",
+"pos": "noun",
+"pic": "bloem",
+"alt": [
+"bloesem"
+]
+},
+{
+"w": "bloesem",
+"g": [
+"b",
+"l",
+"oe",
+"s",
+"e",
+"m"
+],
+"syl": [
+"bloe",
+"sem"
+],
+"art": "de",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 5,
+"rhyme": "oesem",
+"first": "b",
+"last": "m",
+"pos": "noun",
+"pic": "bloesem",
+"alt": [
+"bloem"
+]
+},
+{
+"w": "blok",
+"g": [
+"b",
+"l",
+"o",
+"k"
+],
+"syl": [
+"blok"
+],
+"art": "het",
+"theme": [
+"speelgoed"
+],
+"group": 5,
+"rhyme": "ok",
+"first": "b",
+"last": "k",
+"pos": "noun",
+"pic": "blok"
+},
+{
+"w": "bouwen",
+"g": [
+"b",
+"ou",
+"w",
+"e",
+"n"
+],
+"syl": [
+"bou",
+"wen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "ouwen",
+"first": "b",
+"last": "n",
+"pos": "verb",
+"pic": "bouwen",
+"alt": [
+"bouwplaats"
+]
+},
+{
+"w": "bouwplaats",
+"g": [
+"b",
+"ou",
+"w",
+"p",
+"l",
+"aa",
+"t",
+"s"
+],
+"syl": [
+"bouw",
+"plaats"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 5,
+"rhyme": "ouwplaats",
+"first": "b",
+"last": "s",
+"pos": "noun",
+"pic": "bouwplaats",
+"alt": [
+"bouwvakker"
+]
+},
+{
+"w": "bouwvakker",
+"g": [
+"b",
+"ou",
+"w",
+"v",
+"a",
+"k",
+"k",
+"e",
+"r"
+],
+"syl": [
+"bouw",
+"vak",
+"ker"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 5,
+"rhyme": "ouwvakker",
+"first": "b",
+"last": "r",
+"pos": "noun",
+"pic": "bouwvakker"
+},
+{
+"w": "brievenbus",
+"g": [
+"b",
+"r",
+"ie",
+"v",
+"e",
+"n",
+"b",
+"u",
+"s"
+],
+"syl": [
+"brie",
+"ven",
+"bus"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "us",
+"first": "b",
+"last": "s",
+"pos": "noun",
+"pic": "brievenbus",
+"alt": [
+"post"
+]
+},
+{
+"w": "bril",
+"g": [
+"b",
+"r",
+"i",
+"l"
+],
+"syl": [
+"bril"
+],
+"art": "de",
+"theme": [
+"kleding",
+"lichaam"
+],
+"group": 5,
+"rhyme": "il",
+"first": "b",
+"last": "l",
+"pos": "noun",
+"pic": "bril"
+},
+{
+"w": "bushalte",
+"g": [
+"b",
+"u",
+"s",
+"h",
+"a",
+"l",
+"t",
+"e"
+],
+"syl": [
+"bus",
+"hal",
+"te"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"plaatsen"
+],
+"group": 5,
+"rhyme": "ushalte",
+"first": "b",
+"last": "e",
+"pos": "noun",
+"pic": "bushalte",
+"alt": [
+"bus"
+]
+},
+{
+"w": "buurt",
+"g": [
+"b",
+"uu",
+"r",
+"t"
+],
+"syl": [
+"buurt"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 5,
+"rhyme": "uurt",
+"first": "b",
+"last": "t",
+"pos": "noun",
+"pic": "buurt",
+"alt": [
+"dorp"
+]
+},
+{
+"w": "deur",
+"g": [
+"d",
+"eu",
+"r"
+],
+"syl": [
+"deur"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "eur",
+"first": "d",
+"last": "r",
+"pos": "noun",
+"pic": "deur"
+},
+{
+"w": "deurbel",
+"g": [
+"d",
+"eu",
+"r",
+"b",
+"e",
+"l"
+],
+"syl": [
+"deur",
+"bel"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "eurbel",
+"first": "d",
+"last": "l",
+"pos": "noun",
+"pic": "deurbel",
+"alt": [
+"bel"
+]
+},
+{
+"w": "deurmat",
+"g": [
+"d",
+"eu",
+"r",
+"m",
+"a",
+"t"
+],
+"syl": [
+"deur",
+"mat"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "eurmat",
+"first": "d",
+"last": "t",
+"pos": "noun",
+"pic": "deurmat",
+"alt": [
+"mat"
+]
+},
+{
+"w": "dobbelsteen",
+"g": [
+"d",
+"o",
+"b",
+"b",
+"e",
+"l",
+"s",
+"t",
+"ee",
+"n"
+],
+"syl": [
+"dob",
+"bel",
+"steen"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 5,
+"rhyme": "obbelsteen",
+"first": "d",
+"last": "n",
+"pos": "noun",
+"pic": "dobbelsteen",
+"alt": []
+},
+{
+"w": "doel",
+"g": [
+"d",
+"oe",
+"l"
+],
+"syl": [
+"doel"
+],
+"art": "het",
+"theme": [
+"sport"
+],
+"group": 5,
+"rhyme": "oel",
+"first": "d",
+"last": "l",
+"pos": "noun",
+"pic": "doel"
+},
+{
+"w": "draaimolen",
+"g": [
+"d",
+"r",
+"aa",
+"i",
+"m",
+"o",
+"l",
+"e",
+"n"
+],
+"syl": [
+"draai",
+"mo",
+"len"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"plaatsen"
+],
+"group": 5,
+"rhyme": "aaimolen",
+"first": "d",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "draaimolen"
+},
+{
+"w": "drie",
+"g": [
+"d",
+"r",
+"ie"
+],
+"syl": [
+"drie"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 5,
+"rhyme": "ie",
+"first": "d",
+"last": "ie",
+"pos": "num",
+"pic": "drie"
+},
+{
+"w": "driehoek",
+"g": [
+"d",
+"r",
+"ie",
+"h",
+"oe",
+"k"
+],
+"syl": [
+"drie",
+"hoek"
+],
+"art": "de",
+"theme": [
+"vormen"
+],
+"group": 5,
+"rhyme": "iehoek",
+"first": "d",
+"last": "k",
+"pos": "noun",
+"pic": "driehoek"
+},
+{
+"w": "druppel",
+"g": [
+"d",
+"r",
+"u",
+"p",
+"p",
+"e",
+"l"
+],
+"syl": [
+"drup",
+"pel"
+],
+"art": "de",
+"theme": [
+"natuur",
+"drinken"
+],
+"group": 5,
+"rhyme": "uppel",
+"first": "d",
+"last": "l",
+"pos": "noun",
+"pic": "druppel",
+"alt": [
+"regendruppel"
+]
+},
+{
+"w": "eland",
+"g": [
+"e",
+"l",
+"a",
+"n",
+"d"
+],
+"syl": [
+"e",
+"land"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "elant",
+"first": "e",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "eland"
+},
+{
+"w": "euro",
+"g": [
+"eu",
+"r",
+"o"
+],
+"syl": [
+"eu",
+"ro"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "euro",
+"first": "eu",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "euro",
+"alt": [
+"bankbiljet"
+]
+},
+{
+"w": "ezel",
+"g": [
+"e",
+"z",
+"e",
+"l"
+],
+"syl": [
+"e",
+"zel"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 5,
+"rhyme": "ezel",
+"first": "e",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "ezel"
+},
+{
+"w": "helikopter",
+"g": [
+"h",
+"e",
+"l",
+"i",
+"k",
+"o",
+"p",
+"t",
+"e",
+"r"
+],
+"syl": [
+"he",
+"li",
+"kop",
+"ter"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 5,
+"rhyme": "opter",
+"first": "h",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "helikopter"
+},
+{
+"w": "helm",
+"g": [
+"h",
+"e",
+"l",
+"m"
+],
+"syl": [
+"helm"
+],
+"art": "de",
+"theme": [
+"kleding",
+"voertuigen"
+],
+"group": 5,
+"rhyme": "elm",
+"first": "h",
+"last": "m",
+"pos": "noun",
+"pic": "helm"
+},
+{
+"w": "heuvel",
+"g": [
+"h",
+"eu",
+"v",
+"e",
+"l"
+],
+"syl": [
+"heu",
+"vel"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 5,
+"rhyme": "euvel",
+"first": "h",
+"last": "l",
+"pos": "noun",
+"pic": "heuvel",
+"alt": [
+"berg"
+]
+},
+{
+"w": "hotel",
+"g": [
+"h",
+"o",
+"t",
+"e",
+"l"
+],
+"syl": [
+"ho",
+"tel"
+],
+"art": "het",
+"theme": [
+"plaatsen"
+],
+"group": 5,
+"rhyme": "otel",
+"first": "h",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "hotel"
+},
+{
+"w": "hout",
+"g": [
+"h",
+"ou",
+"t"
+],
+"syl": [
+"hout"
+],
+"art": "het",
+"theme": [
+"natuur"
+],
+"group": 5,
+"rhyme": "out",
+"first": "h",
+"last": "t",
+"pos": "noun",
+"pic": "hout",
+"alt": [
+"boomstam"
+]
+},
+{
+"w": "ijsblokje",
+"g": [
+"ij",
+"s",
+"b",
+"l",
+"o",
+"k",
+"j",
+"e"
+],
+"syl": [
+"ijs",
+"blok",
+"je"
+],
+"art": "het",
+"theme": [
+"eten",
+"natuur"
+],
+"group": 5,
+"rhyme": "ijsblokje",
+"first": "ij",
+"last": "e",
+"pos": "noun",
+"pic": "ijsblokje",
+"alt": [
+"ijsklontje"
+]
+},
+{
+"w": "kabelbaan",
+"g": [
+"k",
+"a",
+"b",
+"e",
+"l",
+"b",
+"aa",
+"n"
+],
+"syl": [
+"ka",
+"bel",
+"baan"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 5,
+"rhyme": "abelbaan",
+"first": "k",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "kabelbaan"
+},
+{
+"w": "kalender",
+"g": [
+"k",
+"a",
+"l",
+"e",
+"n",
+"d",
+"e",
+"r"
+],
+"syl": [
+"ka",
+"len",
+"der"
+],
+"art": "de",
+"theme": [
+"huis",
+"tijd"
+],
+"group": 5,
+"rhyme": "alender",
+"first": "k",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "kalender"
+},
+{
+"w": "kalkoen",
+"g": [
+"k",
+"a",
+"l",
+"k",
+"oe",
+"n"
+],
+"syl": [
+"kal",
+"koen"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"vogels"
+],
+"group": 5,
+"rhyme": "alkoen",
+"first": "k",
+"last": "n",
+"pos": "noun",
+"pic": "kalkoen"
+},
+{
+"w": "kameel",
+"g": [
+"k",
+"a",
+"m",
+"ee",
+"l"
+],
+"syl": [
+"ka",
+"meel"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "eel",
+"first": "k",
+"last": "l",
+"pos": "noun",
+"pic": "kameel",
+"alt": [
+"dromedaris"
+]
+},
+{
+"w": "kasteel",
+"g": [
+"k",
+"a",
+"s",
+"t",
+"ee",
+"l"
+],
+"syl": [
+"ka",
+"steel"
+],
+"art": "het",
+"theme": [
+"plaatsen",
+"sprookjes"
+],
+"group": 5,
+"rhyme": "eel",
+"first": "k",
+"last": "l",
+"pos": "noun",
+"pic": "kasteel"
+},
+{
+"w": "klappen",
+"g": [
+"k",
+"l",
+"a",
+"p",
+"p",
+"e",
+"n"
+],
+"syl": [
+"klap",
+"pen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "appen",
+"first": "k",
+"last": "n",
+"pos": "verb",
+"pic": "klappen",
+"alt": [
+"applaus"
+]
+},
+{
+"w": "klaver",
+"g": [
+"k",
+"l",
+"a",
+"v",
+"e",
+"r"
+],
+"syl": [
+"kla",
+"ver"
+],
+"art": "de",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 5,
+"rhyme": "aver",
+"first": "k",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "klaver"
+},
+{
+"w": "kleur",
+"g": [
+"k",
+"l",
+"eu",
+"r"
+],
+"syl": [
+"kleur"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "eur",
+"first": "k",
+"last": "r",
+"pos": "noun",
+"pic": "kleur",
+"alt": [
+"palet"
+]
+},
+{
+"w": "kleurboek",
+"g": [
+"k",
+"l",
+"eu",
+"r",
+"b",
+"oe",
+"k"
+],
+"syl": [
+"kleur",
+"boek"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "eurboek",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "kleurboek",
+"alt": [
+"boek"
+]
+},
+{
+"w": "kleurplaat",
+"g": [
+"k",
+"l",
+"eu",
+"r",
+"p",
+"l",
+"aa",
+"t"
+],
+"syl": [
+"kleur",
+"plaat"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "eurplaat",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kleurplaat",
+"alt": [
+"schilderij"
+]
+},
+{
+"w": "kleurpotlood",
+"g": [
+"k",
+"l",
+"eu",
+"r",
+"p",
+"o",
+"t",
+"l",
+"oo",
+"d"
+],
+"syl": [
+"kleur",
+"pot",
+"lood"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "eurpotloot",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "kleurpotlood",
+"alt": [
+"krijtje",
+"potlood"
+]
+},
+{
+"w": "klimmen",
+"g": [
+"k",
+"l",
+"i",
+"m",
+"m",
+"e",
+"n"
+],
+"syl": [
+"klim",
+"men"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "immen",
+"first": "k",
+"last": "n",
+"pos": "verb",
+"pic": "klimmen"
+},
+{
+"w": "klok",
+"g": [
+"k",
+"l",
+"o",
+"k"
+],
+"syl": [
+"klok"
+],
+"art": "de",
+"theme": [
+"huis",
+"tijd"
+],
+"group": 5,
+"rhyme": "ok",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "klok"
+},
+{
+"w": "koala",
+"g": [
+"k",
+"o",
+"a",
+"l",
+"a"
+],
+"syl": [
+"ko",
+"a",
+"la"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "oala",
+"first": "k",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "koala"
+},
+{
+"w": "koud",
+"g": [
+"k",
+"ou",
+"d"
+],
+"syl": [
+"koud"
+],
+"art": null,
+"theme": [
+"gevoelens",
+"weer"
+],
+"group": 5,
+"rhyme": "out",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "adj",
+"pic": "koud",
+"alt": [
+"ijskoud"
+]
+},
+{
+"w": "kous",
+"g": [
+"k",
+"ou",
+"s"
+],
+"syl": [
+"kous"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 5,
+"rhyme": "ous",
+"first": "k",
+"last": "s",
+"pos": "noun",
+"pic": "kous",
+"alt": [
+"sok"
+]
+},
+{
+"w": "krokodil",
+"g": [
+"k",
+"r",
+"o",
+"k",
+"o",
+"d",
+"i",
+"l"
+],
+"syl": [
+"kro",
+"ko",
+"dil"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "il",
+"first": "k",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "krokodil",
+"alt": []
+},
+{
+"w": "kwal",
+"g": [
+"k",
+"w",
+"a",
+"l"
+],
+"syl": [
+"kwal"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 5,
+"rhyme": "al",
+"first": "k",
+"last": "l",
+"pos": "noun",
+"pic": "kwal"
+},
+{
+"w": "laars",
+"g": [
+"l",
+"aa",
+"r",
+"s"
+],
+"syl": [
+"laars"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 5,
+"rhyme": "aars",
+"first": "l",
+"last": "s",
+"pos": "noun",
+"pic": "laars"
+},
+{
+"w": "ladder",
+"g": [
+"l",
+"a",
+"d",
+"d",
+"e",
+"r"
+],
+"syl": [
+"lad",
+"der"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 5,
+"rhyme": "adder",
+"first": "l",
+"last": "r",
+"pos": "noun",
+"pic": "ladder"
+},
+{
+"w": "lama",
+"g": [
+"l",
+"a",
+"m",
+"a"
+],
+"syl": [
+"la",
+"ma"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "ama",
+"first": "l",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "lama"
+},
+{
+"w": "lamp",
+"g": [
+"l",
+"a",
+"m",
+"p"
+],
+"syl": [
+"lamp"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "amp",
+"first": "l",
+"last": "p",
+"pos": "noun",
+"pic": "lamp",
+"alt": [
+"licht"
+]
+},
+{
+"w": "laptop",
+"g": [
+"l",
+"a",
+"p",
+"t",
+"o",
+"p"
+],
+"syl": [
+"lap",
+"top"
+],
+"art": "de",
+"theme": [
+"huis",
+"school"
+],
+"group": 5,
+"rhyme": "aptop",
+"first": "l",
+"last": "p",
+"pos": "noun",
+"pic": "laptop"
+},
+{
+"w": "leeuw",
+"g": [
+"l",
+"ee",
+"u",
+"w"
+],
+"syl": [
+"leeuw"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "eeuw",
+"first": "l",
+"last": "w",
+"pos": "noun",
+"pic": "leeuw"
+},
+{
+"w": "lekker",
+"g": [
+"l",
+"e",
+"k",
+"k",
+"e",
+"r"
+],
+"syl": [
+"lek",
+"ker"
+],
+"art": null,
+"theme": [
+"gevoelens",
+"eten"
+],
+"group": 5,
+"rhyme": "ekker",
+"first": "l",
+"last": "r",
+"pos": "adj",
+"pic": "lekker"
+},
+{
+"w": "lente",
+"g": [
+"l",
+"e",
+"n",
+"t",
+"e"
+],
+"syl": [
+"len",
+"te"
+],
+"art": "de",
+"theme": [
+"tijd",
+"weer"
+],
+"group": 5,
+"rhyme": "ente",
+"first": "l",
+"last": "e",
+"pos": "noun",
+"pic": "lente",
+"alt": [
+"tulp"
+]
+},
+{
+"w": "lepel",
+"g": [
+"l",
+"e",
+"p",
+"e",
+"l"
+],
+"syl": [
+"le",
+"pel"
+],
+"art": "de",
+"theme": [
+"huis",
+"eten"
+],
+"group": 5,
+"rhyme": "epel",
+"first": "l",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "lepel"
+},
+{
+"w": "leunstoel",
+"g": [
+"l",
+"eu",
+"n",
+"s",
+"t",
+"oe",
+"l"
+],
+"syl": [
+"leun",
+"stoel"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "eunstoel",
+"first": "l",
+"last": "l",
+"pos": "noun",
+"pic": "leunstoel",
+"alt": [
+"stoel"
+]
+},
+{
+"w": "lezen",
+"g": [
+"l",
+"e",
+"z",
+"e",
+"n"
+],
+"syl": [
+"le",
+"zen"
+],
+"art": null,
+"theme": [
+"acties",
+"school"
+],
+"group": 5,
+"rhyme": "ezen",
+"first": "l",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "lezen"
+},
+{
+"w": "lieveheersbeestje",
+"g": [
+"l",
+"ie",
+"v",
+"e",
+"h",
+"ee",
+"r",
+"s",
+"b",
+"ee",
+"s",
+"t",
+"j",
+"e"
+],
+"syl": [
+"lie",
+"ve",
+"heers",
+"beest",
+"je"
+],
+"art": "het",
+"theme": [
+"insecten"
+],
+"group": 5,
+"rhyme": "eestje",
+"first": "l",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "lieveheersbeestje",
+"alt": [
+"kever"
+]
+},
+{
+"w": "limoen",
+"g": [
+"l",
+"i",
+"m",
+"oe",
+"n"
+],
+"syl": [
+"li",
+"moen"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 5,
+"rhyme": "imoen",
+"first": "l",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "limoen"
+},
+{
+"w": "liniaal",
+"g": [
+"l",
+"i",
+"n",
+"i",
+"aa",
+"l"
+],
+"syl": [
+"li",
+"ni",
+"aal"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "aal",
+"first": "l",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "liniaal"
+},
+{
+"w": "lint",
+"g": [
+"l",
+"i",
+"n",
+"t"
+],
+"syl": [
+"lint"
+],
+"art": "het",
+"theme": [
+"kleding",
+"feest"
+],
+"group": 5,
+"rhyme": "int",
+"first": "l",
+"last": "t",
+"pos": "noun",
+"pic": "lint",
+"alt": [
+"strik"
+]
+},
+{
+"w": "loep",
+"g": [
+"l",
+"oe",
+"p"
+],
+"syl": [
+"loep"
+],
+"art": "de",
+"theme": [
+"school",
+"gereedschap"
+],
+"group": 5,
+"rhyme": "oep",
+"first": "l",
+"last": "p",
+"pos": "noun",
+"pic": "loep"
+},
+{
+"w": "lopen",
+"g": [
+"l",
+"o",
+"p",
+"e",
+"n"
+],
+"syl": [
+"lo",
+"pen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "open",
+"first": "l",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "lopen",
+"alt": [
+"wandelen"
+]
+},
+{
+"w": "medaille",
+"g": [
+"m",
+"e",
+"d",
+"a",
+"i",
+"l",
+"l",
+"e"
+],
+"syl": [
+"me",
+"dail",
+"le"
+],
+"art": "de",
+"theme": [
+"sport",
+"feest"
+],
+"group": 5,
+"rhyme": "aille",
+"first": "m",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "medaille"
+},
+{
+"w": "melk",
+"g": [
+"m",
+"e",
+"l",
+"k"
+],
+"syl": [
+"melk"
+],
+"art": "de",
+"theme": [
+"eten",
+"drinken"
+],
+"group": 5,
+"rhyme": "elk",
+"first": "m",
+"last": "k",
+"pos": "noun",
+"pic": "melk"
+},
+{
+"w": "meloen",
+"g": [
+"m",
+"e",
+"l",
+"oe",
+"n"
+],
+"syl": [
+"me",
+"loen"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 5,
+"rhyme": "oen",
+"first": "m",
+"last": "n",
+"pos": "noun",
+"pic": "meloen"
+},
+{
+"w": "merel",
+"g": [
+"m",
+"e",
+"r",
+"e",
+"l"
+],
+"syl": [
+"me",
+"rel"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 5,
+"rhyme": "erel",
+"first": "m",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "merel",
+"alt": [
+"vogel"
+]
+},
+{
+"w": "mier",
+"g": [
+"m",
+"ie",
+"r"
+],
+"syl": [
+"mier"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 5,
+"rhyme": "ier",
+"first": "m",
+"last": "r",
+"pos": "noun",
+"pic": "mier"
+},
+{
+"w": "minuut",
+"g": [
+"m",
+"i",
+"n",
+"uu",
+"t"
+],
+"syl": [
+"mi",
+"nuut"
+],
+"art": "de",
+"theme": [
+"tijd"
+],
+"group": 5,
+"rhyme": "uut",
+"first": "m",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "minuut",
+"alt": [
+"stopwatch"
+]
+},
+{
+"w": "mobiel",
+"g": [
+"m",
+"o",
+"b",
+"ie",
+"l"
+],
+"syl": [
+"mo",
+"biel"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "iel",
+"first": "m",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "mobiel",
+"alt": [
+"telefoon"
+]
+},
+{
+"w": "mol",
+"g": [
+"m",
+"o",
+"l"
+],
+"syl": [
+"mol"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "ol",
+"first": "m",
+"last": "l",
+"pos": "noun",
+"pic": "mol"
+},
+{
+"w": "monteur",
+"g": [
+"m",
+"o",
+"n",
+"t",
+"eu",
+"r"
+],
+"syl": [
+"mon",
+"teur"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 5,
+"rhyme": "eur",
+"first": "m",
+"last": "r",
+"pos": "noun",
+"pic": "monteur"
+},
+{
+"w": "muur",
+"g": [
+"m",
+"uu",
+"r"
+],
+"syl": [
+"muur"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "uur",
+"first": "m",
+"last": "r",
+"pos": "noun",
+"pic": "muur"
+},
+{
+"w": "naald",
+"g": [
+"n",
+"aa",
+"l",
+"d"
+],
+"syl": [
+"naald"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "aalt",
+"first": "n",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "naald"
+},
+{
+"w": "neus",
+"g": [
+"n",
+"eu",
+"s"
+],
+"syl": [
+"neus"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 5,
+"rhyme": "eus",
+"first": "n",
+"last": "s",
+"pos": "noun",
+"pic": "neus"
+},
+{
+"w": "neushoorn",
+"g": [
+"n",
+"eu",
+"s",
+"h",
+"oo",
+"r",
+"n"
+],
+"syl": [
+"neus",
+"hoorn"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "eushoorn",
+"first": "n",
+"last": "n",
+"pos": "noun",
+"pic": "neushoorn",
+"alt": [
+"rhino"
+]
+},
+{
+"w": "niezen",
+"g": [
+"n",
+"ie",
+"z",
+"e",
+"n"
+],
+"syl": [
+"nie",
+"zen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "iezen",
+"first": "n",
+"last": "n",
+"pos": "verb",
+"pic": "niezen"
+},
+{
+"w": "nijlpaard",
+"g": [
+"n",
+"ij",
+"l",
+"p",
+"aa",
+"r",
+"d"
+],
+"syl": [
+"nijl",
+"paard"
+],
+"art": "het",
+"theme": [
+"dieren"
+],
+"group": 5,
+"rhyme": "aart",
+"first": "n",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "nijlpaard",
+"alt": []
+},
+{
+"w": "paddenstoel",
+"g": [
+"p",
+"a",
+"d",
+"d",
+"e",
+"n",
+"s",
+"t",
+"oe",
+"l"
+],
+"syl": [
+"pad",
+"den",
+"stoel"
+],
+"art": "de",
+"theme": [
+"groente",
+"natuur"
+],
+"group": 5,
+"rhyme": "oel",
+"first": "p",
+"last": "l",
+"pos": "noun",
+"pic": "paddenstoel"
+},
+{
+"w": "palet",
+"g": [
+"p",
+"a",
+"l",
+"e",
+"t"
+],
+"syl": [
+"pa",
+"let"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "alet",
+"first": "p",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "palet",
+"alt": [
+"kleur"
+]
+},
+{
+"w": "palmboom",
+"g": [
+"p",
+"a",
+"l",
+"m",
+"b",
+"oo",
+"m"
+],
+"syl": [
+"palm",
+"boom"
+],
+"art": "de",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 5,
+"rhyme": "almboom",
+"first": "p",
+"last": "m",
+"pos": "noun",
+"pic": "palmboom",
+"alt": [
+"palm"
+]
+},
+{
+"w": "paraplu",
+"g": [
+"p",
+"a",
+"r",
+"a",
+"p",
+"l",
+"u"
+],
+"syl": [
+"pa",
+"ra",
+"plu"
+],
+"art": "de",
+"theme": [
+"weer",
+"kleding"
+],
+"group": 5,
+"rhyme": "u",
+"first": "p",
+"last": "u",
+"irr": true,
+"pos": "noun",
+"pic": "paraplu"
+},
+{
+"w": "peul",
+"g": [
+"p",
+"eu",
+"l"
+],
+"syl": [
+"peul"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 5,
+"rhyme": "eul",
+"first": "p",
+"last": "l",
+"pos": "noun",
+"pic": "peul",
+"alt": [
+"erwt"
+]
+},
+{
+"w": "piloot",
+"g": [
+"p",
+"i",
+"l",
+"oo",
+"t"
+],
+"syl": [
+"pi",
+"loot"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 5,
+"rhyme": "oot",
+"first": "p",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "piloot"
+},
+{
+"w": "planeet",
+"g": [
+"p",
+"l",
+"a",
+"n",
+"ee",
+"t"
+],
+"syl": [
+"pla",
+"neet"
+],
+"art": "de",
+"theme": [
+"ruimte"
+],
+"group": 5,
+"rhyme": "eet",
+"first": "p",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "planeet"
+},
+{
+"w": "plant",
+"g": [
+"p",
+"l",
+"a",
+"n",
+"t"
+],
+"syl": [
+"plant"
+],
+"art": "de",
+"theme": [
+"planten"
+],
+"group": 5,
+"rhyme": "ant",
+"first": "p",
+"last": "t",
+"pos": "noun",
+"pic": "plant"
+},
+{
+"w": "plantje",
+"g": [
+"p",
+"l",
+"a",
+"n",
+"t",
+"j",
+"e"
+],
+"syl": [
+"plant",
+"je"
+],
+"art": "het",
+"theme": [
+"planten"
+],
+"group": 5,
+"rhyme": "antje",
+"first": "p",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "plantje",
+"alt": [
+"zaadje"
+]
+},
+{
+"w": "plus",
+"g": [
+"p",
+"l",
+"u",
+"s"
+],
+"syl": [
+"plus"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 5,
+"rhyme": "us",
+"first": "p",
+"last": "s",
+"pos": "other",
+"pic": "plus"
+},
+{
+"w": "potlood",
+"g": [
+"p",
+"o",
+"t",
+"l",
+"oo",
+"d"
+],
+"syl": [
+"pot",
+"lood"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "otloot",
+"first": "p",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "potlood"
+},
+{
+"w": "prullenbak",
+"g": [
+"p",
+"r",
+"u",
+"l",
+"l",
+"e",
+"n",
+"b",
+"a",
+"k"
+],
+"syl": [
+"prul",
+"len",
+"bak"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "ak",
+"first": "p",
+"last": "k",
+"pos": "noun",
+"pic": "prullenbak"
+},
+{
+"w": "puzzel",
+"g": [
+"p",
+"u",
+"z",
+"z",
+"e",
+"l"
+],
+"syl": [
+"puz",
+"zel"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 5,
+"rhyme": "uzzel",
+"first": "p",
+"last": "l",
+"pos": "noun",
+"pic": "puzzel"
+},
+{
+"w": "reuzenrad",
+"g": [
+"r",
+"eu",
+"z",
+"e",
+"n",
+"r",
+"a",
+"d"
+],
+"syl": [
+"reu",
+"zen",
+"rad"
+],
+"art": "het",
+"theme": [
+"speelgoed",
+"plaatsen"
+],
+"group": 5,
+"rhyme": "euzenrat",
+"first": "r",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "reuzenrad"
+},
+{
+"w": "riem",
+"g": [
+"r",
+"ie",
+"m"
+],
+"syl": [
+"riem"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 5,
+"rhyme": "iem",
+"first": "r",
+"last": "m",
+"pos": "noun",
+"pic": "riem"
+},
+{
+"w": "rol",
+"g": [
+"r",
+"o",
+"l"
+],
+"syl": [
+"rol"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "ol",
+"first": "r",
+"last": "l",
+"pos": "noun",
+"pic": "rol",
+"alt": [
+"wc-rol"
+]
+},
+{
+"w": "salade",
+"g": [
+"s",
+"a",
+"l",
+"a",
+"d",
+"e"
+],
+"syl": [
+"sa",
+"la",
+"de"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 5,
+"rhyme": "ade",
+"first": "s",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "salade",
+"alt": [
+"sla"
+]
+},
+{
+"w": "sinaasappel",
+"g": [
+"s",
+"i",
+"n",
+"aa",
+"s",
+"a",
+"p",
+"p",
+"e",
+"l"
+],
+"syl": [
+"si",
+"naas",
+"ap",
+"pel"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 5,
+"rhyme": "aasappel",
+"first": "s",
+"last": "l",
+"pos": "noun",
+"pic": "sinaasappel",
+"alt": [
+"mandarijn"
+]
+},
+{
+"w": "sjaal",
+"g": [
+"s",
+"j",
+"aa",
+"l"
+],
+"syl": [
+"sjaal"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 5,
+"rhyme": "aal",
+"first": "s",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "sjaal"
+},
+{
+"w": "sla",
+"g": [
+"s",
+"l",
+"a"
+],
+"syl": [
+"sla"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 5,
+"rhyme": "a",
+"first": "s",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "sla",
+"alt": [
+"salade"
+]
+},
+{
+"w": "slak",
+"g": [
+"s",
+"l",
+"a",
+"k"
+],
+"syl": [
+"slak"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 5,
+"rhyme": "ak",
+"first": "s",
+"last": "k",
+"pos": "noun",
+"pic": "slak"
+},
+{
+"w": "slapen",
+"g": [
+"s",
+"l",
+"a",
+"p",
+"e",
+"n"
+],
+"syl": [
+"sla",
+"pen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "apen",
+"first": "s",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "slapen",
+"alt": [
+"slaap"
+]
+},
+{
+"w": "slee",
+"g": [
+"s",
+"l",
+"ee"
+],
+"syl": [
+"slee"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"speelgoed"
+],
+"group": 5,
+"rhyme": "ee",
+"first": "s",
+"last": "ee",
+"pos": "noun",
+"pic": "slee"
+},
+{
+"w": "sleutel",
+"g": [
+"s",
+"l",
+"eu",
+"t",
+"e",
+"l"
+],
+"syl": [
+"sleu",
+"tel"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "eutel",
+"first": "s",
+"last": "l",
+"pos": "noun",
+"pic": "sleutel"
+},
+{
+"w": "slim",
+"g": [
+"s",
+"l",
+"i",
+"m"
+],
+"syl": [
+"slim"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 5,
+"rhyme": "im",
+"first": "s",
+"last": "m",
+"pos": "adj",
+"pic": "slim"
+},
+{
+"w": "slipper",
+"g": [
+"s",
+"l",
+"i",
+"p",
+"p",
+"e",
+"r"
+],
+"syl": [
+"slip",
+"per"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 5,
+"rhyme": "ipper",
+"first": "s",
+"last": "r",
+"pos": "noun",
+"pic": "slipper"
+},
+{
+"w": "slot",
+"g": [
+"s",
+"l",
+"o",
+"t"
+],
+"syl": [
+"slot"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "ot",
+"first": "s",
+"last": "t",
+"pos": "noun",
+"pic": "slot",
+"alt": [
+"dicht"
+]
+},
+{
+"w": "sneeuwvlok",
+"g": [
+"s",
+"n",
+"ee",
+"u",
+"w",
+"v",
+"l",
+"o",
+"k"
+],
+"syl": [
+"sneeuw",
+"vlok"
+],
+"art": "de",
+"theme": [
+"weer",
+"natuur"
+],
+"group": 5,
+"rhyme": "eeuwvlok",
+"first": "s",
+"last": "k",
+"pos": "noun",
+"pic": "sneeuwvlok"
+},
+{
+"w": "snel",
+"g": [
+"s",
+"n",
+"e",
+"l"
+],
+"syl": [
+"snel"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 5,
+"rhyme": "el",
+"first": "s",
+"last": "l",
+"pos": "other",
+"pic": "snel",
+"alt": [
+"luipaard"
+]
+},
+{
+"w": "stil",
+"g": [
+"s",
+"t",
+"i",
+"l"
+],
+"syl": [
+"stil"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 5,
+"rhyme": "il",
+"first": "s",
+"last": "l",
+"pos": "adj",
+"pic": "stil",
+"alt": [
+"zachtjes"
+]
+},
+{
+"w": "stoel",
+"g": [
+"s",
+"t",
+"oe",
+"l"
+],
+"syl": [
+"stoel"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "oel",
+"first": "s",
+"last": "l",
+"pos": "noun",
+"pic": "stoel"
+},
+{
+"w": "tandenborstel",
+"g": [
+"t",
+"a",
+"n",
+"d",
+"e",
+"n",
+"b",
+"o",
+"r",
+"s",
+"t",
+"e",
+"l"
+],
+"syl": [
+"tan",
+"den",
+"bor",
+"stel"
+],
+"art": "de",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 5,
+"rhyme": "orstel",
+"first": "t",
+"last": "l",
+"pos": "noun",
+"pic": "tandenborstel"
+},
+{
+"w": "tandwiel",
+"g": [
+"t",
+"a",
+"n",
+"d",
+"w",
+"ie",
+"l"
+],
+"syl": [
+"tand",
+"wiel"
+],
+"art": "het",
+"theme": [
+"gereedschap"
+],
+"group": 5,
+"rhyme": "andwiel",
+"first": "t",
+"last": "l",
+"pos": "noun",
+"pic": "tandwiel"
+},
+{
+"w": "televisie",
+"g": [
+"t",
+"e",
+"l",
+"e",
+"v",
+"i",
+"s",
+"ie"
+],
+"syl": [
+"te",
+"le",
+"vi",
+"sie"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "isie",
+"first": "t",
+"last": "ie",
+"irr": true,
+"pos": "noun",
+"pic": "televisie",
+"alt": [
+"tv"
+]
+},
+{
+"w": "tellen",
+"g": [
+"t",
+"e",
+"l",
+"l",
+"e",
+"n"
+],
+"syl": [
+"tel",
+"len"
+],
+"art": null,
+"theme": [
+"acties",
+"school"
+],
+"group": 5,
+"rhyme": "ellen",
+"first": "t",
+"last": "n",
+"pos": "verb",
+"pic": "tellen"
+},
+{
+"w": "tien",
+"g": [
+"t",
+"ie",
+"n"
+],
+"syl": [
+"tien"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 5,
+"rhyme": "ien",
+"first": "t",
+"last": "n",
+"pos": "num",
+"pic": "tien"
+},
+{
+"w": "tillen",
+"g": [
+"t",
+"i",
+"l",
+"l",
+"e",
+"n"
+],
+"syl": [
+"til",
+"len"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "illen",
+"first": "t",
+"last": "n",
+"pos": "verb",
+"pic": "tillen",
+"alt": [
+"heffen"
+]
+},
+{
+"w": "toilet",
+"g": [
+"t",
+"o",
+"i",
+"l",
+"e",
+"t"
+],
+"syl": [
+"toi",
+"let"
+],
+"art": "het",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 5,
+"rhyme": "oilet",
+"first": "t",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "toilet"
+},
+{
+"w": "tol",
+"g": [
+"t",
+"o",
+"l"
+],
+"syl": [
+"tol"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 5,
+"rhyme": "ol",
+"first": "t",
+"last": "l",
+"pos": "noun",
+"pic": "tol"
+},
+{
+"w": "touw",
+"g": [
+"t",
+"ou",
+"w"
+],
+"syl": [
+"touw"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "ouw",
+"first": "t",
+"last": "w",
+"pos": "noun",
+"pic": "touw",
+"alt": [
+"knoop"
+]
+},
+{
+"w": "trol",
+"g": [
+"t",
+"r",
+"o",
+"l"
+],
+"syl": [
+"trol"
+],
+"art": "de",
+"theme": [
+"sprookjes"
+],
+"group": 5,
+"rhyme": "ol",
+"first": "t",
+"last": "l",
+"pos": "noun",
+"pic": "trol"
+},
+{
+"w": "trommel",
+"g": [
+"t",
+"r",
+"o",
+"m",
+"m",
+"e",
+"l"
+],
+"syl": [
+"trom",
+"mel"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 5,
+"rhyme": "ommel",
+"first": "t",
+"last": "l",
+"pos": "noun",
+"pic": "trommel"
+},
+{
+"w": "trouwen",
+"g": [
+"t",
+"r",
+"ou",
+"w",
+"e",
+"n"
+],
+"syl": [
+"trou",
+"wen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 5,
+"rhyme": "ouwen",
+"first": "t",
+"last": "n",
+"pos": "verb",
+"pic": "trouwen",
+"alt": [
+"bruiloft"
+]
+},
+{
+"w": "tulp",
+"g": [
+"t",
+"u",
+"l",
+"p"
+],
+"syl": [
+"tulp"
+],
+"art": "de",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 5,
+"rhyme": "ulp",
+"first": "t",
+"last": "p",
+"pos": "noun",
+"pic": "tulp",
+"alt": [
+"bloem"
+]
+},
+{
+"w": "uur",
+"g": [
+"uu",
+"r"
+],
+"syl": [
+"uur"
+],
+"art": "het",
+"theme": [
+"tijd"
+],
+"group": 5,
+"rhyme": "uur",
+"first": "uu",
+"last": "r",
+"pos": "noun",
+"pic": "uur",
+"alt": [
+"klok"
+]
+},
+{
+"w": "uurtje",
+"g": [
+"uu",
+"r",
+"t",
+"j",
+"e"
+],
+"syl": [
+"uur",
+"tje"
+],
+"art": "het",
+"theme": [
+"tijd"
+],
+"group": 5,
+"rhyme": "uurtje",
+"first": "uu",
+"last": "e",
+"pos": "noun",
+"pic": "uurtje",
+"alt": [
+"uur"
+]
+},
+{
+"w": "uurwerk",
+"g": [
+"uu",
+"r",
+"w",
+"e",
+"r",
+"k"
+],
+"syl": [
+"uur",
+"werk"
+],
+"art": "het",
+"theme": [
+"tijd",
+"huis"
+],
+"group": 5,
+"rhyme": "uurwerk",
+"first": "uu",
+"last": "k",
+"pos": "noun",
+"pic": "uurwerk",
+"alt": [
+"horloge"
+]
+},
+{
+"w": "verkouden",
+"g": [
+"v",
+"e",
+"r",
+"k",
+"ou",
+"d",
+"e",
+"n"
+],
+"syl": [
+"ver",
+"kou",
+"den"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 5,
+"rhyme": "erkouden",
+"first": "v",
+"last": "n",
+"pos": "adj",
+"pic": "verkouden",
+"alt": [
+"ziek"
+]
+},
+{
+"w": "vier",
+"g": [
+"v",
+"ie",
+"r"
+],
+"syl": [
+"vier"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 5,
+"rhyme": "ier",
+"first": "v",
+"last": "r",
+"pos": "num",
+"pic": "vier"
+},
+{
+"w": "vierkant",
+"g": [
+"v",
+"ie",
+"r",
+"k",
+"a",
+"n",
+"t"
+],
+"syl": [
+"vier",
+"kant"
+],
+"art": "het",
+"theme": [
+"vormen"
+],
+"group": 5,
+"rhyme": "ierkant",
+"first": "v",
+"last": "t",
+"pos": "noun",
+"pic": "vierkant",
+"alt": []
+},
+{
+"w": "vies",
+"g": [
+"v",
+"ie",
+"s"
+],
+"syl": [
+"vies"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 5,
+"rhyme": "ies",
+"first": "v",
+"last": "s",
+"pos": "adj",
+"pic": "vies",
+"alt": [
+"smerig"
+]
+},
+{
+"w": "viool",
+"g": [
+"v",
+"i",
+"oo",
+"l"
+],
+"syl": [
+"vi",
+"ool"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 5,
+"rhyme": "ool",
+"first": "v",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "viool"
+},
+{
+"w": "vlam",
+"g": [
+"v",
+"l",
+"a",
+"m"
+],
+"syl": [
+"vlam"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 5,
+"rhyme": "am",
+"first": "v",
+"last": "m",
+"pos": "noun",
+"pic": "vlam",
+"alt": [
+"vuur"
+]
+},
+{
+"w": "vlees",
+"g": [
+"v",
+"l",
+"ee",
+"s"
+],
+"syl": [
+"vlees"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 5,
+"rhyme": "ees",
+"first": "v",
+"last": "s",
+"pos": "noun",
+"pic": "vlees",
+"alt": [
+"biefstuk"
+]
+},
+{
+"w": "vlinder",
+"g": [
+"v",
+"l",
+"i",
+"n",
+"d",
+"e",
+"r"
+],
+"syl": [
+"vlin",
+"der"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 5,
+"rhyme": "inder",
+"first": "v",
+"last": "r",
+"pos": "noun",
+"pic": "vlinder"
+},
+{
+"w": "voetbal",
+"g": [
+"v",
+"oe",
+"t",
+"b",
+"a",
+"l"
+],
+"syl": [
+"voet",
+"bal"
+],
+"art": "de",
+"theme": [
+"sport",
+"speelgoed"
+],
+"group": 5,
+"rhyme": "oetbal",
+"first": "v",
+"last": "l",
+"pos": "noun",
+"pic": "voetbal",
+"alt": [
+"bal"
+]
+},
+{
+"w": "vrouw",
+"g": [
+"v",
+"r",
+"ou",
+"w"
+],
+"syl": [
+"vrouw"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 5,
+"rhyme": "ouw",
+"first": "v",
+"last": "w",
+"pos": "noun",
+"pic": "vrouw",
+"alt": [
+"mevrouw"
+]
+},
+{
+"w": "vulkaan",
+"g": [
+"v",
+"u",
+"l",
+"k",
+"aa",
+"n"
+],
+"syl": [
+"vul",
+"kaan"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 5,
+"rhyme": "ulkaan",
+"first": "v",
+"last": "n",
+"pos": "noun",
+"pic": "vulkaan"
+},
+{
+"w": "vulpen",
+"g": [
+"v",
+"u",
+"l",
+"p",
+"e",
+"n"
+],
+"syl": [
+"vul",
+"pen"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "ulpen",
+"first": "v",
+"last": "n",
+"pos": "noun",
+"pic": "vulpen",
+"alt": [
+"pen"
+]
+},
+{
+"w": "vuur",
+"g": [
+"v",
+"uu",
+"r"
+],
+"syl": [
+"vuur"
+],
+"art": "het",
+"theme": [
+"natuur",
+"huis"
+],
+"group": 5,
+"rhyme": "uur",
+"first": "v",
+"last": "r",
+"pos": "noun",
+"pic": "vuur",
+"alt": [
+"vlam"
+]
+},
+{
+"w": "vuurpijl",
+"g": [
+"v",
+"uu",
+"r",
+"p",
+"ij",
+"l"
+],
+"syl": [
+"vuur",
+"pijl"
+],
+"art": "de",
+"theme": [
+"feest"
+],
+"group": 5,
+"rhyme": "uurpijl",
+"first": "v",
+"last": "l",
+"pos": "noun",
+"pic": "vuurpijl",
+"alt": [
+"vuurwerk"
+]
+},
+{
+"w": "vuurtje",
+"g": [
+"v",
+"uu",
+"r",
+"t",
+"j",
+"e"
+],
+"syl": [
+"vuur",
+"tje"
+],
+"art": "het",
+"theme": [
+"natuur",
+"huis"
+],
+"group": 5,
+"rhyme": "uurtje",
+"first": "v",
+"last": "e",
+"pos": "noun",
+"pic": "vuurtje",
+"alt": [
+"vuur",
+"vlam"
+]
+},
+{
+"w": "vuurwerk",
+"g": [
+"v",
+"uu",
+"r",
+"w",
+"e",
+"r",
+"k"
+],
+"syl": [
+"vuur",
+"werk"
+],
+"art": "het",
+"theme": [
+"feest"
+],
+"group": 5,
+"rhyme": "uurwerk",
+"first": "v",
+"last": "k",
+"pos": "noun",
+"pic": "vuurwerk"
+},
+{
+"w": "walvis",
+"g": [
+"w",
+"a",
+"l",
+"v",
+"i",
+"s"
+],
+"syl": [
+"wal",
+"vis"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 5,
+"rhyme": "alvis",
+"first": "w",
+"last": "s",
+"pos": "noun",
+"pic": "walvis",
+"alt": [
+"vis"
+]
+},
+{
+"w": "watermeloen",
+"g": [
+"w",
+"a",
+"t",
+"e",
+"r",
+"m",
+"e",
+"l",
+"oe",
+"n"
+],
+"syl": [
+"wa",
+"ter",
+"me",
+"loen"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 5,
+"rhyme": "oen",
+"first": "w",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "watermeloen",
+"alt": [
+"meloen"
+]
+},
+{
+"w": "wereldbol",
+"g": [
+"w",
+"e",
+"r",
+"e",
+"l",
+"d",
+"b",
+"o",
+"l"
+],
+"syl": [
+"we",
+"reld",
+"bol"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 5,
+"rhyme": "ereldbol",
+"first": "w",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "wereldbol",
+"alt": [
+"aarde"
+]
+},
+{
+"w": "wereldkaart",
+"g": [
+"w",
+"e",
+"r",
+"e",
+"l",
+"d",
+"k",
+"aa",
+"r",
+"t"
+],
+"syl": [
+"we",
+"reld",
+"kaart"
+],
+"art": "de",
+"theme": [
+"school",
+"plaatsen"
+],
+"group": 5,
+"rhyme": "ereldkaart",
+"first": "w",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "wereldkaart",
+"alt": [
+"kaart"
+]
+},
+{
+"w": "wiel",
+"g": [
+"w",
+"ie",
+"l"
+],
+"syl": [
+"wiel"
+],
+"art": "het",
+"theme": [
+"voertuigen"
+],
+"group": 5,
+"rhyme": "iel",
+"first": "w",
+"last": "l",
+"pos": "noun",
+"pic": "wiel"
+},
+{
+"w": "wol",
+"g": [
+"w",
+"o",
+"l"
+],
+"syl": [
+"wol"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 5,
+"rhyme": "ol",
+"first": "w",
+"last": "l",
+"pos": "noun",
+"pic": "wol"
+},
+{
+"w": "wolk",
+"g": [
+"w",
+"o",
+"l",
+"k"
+],
+"syl": [
+"wolk"
+],
+"art": "de",
+"theme": [
+"weer",
+"natuur"
+],
+"group": 5,
+"rhyme": "olk",
+"first": "w",
+"last": "k",
+"pos": "noun",
+"pic": "wolk"
+},
+{
+"w": "wortel",
+"g": [
+"w",
+"o",
+"r",
+"t",
+"e",
+"l"
+],
+"syl": [
+"wor",
+"tel"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 5,
+"rhyme": "ortel",
+"first": "w",
+"last": "l",
+"pos": "noun",
+"pic": "wortel"
+},
+{
+"w": "zaklamp",
+"g": [
+"z",
+"a",
+"k",
+"l",
+"a",
+"m",
+"p"
+],
+"syl": [
+"zak",
+"lamp"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 5,
+"rhyme": "aklamp",
+"first": "z",
+"last": "p",
+"pos": "noun",
+"pic": "zaklamp",
+"alt": [
+"lamp"
+]
+},
+{
+"w": "zandloper",
+"g": [
+"z",
+"a",
+"n",
+"d",
+"l",
+"o",
+"p",
+"e",
+"r"
+],
+"syl": [
+"zand",
+"lo",
+"per"
+],
+"art": "de",
+"theme": [
+"huis",
+"tijd"
+],
+"group": 5,
+"rhyme": "andloper",
+"first": "z",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "zandloper"
+},
+{
+"w": "zeepbel",
+"g": [
+"z",
+"ee",
+"p",
+"b",
+"e",
+"l"
+],
+"syl": [
+"zeep",
+"bel"
+],
+"art": "de",
+"theme": [
+"huis",
+"speelgoed"
+],
+"group": 5,
+"rhyme": "el",
+"first": "z",
+"last": "l",
+"pos": "noun",
+"pic": "zeepbel"
+},
+{
+"w": "ziek",
+"g": [
+"z",
+"ie",
+"k"
+],
+"syl": [
+"ziek"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 5,
+"rhyme": "iek",
+"first": "z",
+"last": "k",
+"pos": "adj",
+"pic": "ziek"
+},
+{
+"w": "zilver",
+"g": [
+"z",
+"i",
+"l",
+"v",
+"e",
+"r"
+],
+"syl": [
+"zil",
+"ver"
+],
+"art": "het",
+"theme": [
+"sport",
+"kleuren"
+],
+"group": 5,
+"rhyme": "ilver",
+"first": "z",
+"last": "r",
+"pos": "noun",
+"pic": "zilver",
+"alt": [
+"medaille"
+]
+},
+{
+"w": "zonnebloem",
+"g": [
+"z",
+"o",
+"n",
+"n",
+"e",
+"b",
+"l",
+"oe",
+"m"
+],
+"syl": [
+"zon",
+"ne",
+"bloem"
+],
+"art": "de",
+"theme": [
+"planten",
+"natuur"
+],
+"group": 5,
+"rhyme": "oem",
+"first": "z",
+"last": "m",
+"pos": "noun",
+"pic": "zonnebloem",
+"alt": [
+"bloem"
+]
+},
+{
+"w": "zonnebril",
+"g": [
+"z",
+"o",
+"n",
+"n",
+"e",
+"b",
+"r",
+"i",
+"l"
+],
+"syl": [
+"zon",
+"ne",
+"bril"
+],
+"art": "de",
+"theme": [
+"kleding",
+"lichaam"
+],
+"group": 5,
+"rhyme": "il",
+"first": "z",
+"last": "l",
+"pos": "noun",
+"pic": "zonnebril",
+"alt": [
+"bril"
+]
+},
+{
+"w": "zout",
+"g": [
+"z",
+"ou",
+"t"
+],
+"syl": [
+"zout"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 5,
+"rhyme": "out",
+"first": "z",
+"last": "t",
+"pos": "noun",
+"pic": "zout",
+"alt": [
+"zoutvat"
+]
+},
+{
+"w": "zuur",
+"g": [
+"z",
+"uu",
+"r"
+],
+"syl": [
+"zuur"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 5,
+"rhyme": "uur",
+"first": "z",
+"last": "r",
+"pos": "other",
+"pic": "zuur",
+"alt": [
+"citroen"
+]
+},
+{
+"w": "aardbei",
+"g": [
+"aa",
+"r",
+"d",
+"b",
+"ei"
+],
+"syl": [
+"aard",
+"bei"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 6,
+"rhyme": "ij",
+"first": "aa",
+"last": "ij",
+"pos": "noun",
+"pic": "aardbei"
+},
+{
+"w": "agenda",
+"g": [
+"a",
+"g",
+"e",
+"n",
+"d",
+"a"
+],
+"syl": [
+"a",
+"gen",
+"da"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 6,
+"rhyme": "agenda",
+"first": "a",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "agenda"
+},
+{
+"w": "agent",
+"g": [
+"a",
+"g",
+"e",
+"n",
+"t"
+],
+"syl": [
+"a",
+"gent"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 6,
+"rhyme": "agent",
+"first": "a",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "agent",
+"alt": [
+"politie"
+]
+},
+{
+"w": "astronaut",
+"g": [
+"a",
+"s",
+"t",
+"r",
+"o",
+"n",
+"au",
+"t"
+],
+"syl": [
+"as",
+"tro",
+"naut"
+],
+"art": "de",
+"theme": [
+"beroepen",
+"ruimte"
+],
+"group": 6,
+"rhyme": "out",
+"first": "a",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "astronaut"
+},
+{
+"w": "auto",
+"g": [
+"au",
+"t",
+"o"
+],
+"syl": [
+"au",
+"to"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "outo",
+"first": "ou",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "auto"
+},
+{
+"w": "autobus",
+"g": [
+"au",
+"t",
+"o",
+"b",
+"u",
+"s"
+],
+"syl": [
+"au",
+"to",
+"bus"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "outobus",
+"first": "ou",
+"last": "s",
+"pos": "noun",
+"pic": "autobus",
+"alt": [
+"bus"
+]
+},
+{
+"w": "autoped",
+"g": [
+"au",
+"t",
+"o",
+"p",
+"e",
+"d"
+],
+"syl": [
+"au",
+"to",
+"ped"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"speelgoed"
+],
+"group": 6,
+"rhyme": "outopet",
+"first": "ou",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "autoped",
+"alt": [
+"step"
+]
+},
+{
+"w": "autosleutel",
+"g": [
+"au",
+"t",
+"o",
+"s",
+"l",
+"eu",
+"t",
+"e",
+"l"
+],
+"syl": [
+"au",
+"to",
+"sleu",
+"tel"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "outosleutel",
+"first": "ou",
+"last": "l",
+"pos": "noun",
+"pic": "autosleutel",
+"alt": [
+"sleutel"
+]
+},
+{
+"w": "berg",
+"g": [
+"b",
+"e",
+"r",
+"g"
+],
+"syl": [
+"berg"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 6,
+"rhyme": "erch",
+"first": "b",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "berg",
+"alt": [
+"heuvel"
+]
+},
+{
+"w": "bestelauto",
+"g": [
+"b",
+"e",
+"s",
+"t",
+"e",
+"l",
+"au",
+"t",
+"o"
+],
+"syl": [
+"be",
+"stel",
+"au",
+"to"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "estelouto",
+"first": "b",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "bestelauto",
+"alt": [
+"auto"
+]
+},
+{
+"w": "bezorgd",
+"g": [
+"b",
+"e",
+"z",
+"o",
+"r",
+"g",
+"d"
+],
+"syl": [
+"be",
+"zorgd"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 6,
+"rhyme": "orgt",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "adj",
+"pic": "bezorgd",
+"alt": [
+"bang"
+]
+},
+{
+"w": "blauw",
+"g": [
+"b",
+"l",
+"au",
+"w"
+],
+"syl": [
+"blauw"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 6,
+"rhyme": "ouw",
+"first": "b",
+"last": "w",
+"pos": "colour",
+"pic": "blauw"
+},
+{
+"w": "brandweerauto",
+"g": [
+"b",
+"r",
+"a",
+"n",
+"d",
+"w",
+"ee",
+"r",
+"au",
+"t",
+"o"
+],
+"syl": [
+"brand",
+"weer",
+"au",
+"to"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "outo",
+"first": "b",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "brandweerauto"
+},
+{
+"w": "brief",
+"g": [
+"b",
+"r",
+"ie",
+"f"
+],
+"syl": [
+"brief"
+],
+"art": "de",
+"theme": [
+"huis",
+"school"
+],
+"group": 6,
+"rhyme": "ief",
+"first": "b",
+"last": "f",
+"pos": "noun",
+"pic": "brief",
+"alt": [
+"envelop"
+]
+},
+{
+"w": "brug",
+"g": [
+"b",
+"r",
+"u",
+"g"
+],
+"syl": [
+"brug"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 6,
+"rhyme": "uch",
+"first": "b",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "brug"
+},
+{
+"w": "bruiloft",
+"g": [
+"b",
+"r",
+"ui",
+"l",
+"o",
+"f",
+"t"
+],
+"syl": [
+"bruil",
+"oft"
+],
+"art": "de",
+"theme": [
+"feest"
+],
+"group": 6,
+"rhyme": "uiloft",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "bruiloft",
+"alt": [
+"trouwen"
+]
+},
+{
+"w": "bruin",
+"g": [
+"b",
+"r",
+"ui",
+"n"
+],
+"syl": [
+"bruin"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 6,
+"rhyme": "uin",
+"first": "b",
+"last": "n",
+"pos": "colour",
+"pic": "bruin"
+},
+{
+"w": "buffel",
+"g": [
+"b",
+"u",
+"f",
+"f",
+"e",
+"l"
+],
+"syl": [
+"buf",
+"fel"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "uffel",
+"first": "b",
+"last": "l",
+"pos": "noun",
+"pic": "buffel",
+"alt": [
+"bizon"
+]
+},
+{
+"w": "buiten",
+"g": [
+"b",
+"ui",
+"t",
+"e",
+"n"
+],
+"syl": [
+"bui",
+"ten"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "uiten",
+"first": "b",
+"last": "n",
+"pos": "other",
+"pic": "buiten",
+"alt": [
+"boom"
+]
+},
+{
+"w": "dag",
+"g": [
+"d",
+"a",
+"g"
+],
+"syl": [
+"dag"
+],
+"art": "de",
+"theme": [
+"tijd",
+"natuur"
+],
+"group": 6,
+"rhyme": "ach",
+"first": "d",
+"last": "ch",
+"pos": "noun",
+"pic": "dag",
+"alt": [
+"zon"
+]
+},
+{
+"w": "dinosaurus",
+"g": [
+"d",
+"i",
+"n",
+"o",
+"s",
+"au",
+"r",
+"u",
+"s"
+],
+"syl": [
+"di",
+"no",
+"sau",
+"rus"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "ourus",
+"first": "d",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "dinosaurus"
+},
+{
+"w": "dolfijn",
+"g": [
+"d",
+"o",
+"l",
+"f",
+"ij",
+"n"
+],
+"syl": [
+"dol",
+"fijn"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 6,
+"rhyme": "olfijn",
+"first": "d",
+"last": "n",
+"pos": "noun",
+"pic": "dolfijn",
+"alt": [
+"vis"
+]
+},
+{
+"w": "droog",
+"g": [
+"d",
+"r",
+"oo",
+"g"
+],
+"syl": [
+"droog"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "ooch",
+"first": "d",
+"last": "ch",
+"irr": true,
+"pos": "other",
+"pic": "droog"
+},
+{
+"w": "druif",
+"g": [
+"d",
+"r",
+"ui",
+"f"
+],
+"syl": [
+"druif"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 6,
+"rhyme": "uif",
+"first": "d",
+"last": "f",
+"pos": "noun",
+"pic": "druif"
+},
+{
+"w": "duif",
+"g": [
+"d",
+"ui",
+"f"
+],
+"syl": [
+"duif"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 6,
+"rhyme": "uif",
+"first": "d",
+"last": "f",
+"pos": "noun",
+"pic": "duif"
+},
+{
+"w": "duim",
+"g": [
+"d",
+"ui",
+"m"
+],
+"syl": [
+"duim"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 6,
+"rhyme": "uim",
+"first": "d",
+"last": "m",
+"pos": "noun",
+"pic": "duim",
+"alt": [
+"goed"
+]
+},
+{
+"w": "dwerg",
+"g": [
+"d",
+"w",
+"e",
+"r",
+"g"
+],
+"syl": [
+"dwerg"
+],
+"art": "de",
+"theme": [
+"sprookjes",
+"mensen"
+],
+"group": 6,
+"rhyme": "erch",
+"first": "d",
+"last": "ch",
+"pos": "noun",
+"pic": "dwerg"
+},
+{
+"w": "egel",
+"g": [
+"e",
+"g",
+"e",
+"l"
+],
+"syl": [
+"e",
+"gel"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "egel",
+"first": "e",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "egel"
+},
+{
+"w": "ei",
+"g": [
+"ei"
+],
+"syl": [
+"ei"
+],
+"art": "het",
+"theme": [
+"boerderij",
+"eten"
+],
+"group": 6,
+"rhyme": "ij",
+"first": "ij",
+"last": "ij",
+"pos": "noun",
+"pic": "ei"
+},
+{
+"w": "eik",
+"g": [
+"ei",
+"k"
+],
+"syl": [
+"eik"
+],
+"art": "de",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 6,
+"rhyme": "ijk",
+"first": "ij",
+"last": "k",
+"pos": "noun",
+"pic": "eik",
+"alt": [
+"boom"
+]
+},
+{
+"w": "eiland",
+"g": [
+"ei",
+"l",
+"a",
+"n",
+"d"
+],
+"syl": [
+"ei",
+"land"
+],
+"art": "het",
+"theme": [
+"natuur",
+"plaatsen"
+],
+"group": 6,
+"rhyme": "ijlant",
+"first": "ij",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "eiland"
+},
+{
+"w": "eitje",
+"g": [
+"ei",
+"t",
+"j",
+"e"
+],
+"syl": [
+"ei",
+"tje"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "ijtje",
+"first": "ij",
+"last": "e",
+"pos": "noun",
+"pic": "eitje",
+"alt": [
+"ei"
+]
+},
+{
+"w": "engel",
+"g": [
+"e",
+"n",
+"g",
+"e",
+"l"
+],
+"syl": [
+"en",
+"gel"
+],
+"art": "de",
+"theme": [
+"mensen",
+"sprookjes"
+],
+"group": 6,
+"rhyme": "engel",
+"first": "e",
+"last": "l",
+"pos": "noun",
+"pic": "engel"
+},
+{
+"w": "fabriek",
+"g": [
+"f",
+"a",
+"b",
+"r",
+"ie",
+"k"
+],
+"syl": [
+"fa",
+"briek"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 6,
+"rhyme": "iek",
+"first": "f",
+"last": "k",
+"irr": true,
+"pos": "noun",
+"pic": "fabriek"
+},
+{
+"w": "fee",
+"g": [
+"f",
+"ee"
+],
+"syl": [
+"fee"
+],
+"art": "de",
+"theme": [
+"sprookjes",
+"mensen"
+],
+"group": 6,
+"rhyme": "ee",
+"first": "f",
+"last": "ee",
+"pos": "noun",
+"pic": "fee"
+},
+{
+"w": "fiets",
+"g": [
+"f",
+"ie",
+"t",
+"s"
+],
+"syl": [
+"fiets"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "iets",
+"first": "f",
+"last": "s",
+"pos": "noun",
+"pic": "fiets"
+},
+{
+"w": "fietsen",
+"g": [
+"f",
+"ie",
+"t",
+"s",
+"e",
+"n"
+],
+"syl": [
+"fiet",
+"sen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 6,
+"rhyme": "ietsen",
+"first": "f",
+"last": "n",
+"pos": "verb",
+"pic": "fietsen"
+},
+{
+"w": "film",
+"g": [
+"f",
+"i",
+"l",
+"m"
+],
+"syl": [
+"film"
+],
+"art": "de",
+"theme": [
+"feest"
+],
+"group": 6,
+"rhyme": "ilm",
+"first": "f",
+"last": "m",
+"pos": "noun",
+"pic": "film"
+},
+{
+"w": "flamingo",
+"g": [
+"f",
+"l",
+"a",
+"m",
+"i",
+"n",
+"g",
+"o"
+],
+"syl": [
+"fla",
+"min",
+"go"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 6,
+"rhyme": "ingo",
+"first": "f",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "flamingo"
+},
+{
+"w": "fles",
+"g": [
+"f",
+"l",
+"e",
+"s"
+],
+"syl": [
+"fles"
+],
+"art": "de",
+"theme": [
+"huis",
+"drinken"
+],
+"group": 6,
+"rhyme": "es",
+"first": "f",
+"last": "s",
+"pos": "noun",
+"pic": "fles",
+"alt": [
+"babyfles"
+]
+},
+{
+"w": "fluit",
+"g": [
+"f",
+"l",
+"ui",
+"t"
+],
+"syl": [
+"fluit"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 6,
+"rhyme": "uit",
+"first": "f",
+"last": "t",
+"pos": "noun",
+"pic": "fluit"
+},
+{
+"w": "fontein",
+"g": [
+"f",
+"o",
+"n",
+"t",
+"ei",
+"n"
+],
+"syl": [
+"fon",
+"tein"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 6,
+"rhyme": "ijn",
+"first": "f",
+"last": "n",
+"pos": "noun",
+"pic": "fontein"
+},
+{
+"w": "friet",
+"g": [
+"f",
+"r",
+"ie",
+"t"
+],
+"syl": [
+"friet"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "iet",
+"first": "f",
+"last": "t",
+"pos": "noun",
+"pic": "friet",
+"alt": [
+"patat"
+]
+},
+{
+"w": "frisbee",
+"g": [
+"f",
+"r",
+"i",
+"s",
+"b",
+"ee"
+],
+"syl": [
+"fris",
+"bee"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"sport"
+],
+"group": 6,
+"rhyme": "isbee",
+"first": "f",
+"last": "ee",
+"irr": true,
+"pos": "noun",
+"pic": "frisbee"
+},
+{
+"w": "gans",
+"g": [
+"g",
+"a",
+"n",
+"s"
+],
+"syl": [
+"gans"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"vogels"
+],
+"group": 6,
+"rhyme": "ans",
+"first": "g",
+"last": "s",
+"pos": "noun",
+"pic": "gans"
+},
+{
+"w": "gapen",
+"g": [
+"g",
+"a",
+"p",
+"e",
+"n"
+],
+"syl": [
+"ga",
+"pen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 6,
+"rhyme": "apen",
+"first": "g",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "gapen"
+},
+{
+"w": "garen",
+"g": [
+"g",
+"a",
+"r",
+"e",
+"n"
+],
+"syl": [
+"ga",
+"ren"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 6,
+"rhyme": "aren",
+"first": "g",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "garen"
+},
+{
+"w": "garnaal",
+"g": [
+"g",
+"a",
+"r",
+"n",
+"aa",
+"l"
+],
+"syl": [
+"gar",
+"naal"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 6,
+"rhyme": "arnaal",
+"first": "g",
+"last": "l",
+"pos": "noun",
+"pic": "garnaal"
+},
+{
+"w": "gat",
+"g": [
+"g",
+"a",
+"t"
+],
+"syl": [
+"gat"
+],
+"art": "het",
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "at",
+"first": "g",
+"last": "t",
+"pos": "noun",
+"pic": "gat",
+"alt": [
+"laag"
+]
+},
+{
+"w": "gebak",
+"g": [
+"g",
+"e",
+"b",
+"a",
+"k"
+],
+"syl": [
+"ge",
+"bak"
+],
+"art": "het",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "ak",
+"first": "g",
+"last": "k",
+"pos": "noun",
+"pic": "gebak",
+"alt": [
+"taart"
+]
+},
+{
+"w": "gebouw",
+"g": [
+"g",
+"e",
+"b",
+"ou",
+"w"
+],
+"syl": [
+"ge",
+"bouw"
+],
+"art": "het",
+"theme": [
+"plaatsen"
+],
+"group": 6,
+"rhyme": "ouw",
+"first": "g",
+"last": "w",
+"irr": true,
+"pos": "noun",
+"pic": "gebouw"
+},
+{
+"w": "geel",
+"g": [
+"g",
+"ee",
+"l"
+],
+"syl": [
+"geel"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 6,
+"rhyme": "eel",
+"first": "g",
+"last": "l",
+"pos": "colour",
+"pic": "geel"
+},
+{
+"w": "geit",
+"g": [
+"g",
+"ei",
+"t"
+],
+"syl": [
+"geit"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 6,
+"rhyme": "ijt",
+"first": "g",
+"last": "t",
+"pos": "noun",
+"pic": "geit"
+},
+{
+"w": "gek",
+"g": [
+"g",
+"e",
+"k"
+],
+"syl": [
+"gek"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 6,
+"rhyme": "ek",
+"first": "g",
+"last": "k",
+"pos": "adj",
+"pic": "gek"
+},
+{
+"w": "geld",
+"g": [
+"g",
+"e",
+"l",
+"d"
+],
+"syl": [
+"geld"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 6,
+"rhyme": "elt",
+"first": "g",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "geld"
+},
+{
+"w": "giraf",
+"g": [
+"g",
+"i",
+"r",
+"a",
+"f"
+],
+"syl": [
+"gi",
+"raf"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "af",
+"first": "g",
+"last": "f",
+"irr": true,
+"pos": "noun",
+"pic": "giraf"
+},
+{
+"w": "gitaar",
+"g": [
+"g",
+"i",
+"t",
+"aa",
+"r"
+],
+"syl": [
+"gi",
+"taar"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 6,
+"rhyme": "aar",
+"first": "g",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "gitaar"
+},
+{
+"w": "glas",
+"g": [
+"g",
+"l",
+"a",
+"s"
+],
+"syl": [
+"glas"
+],
+"art": "het",
+"theme": [
+"huis",
+"drinken"
+],
+"group": 6,
+"rhyme": "as",
+"first": "g",
+"last": "s",
+"pos": "noun",
+"pic": "glas"
+},
+{
+"w": "glijbaan",
+"g": [
+"g",
+"l",
+"ij",
+"b",
+"aa",
+"n"
+],
+"syl": [
+"glij",
+"baan"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"plaatsen"
+],
+"group": 6,
+"rhyme": "ijbaan",
+"first": "g",
+"last": "n",
+"pos": "noun",
+"pic": "glijbaan"
+},
+{
+"w": "goed",
+"g": [
+"g",
+"oe",
+"d"
+],
+"syl": [
+"goed"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "oet",
+"first": "g",
+"last": "t",
+"irr": true,
+"pos": "other",
+"pic": "goed",
+"alt": [
+"duim"
+]
+},
+{
+"w": "golf",
+"g": [
+"g",
+"o",
+"l",
+"f"
+],
+"syl": [
+"golf"
+],
+"art": "de",
+"theme": [
+"natuur",
+"zee"
+],
+"group": 6,
+"rhyme": "olf",
+"first": "g",
+"last": "f",
+"pos": "noun",
+"pic": "golf",
+"alt": [
+"zee"
+]
+},
+{
+"w": "gorilla",
+"g": [
+"g",
+"o",
+"r",
+"i",
+"l",
+"l",
+"a"
+],
+"syl": [
+"go",
+"ril",
+"la"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "orilla",
+"first": "g",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "gorilla",
+"alt": [
+"aap"
+]
+},
+{
+"w": "goud",
+"g": [
+"g",
+"ou",
+"d"
+],
+"syl": [
+"goud"
+],
+"art": "het",
+"theme": [
+"sport",
+"kleuren"
+],
+"group": 6,
+"rhyme": "out",
+"first": "g",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "goud",
+"alt": [
+"medaille"
+]
+},
+{
+"w": "goudvis",
+"g": [
+"g",
+"ou",
+"d",
+"v",
+"i",
+"s"
+],
+"syl": [
+"goud",
+"vis"
+],
+"art": "de",
+"theme": [
+"dieren",
+"zee"
+],
+"group": 6,
+"rhyme": "oudvis",
+"first": "g",
+"last": "s",
+"pos": "noun",
+"pic": "goudvis",
+"alt": [
+"vis"
+]
+},
+{
+"w": "gras",
+"g": [
+"g",
+"r",
+"a",
+"s"
+],
+"syl": [
+"gras"
+],
+"art": "het",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 6,
+"rhyme": "as",
+"first": "g",
+"last": "s",
+"pos": "noun",
+"pic": "gras"
+},
+{
+"w": "grijs",
+"g": [
+"g",
+"r",
+"ij",
+"s"
+],
+"syl": [
+"grijs"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 6,
+"rhyme": "ijs",
+"first": "g",
+"last": "s",
+"pos": "colour",
+"pic": "grijs"
+},
+{
+"w": "groen",
+"g": [
+"g",
+"r",
+"oe",
+"n"
+],
+"syl": [
+"groen"
+],
+"art": null,
+"theme": [
+"kleuren"
+],
+"group": 6,
+"rhyme": "oen",
+"first": "g",
+"last": "n",
+"pos": "colour",
+"pic": "groen"
+},
+{
+"w": "groot",
+"g": [
+"g",
+"r",
+"oo",
+"t"
+],
+"syl": [
+"groot"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "oot",
+"first": "g",
+"last": "t",
+"pos": "other",
+"pic": "groot",
+"alt": [
+"olifant"
+]
+},
+{
+"w": "gum",
+"g": [
+"g",
+"u",
+"m"
+],
+"syl": [
+"gum"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 6,
+"rhyme": "um",
+"first": "g",
+"last": "m",
+"pos": "noun",
+"pic": "gum"
+},
+{
+"w": "hagedis",
+"g": [
+"h",
+"a",
+"g",
+"e",
+"d",
+"i",
+"s"
+],
+"syl": [
+"ha",
+"ge",
+"dis"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "is",
+"first": "h",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "hagedis"
+},
+{
+"w": "hamburger",
+"g": [
+"h",
+"a",
+"m",
+"b",
+"u",
+"r",
+"g",
+"e",
+"r"
+],
+"syl": [
+"ham",
+"bur",
+"ger"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "amburger",
+"first": "h",
+"last": "r",
+"pos": "noun",
+"pic": "hamburger"
+},
+{
+"w": "herfst",
+"g": [
+"h",
+"e",
+"r",
+"f",
+"s",
+"t"
+],
+"syl": [
+"herfst"
+],
+"art": "de",
+"theme": [
+"tijd",
+"weer"
+],
+"group": 6,
+"rhyme": "erfst",
+"first": "h",
+"last": "t",
+"pos": "noun",
+"pic": "herfst",
+"alt": [
+"blad"
+]
+},
+{
+"w": "hoog",
+"g": [
+"h",
+"oo",
+"g"
+],
+"syl": [
+"hoog"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "ooch",
+"first": "h",
+"last": "ch",
+"irr": true,
+"pos": "other",
+"pic": "hoog",
+"alt": [
+"berg",
+"heuvel"
+]
+},
+{
+"w": "horloge",
+"g": [
+"h",
+"o",
+"r",
+"l",
+"o",
+"g",
+"e"
+],
+"syl": [
+"hor",
+"lo",
+"ge"
+],
+"art": "het",
+"theme": [
+"kleding",
+"tijd"
+],
+"group": 6,
+"rhyme": "orloge",
+"first": "h",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "horloge",
+"alt": [
+"uurwerk"
+]
+},
+{
+"w": "hotdog",
+"g": [
+"h",
+"o",
+"t",
+"d",
+"o",
+"g"
+],
+"syl": [
+"hot",
+"dog"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "otdoch",
+"first": "h",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "hotdog"
+},
+{
+"w": "huilen",
+"g": [
+"h",
+"ui",
+"l",
+"e",
+"n"
+],
+"syl": [
+"hui",
+"len"
+],
+"art": null,
+"theme": [
+"acties",
+"gevoelens"
+],
+"group": 6,
+"rhyme": "uilen",
+"first": "h",
+"last": "n",
+"pos": "verb",
+"pic": "huilen",
+"alt": [
+"janken"
+]
+},
+{
+"w": "huis",
+"g": [
+"h",
+"ui",
+"s"
+],
+"syl": [
+"huis"
+],
+"art": "het",
+"theme": [
+"huis",
+"plaatsen"
+],
+"group": 6,
+"rhyme": "uis",
+"first": "h",
+"last": "s",
+"pos": "noun",
+"pic": "huis"
+},
+{
+"w": "jongen",
+"g": [
+"j",
+"o",
+"n",
+"g",
+"e",
+"n"
+],
+"syl": [
+"jon",
+"gen"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 6,
+"rhyme": "ongen",
+"first": "j",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "jongen"
+},
+{
+"w": "jongleren",
+"g": [
+"j",
+"o",
+"n",
+"g",
+"l",
+"e",
+"r",
+"e",
+"n"
+],
+"syl": [
+"jon",
+"gle",
+"ren"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 6,
+"rhyme": "ongleren",
+"first": "j",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "jongleren"
+},
+{
+"w": "juf",
+"g": [
+"j",
+"u",
+"f"
+],
+"syl": [
+"juf"
+],
+"art": "de",
+"theme": [
+"beroepen",
+"school"
+],
+"group": 6,
+"rhyme": "uf",
+"first": "j",
+"last": "f",
+"pos": "noun",
+"pic": "juf",
+"alt": [
+"meester"
+]
+},
+{
+"w": "kangoeroe",
+"g": [
+"k",
+"a",
+"n",
+"g",
+"oe",
+"r",
+"oe"
+],
+"syl": [
+"kan",
+"goe",
+"roe"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "angoeroe",
+"first": "k",
+"last": "oe",
+"pos": "noun",
+"pic": "kangoeroe"
+},
+{
+"w": "kei",
+"g": [
+"k",
+"ei"
+],
+"syl": [
+"kei"
+],
+"art": "de",
+"theme": [
+"natuur"
+],
+"group": 6,
+"rhyme": "ij",
+"first": "k",
+"last": "ij",
+"pos": "noun",
+"pic": "kei",
+"alt": [
+"steen"
+]
+},
+{
+"w": "klein",
+"g": [
+"k",
+"l",
+"ei",
+"n"
+],
+"syl": [
+"klein"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "ijn",
+"first": "k",
+"last": "n",
+"pos": "other",
+"pic": "klein",
+"alt": [
+"muis"
+]
+},
+{
+"w": "knipogen",
+"g": [
+"k",
+"n",
+"i",
+"p",
+"o",
+"g",
+"e",
+"n"
+],
+"syl": [
+"knip",
+"o",
+"gen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 6,
+"rhyme": "ipogen",
+"first": "k",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "knipogen"
+},
+{
+"w": "knoflook",
+"g": [
+"k",
+"n",
+"o",
+"f",
+"l",
+"oo",
+"k"
+],
+"syl": [
+"knof",
+"look"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 6,
+"rhyme": "oflook",
+"first": "k",
+"last": "k",
+"pos": "noun",
+"pic": "knoflook"
+},
+{
+"w": "knuffel",
+"g": [
+"k",
+"n",
+"u",
+"f",
+"f",
+"e",
+"l"
+],
+"syl": [
+"knuf",
+"fel"
+],
+"art": "de",
+"theme": [
+"speelgoed"
+],
+"group": 6,
+"rhyme": "uffel",
+"first": "k",
+"last": "l",
+"pos": "noun",
+"pic": "knuffel",
+"alt": [
+"beer"
+]
+},
+{
+"w": "knuffelen",
+"g": [
+"k",
+"n",
+"u",
+"f",
+"f",
+"e",
+"l",
+"e",
+"n"
+],
+"syl": [
+"knuf",
+"fe",
+"len"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 6,
+"rhyme": "uffelen",
+"first": "k",
+"last": "n",
+"pos": "verb",
+"pic": "knuffelen",
+"alt": [
+"omhelzen"
+]
+},
+{
+"w": "koffer",
+"g": [
+"k",
+"o",
+"f",
+"f",
+"e",
+"r"
+],
+"syl": [
+"kof",
+"fer"
+],
+"art": "de",
+"theme": [
+"kleding",
+"voertuigen"
+],
+"group": 6,
+"rhyme": "offer",
+"first": "k",
+"last": "r",
+"pos": "noun",
+"pic": "koffer"
+},
+{
+"w": "kogelvis",
+"g": [
+"k",
+"o",
+"g",
+"e",
+"l",
+"v",
+"i",
+"s"
+],
+"syl": [
+"ko",
+"gel",
+"vis"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 6,
+"rhyme": "ogelvis",
+"first": "k",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "kogelvis",
+"alt": [
+"vis"
+]
+},
+{
+"w": "koptelefoon",
+"g": [
+"k",
+"o",
+"p",
+"t",
+"e",
+"l",
+"e",
+"f",
+"oo",
+"n"
+],
+"syl": [
+"kop",
+"te",
+"le",
+"foon"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 6,
+"rhyme": "oon",
+"first": "k",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "koptelefoon"
+},
+{
+"w": "kreeft",
+"g": [
+"k",
+"r",
+"ee",
+"f",
+"t"
+],
+"syl": [
+"kreeft"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 6,
+"rhyme": "eeft",
+"first": "k",
+"last": "t",
+"pos": "noun",
+"pic": "kreeft"
+},
+{
+"w": "kruid",
+"g": [
+"k",
+"r",
+"ui",
+"d"
+],
+"syl": [
+"kruid"
+],
+"art": "het",
+"theme": [
+"planten",
+"eten"
+],
+"group": 6,
+"rhyme": "uit",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "kruid"
+},
+{
+"w": "kuiken",
+"g": [
+"k",
+"ui",
+"k",
+"e",
+"n"
+],
+"syl": [
+"kui",
+"ken"
+],
+"art": "het",
+"theme": [
+"boerderij",
+"vogels"
+],
+"group": 6,
+"rhyme": "uiken",
+"first": "k",
+"last": "n",
+"pos": "noun",
+"pic": "kuiken",
+"alt": [
+"kip"
+]
+},
+{
+"w": "laag",
+"g": [
+"l",
+"aa",
+"g"
+],
+"syl": [
+"laag"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 6,
+"rhyme": "aach",
+"first": "l",
+"last": "ch",
+"irr": true,
+"pos": "other",
+"pic": "laag",
+"alt": [
+"gat"
+]
+},
+{
+"w": "lief",
+"g": [
+"l",
+"ie",
+"f"
+],
+"syl": [
+"lief"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 6,
+"rhyme": "ief",
+"first": "l",
+"last": "f",
+"pos": "adj",
+"pic": "lief",
+"alt": [
+"aardig"
+]
+},
+{
+"w": "lift",
+"g": [
+"l",
+"i",
+"f",
+"t"
+],
+"syl": [
+"lift"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 6,
+"rhyme": "ift",
+"first": "l",
+"last": "t",
+"pos": "noun",
+"pic": "lift"
+},
+{
+"w": "luiaard",
+"g": [
+"l",
+"ui",
+"aa",
+"r",
+"d"
+],
+"syl": [
+"lui",
+"aard"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "uiaart",
+"first": "l",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "luiaard"
+},
+{
+"w": "luipaard",
+"g": [
+"l",
+"ui",
+"p",
+"aa",
+"r",
+"d"
+],
+"syl": [
+"lui",
+"paard"
+],
+"art": "het",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "aart",
+"first": "l",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "luipaard",
+"alt": [
+"panter"
+]
+},
+{
+"w": "magneet",
+"g": [
+"m",
+"a",
+"g",
+"n",
+"ee",
+"t"
+],
+"syl": [
+"mag",
+"neet"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 6,
+"rhyme": "eet",
+"first": "m",
+"last": "t",
+"pos": "noun",
+"pic": "magneet"
+},
+{
+"w": "mango",
+"g": [
+"m",
+"a",
+"n",
+"g",
+"o"
+],
+"syl": [
+"man",
+"go"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 6,
+"rhyme": "ango",
+"first": "m",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "mango"
+},
+{
+"w": "megafoon",
+"g": [
+"m",
+"e",
+"g",
+"a",
+"f",
+"oo",
+"n"
+],
+"syl": [
+"me",
+"ga",
+"foon"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 6,
+"rhyme": "oon",
+"first": "m",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "megafoon",
+"alt": [
+"luidspreker"
+]
+},
+{
+"w": "meisje",
+"g": [
+"m",
+"ei",
+"s",
+"j",
+"e"
+],
+"syl": [
+"mei",
+"sje"
+],
+"art": "het",
+"theme": [
+"mensen"
+],
+"group": 6,
+"rhyme": "ijsje",
+"first": "m",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "meisje",
+"alt": [
+"meid"
+]
+},
+{
+"w": "melkweg",
+"g": [
+"m",
+"e",
+"l",
+"k",
+"w",
+"e",
+"g"
+],
+"syl": [
+"melk",
+"weg"
+],
+"art": "de",
+"theme": [
+"ruimte"
+],
+"group": 6,
+"rhyme": "elkwech",
+"first": "m",
+"last": "ch",
+"pos": "noun",
+"pic": "melkweg"
+},
+{
+"w": "mug",
+"g": [
+"m",
+"u",
+"g"
+],
+"syl": [
+"mug"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 6,
+"rhyme": "uch",
+"first": "m",
+"last": "ch",
+"pos": "noun",
+"pic": "mug"
+},
+{
+"w": "muis",
+"g": [
+"m",
+"ui",
+"s"
+],
+"syl": [
+"muis"
+],
+"art": "de",
+"theme": [
+"dieren",
+"huisdieren"
+],
+"group": 6,
+"rhyme": "uis",
+"first": "m",
+"last": "s",
+"pos": "noun",
+"pic": "muis"
+},
+{
+"w": "negen",
+"g": [
+"n",
+"e",
+"g",
+"e",
+"n"
+],
+"syl": [
+"ne",
+"gen"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 6,
+"rhyme": "egen",
+"first": "n",
+"last": "n",
+"irr": true,
+"pos": "num",
+"pic": "negen"
+},
+{
+"w": "olifant",
+"g": [
+"o",
+"l",
+"i",
+"f",
+"a",
+"n",
+"t"
+],
+"syl": [
+"o",
+"li",
+"fant"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "ant",
+"first": "o",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "olifant"
+},
+{
+"w": "olijf",
+"g": [
+"o",
+"l",
+"ij",
+"f"
+],
+"syl": [
+"o",
+"lijf"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "olijf",
+"first": "o",
+"last": "f",
+"irr": true,
+"pos": "noun",
+"pic": "olijf"
+},
+{
+"w": "omhoog",
+"g": [
+"o",
+"m",
+"h",
+"oo",
+"g"
+],
+"syl": [
+"om",
+"hoog"
+],
+"art": null,
+"theme": [
+"richtingen"
+],
+"group": 6,
+"rhyme": "omhooch",
+"first": "o",
+"last": "ch",
+"irr": true,
+"pos": "other",
+"pic": "omhoog"
+},
+{
+"w": "omlaag",
+"g": [
+"o",
+"m",
+"l",
+"aa",
+"g"
+],
+"syl": [
+"om",
+"laag"
+],
+"art": null,
+"theme": [
+"richtingen"
+],
+"group": 6,
+"rhyme": "omlaach",
+"first": "o",
+"last": "ch",
+"irr": true,
+"pos": "other",
+"pic": "omlaag"
+},
+{
+"w": "oog",
+"g": [
+"oo",
+"g"
+],
+"syl": [
+"oog"
+],
+"art": "het",
+"theme": [
+"lichaam"
+],
+"group": 6,
+"rhyme": "ooch",
+"first": "oo",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "oog"
+},
+{
+"w": "papegaai",
+"g": [
+"p",
+"a",
+"p",
+"e",
+"g",
+"aa",
+"i"
+],
+"syl": [
+"pa",
+"pe",
+"gaai"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 6,
+"rhyme": "aai",
+"first": "p",
+"last": "i",
+"irr": true,
+"pos": "noun",
+"pic": "papegaai"
+},
+{
+"w": "pauw",
+"g": [
+"p",
+"au",
+"w"
+],
+"syl": [
+"pauw"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 6,
+"rhyme": "ouw",
+"first": "p",
+"last": "w",
+"pos": "noun",
+"pic": "pauw"
+},
+{
+"w": "pinguïn",
+"g": [
+"p",
+"i",
+"n",
+"g",
+"u",
+"ï",
+"n"
+],
+"syl": [
+"pin",
+"guïn"
+],
+"art": "de",
+"theme": [
+"dieren",
+"vogels"
+],
+"group": 6,
+"rhyme": "inguin",
+"first": "p",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "pinguin"
+},
+{
+"w": "pleister",
+"g": [
+"p",
+"l",
+"ei",
+"s",
+"t",
+"e",
+"r"
+],
+"syl": [
+"pleis",
+"ter"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 6,
+"rhyme": "ijster",
+"first": "p",
+"last": "r",
+"pos": "noun",
+"pic": "pleister"
+},
+{
+"w": "politieauto",
+"g": [
+"p",
+"o",
+"l",
+"i",
+"t",
+"ie",
+"au",
+"t",
+"o"
+],
+"syl": [
+"po",
+"li",
+"tie",
+"au",
+"to"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "ieouto",
+"first": "p",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "politieauto"
+},
+{
+"w": "regen",
+"g": [
+"r",
+"e",
+"g",
+"e",
+"n"
+],
+"syl": [
+"re",
+"gen"
+],
+"art": "de",
+"theme": [
+"weer"
+],
+"group": 6,
+"rhyme": "egen",
+"first": "r",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "regen"
+},
+{
+"w": "regenboog",
+"g": [
+"r",
+"e",
+"g",
+"e",
+"n",
+"b",
+"oo",
+"g"
+],
+"syl": [
+"re",
+"gen",
+"boog"
+],
+"art": "de",
+"theme": [
+"weer",
+"natuur"
+],
+"group": 6,
+"rhyme": "egenbooch",
+"first": "r",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "regenboog"
+},
+{
+"w": "rugzak",
+"g": [
+"r",
+"u",
+"g",
+"z",
+"a",
+"k"
+],
+"syl": [
+"rug",
+"zak"
+],
+"art": "de",
+"theme": [
+"kleding",
+"school"
+],
+"group": 6,
+"rhyme": "ugzak",
+"first": "r",
+"last": "k",
+"irr": true,
+"pos": "noun",
+"pic": "rugzak"
+},
+{
+"w": "ruit",
+"g": [
+"r",
+"ui",
+"t"
+],
+"syl": [
+"ruit"
+],
+"art": "de",
+"theme": [
+"vormen"
+],
+"group": 6,
+"rhyme": "uit",
+"first": "r",
+"last": "t",
+"pos": "noun",
+"pic": "ruit",
+"alt": [
+"diamant"
+]
+},
+{
+"w": "sneltrein",
+"g": [
+"s",
+"n",
+"e",
+"l",
+"t",
+"r",
+"ei",
+"n"
+],
+"syl": [
+"snel",
+"trein"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "eltrijn",
+"first": "s",
+"last": "n",
+"pos": "noun",
+"pic": "sneltrein",
+"alt": [
+"trein"
+]
+},
+{
+"w": "spiegel",
+"g": [
+"s",
+"p",
+"ie",
+"g",
+"e",
+"l"
+],
+"syl": [
+"spie",
+"gel"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 6,
+"rhyme": "iegel",
+"first": "s",
+"last": "l",
+"pos": "noun",
+"pic": "spiegel"
+},
+{
+"w": "stoomtrein",
+"g": [
+"s",
+"t",
+"oo",
+"m",
+"t",
+"r",
+"ei",
+"n"
+],
+"syl": [
+"stoom",
+"trein"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "oomtrijn",
+"first": "s",
+"last": "n",
+"pos": "noun",
+"pic": "stoomtrein",
+"alt": [
+"trein"
+]
+},
+{
+"w": "surfen",
+"g": [
+"s",
+"u",
+"r",
+"f",
+"e",
+"n"
+],
+"syl": [
+"sur",
+"fen"
+],
+"art": null,
+"theme": [
+"acties",
+"sport"
+],
+"group": 6,
+"rhyme": "urfen",
+"first": "s",
+"last": "n",
+"pos": "verb",
+"pic": "surfen"
+},
+{
+"w": "telefoon",
+"g": [
+"t",
+"e",
+"l",
+"e",
+"f",
+"oo",
+"n"
+],
+"syl": [
+"te",
+"le",
+"foon"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 6,
+"rhyme": "oon",
+"first": "t",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "telefoon"
+},
+{
+"w": "tijger",
+"g": [
+"t",
+"ij",
+"g",
+"e",
+"r"
+],
+"syl": [
+"tij",
+"ger"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "ijger",
+"first": "t",
+"last": "r",
+"pos": "noun",
+"pic": "tijger"
+},
+{
+"w": "toverstaf",
+"g": [
+"t",
+"o",
+"v",
+"e",
+"r",
+"s",
+"t",
+"a",
+"f"
+],
+"syl": [
+"to",
+"ver",
+"staf"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"sprookjes"
+],
+"group": 6,
+"rhyme": "overstaf",
+"first": "t",
+"last": "f",
+"irr": true,
+"pos": "noun",
+"pic": "toverstaf",
+"alt": [
+"staf"
+]
+},
+{
+"w": "trein",
+"g": [
+"t",
+"r",
+"ei",
+"n"
+],
+"syl": [
+"trein"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "ijn",
+"first": "t",
+"last": "n",
+"pos": "noun",
+"pic": "trein"
+},
+{
+"w": "trofee",
+"g": [
+"t",
+"r",
+"o",
+"f",
+"ee"
+],
+"syl": [
+"tro",
+"fee"
+],
+"art": "de",
+"theme": [
+"sport",
+"feest"
+],
+"group": 6,
+"rhyme": "ee",
+"first": "t",
+"last": "ee",
+"irr": true,
+"pos": "noun",
+"pic": "trofee",
+"alt": [
+"beker"
+]
+},
+{
+"w": "tuin",
+"g": [
+"t",
+"ui",
+"n"
+],
+"syl": [
+"tuin"
+],
+"art": "de",
+"theme": [
+"natuur",
+"plaatsen"
+],
+"group": 6,
+"rhyme": "uin",
+"first": "t",
+"last": "n",
+"pos": "noun",
+"pic": "tuin",
+"alt": [
+"huis"
+]
+},
+{
+"w": "ui",
+"g": [
+"ui"
+],
+"syl": [
+"ui"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 6,
+"rhyme": "ui",
+"first": "ui",
+"last": "ui",
+"pos": "noun",
+"pic": "ui"
+},
+{
+"w": "uil",
+"g": [
+"ui",
+"l"
+],
+"syl": [
+"uil"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 6,
+"rhyme": "uil",
+"first": "ui",
+"last": "l",
+"pos": "noun",
+"pic": "uil"
+},
+{
+"w": "verdrietig",
+"g": [
+"v",
+"e",
+"r",
+"d",
+"r",
+"ie",
+"t",
+"i",
+"g"
+],
+"syl": [
+"ver",
+"drie",
+"tig"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 6,
+"rhyme": "ietich",
+"first": "v",
+"last": "ch",
+"irr": true,
+"pos": "adj",
+"pic": "verdrietig",
+"alt": [
+"bedroefd"
+]
+},
+{
+"w": "verliefd",
+"g": [
+"v",
+"e",
+"r",
+"l",
+"ie",
+"f",
+"d"
+],
+"syl": [
+"ver",
+"liefd"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 6,
+"rhyme": "ieft",
+"first": "v",
+"last": "t",
+"irr": true,
+"pos": "adj",
+"pic": "verliefd"
+},
+{
+"w": "vijf",
+"g": [
+"v",
+"ij",
+"f"
+],
+"syl": [
+"vijf"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 6,
+"rhyme": "ijf",
+"first": "v",
+"last": "f",
+"pos": "num",
+"pic": "vijf"
+},
+{
+"w": "vinger",
+"g": [
+"v",
+"i",
+"n",
+"g",
+"e",
+"r"
+],
+"syl": [
+"vin",
+"ger"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 6,
+"rhyme": "inger",
+"first": "v",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "vinger"
+},
+{
+"w": "vlag",
+"g": [
+"v",
+"l",
+"a",
+"g"
+],
+"syl": [
+"vlag"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"plaatsen"
+],
+"group": 6,
+"rhyme": "ach",
+"first": "v",
+"last": "ch",
+"pos": "noun",
+"pic": "vlag"
+},
+{
+"w": "vleermuis",
+"g": [
+"v",
+"l",
+"ee",
+"r",
+"m",
+"ui",
+"s"
+],
+"syl": [
+"vleer",
+"muis"
+],
+"art": "de",
+"theme": [
+"dieren",
+"vogels"
+],
+"group": 6,
+"rhyme": "eermuis",
+"first": "v",
+"last": "s",
+"pos": "noun",
+"pic": "vleermuis"
+},
+{
+"w": "vlieg",
+"g": [
+"v",
+"l",
+"ie",
+"g"
+],
+"syl": [
+"vlieg"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 6,
+"rhyme": "iech",
+"first": "v",
+"last": "ch",
+"pos": "noun",
+"pic": "vlieg"
+},
+{
+"w": "vlieger",
+"g": [
+"v",
+"l",
+"ie",
+"g",
+"e",
+"r"
+],
+"syl": [
+"vlie",
+"ger"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"natuur"
+],
+"group": 6,
+"rhyme": "ieger",
+"first": "v",
+"last": "r",
+"pos": "noun",
+"pic": "vlieger"
+},
+{
+"w": "vliegtuig",
+"g": [
+"v",
+"l",
+"ie",
+"g",
+"t",
+"ui",
+"g"
+],
+"syl": [
+"vlieg",
+"tuig"
+],
+"art": "het",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "iegtuich",
+"first": "v",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "vliegtuig"
+},
+{
+"w": "vogel",
+"g": [
+"v",
+"o",
+"g",
+"e",
+"l"
+],
+"syl": [
+"vo",
+"gel"
+],
+"art": "de",
+"theme": [
+"vogels",
+"dieren"
+],
+"group": 6,
+"rhyme": "ogel",
+"first": "v",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "vogel"
+},
+{
+"w": "wafel",
+"g": [
+"w",
+"a",
+"f",
+"e",
+"l"
+],
+"syl": [
+"wa",
+"fel"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 6,
+"rhyme": "afel",
+"first": "w",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "wafel"
+},
+{
+"w": "weg",
+"g": [
+"w",
+"e",
+"g"
+],
+"syl": [
+"weg"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 6,
+"rhyme": "ech",
+"first": "w",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "weg"
+},
+{
+"w": "wolf",
+"g": [
+"w",
+"o",
+"l",
+"f"
+],
+"syl": [
+"wolf"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 6,
+"rhyme": "olf",
+"first": "w",
+"last": "f",
+"pos": "noun",
+"pic": "wolf"
+},
+{
+"w": "zaag",
+"g": [
+"z",
+"aa",
+"g"
+],
+"syl": [
+"zaag"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 6,
+"rhyme": "aach",
+"first": "z",
+"last": "ch",
+"irr": true,
+"pos": "noun",
+"pic": "zaag"
+},
+{
+"w": "zanger",
+"g": [
+"z",
+"a",
+"n",
+"g",
+"e",
+"r"
+],
+"syl": [
+"zan",
+"ger"
+],
+"art": "de",
+"theme": [
+"beroepen",
+"muziek"
+],
+"group": 6,
+"rhyme": "anger",
+"first": "z",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "zanger"
+},
+{
+"w": "zeilboot",
+"g": [
+"z",
+"ei",
+"l",
+"b",
+"oo",
+"t"
+],
+"syl": [
+"zeil",
+"boot"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"zee"
+],
+"group": 6,
+"rhyme": "ijlboot",
+"first": "z",
+"last": "t",
+"pos": "noun",
+"pic": "zeilboot",
+"alt": [
+"boot"
+]
+},
+{
+"w": "ziekenhuis",
+"g": [
+"z",
+"ie",
+"k",
+"e",
+"n",
+"h",
+"ui",
+"s"
+],
+"syl": [
+"zie",
+"ken",
+"huis"
+],
+"art": "het",
+"theme": [
+"plaatsen"
+],
+"group": 6,
+"rhyme": "iekenhuis",
+"first": "z",
+"last": "s",
+"pos": "noun",
+"pic": "ziekenhuis"
+},
+{
+"w": "acht",
+"g": [
+"a",
+"ch",
+"t"
+],
+"syl": [
+"acht"
+],
+"art": null,
+"theme": [
+"getallen"
+],
+"group": 7,
+"rhyme": "acht",
+"first": "a",
+"last": "t",
+"pos": "num",
+"pic": "acht"
+},
+{
+"w": "achtbaan",
+"g": [
+"a",
+"ch",
+"t",
+"b",
+"aa",
+"n"
+],
+"syl": [
+"acht",
+"baan"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"plaatsen"
+],
+"group": 7,
+"rhyme": "achtbaan",
+"first": "a",
+"last": "n",
+"pos": "noun",
+"pic": "achtbaan"
+},
+{
+"w": "balletschoen",
+"g": [
+"b",
+"a",
+"l",
+"l",
+"e",
+"t",
+"sch",
+"oe",
+"n"
+],
+"syl": [
+"bal",
+"let",
+"schoen"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 7,
+"rhyme": "oen",
+"first": "b",
+"last": "n",
+"pos": "noun",
+"pic": "balletschoen",
+"alt": [
+"schoen"
+]
+},
+{
+"w": "bang",
+"g": [
+"b",
+"a",
+"ng"
+],
+"syl": [
+"bang"
+],
+"art": null,
+"theme": [
+"gevoelens"
+],
+"group": 7,
+"rhyme": "ang",
+"first": "b",
+"last": "ng",
+"pos": "adj",
+"pic": "bang",
+"alt": [
+"angstig"
+]
+},
+{
+"w": "bank",
+"g": [
+"b",
+"a",
+"nk"
+],
+"syl": [
+"bank"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 7,
+"rhyme": "ank",
+"first": "b",
+"last": "nk",
+"pos": "noun",
+"pic": "bank",
+"alt": [
+"sofa"
+]
+},
+{
+"w": "bankbiljet",
+"g": [
+"b",
+"a",
+"nk",
+"b",
+"i",
+"l",
+"j",
+"e",
+"t"
+],
+"syl": [
+"bank",
+"bil",
+"jet"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 7,
+"rhyme": "et",
+"first": "b",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "bankbiljet",
+"alt": [
+"euro"
+]
+},
+{
+"w": "denken",
+"g": [
+"d",
+"e",
+"nk",
+"e",
+"n"
+],
+"syl": [
+"den",
+"ken"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 7,
+"rhyme": "enken",
+"first": "d",
+"last": "n",
+"pos": "verb",
+"pic": "denken"
+},
+{
+"w": "dicht",
+"g": [
+"d",
+"i",
+"ch",
+"t"
+],
+"syl": [
+"dicht"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 7,
+"rhyme": "icht",
+"first": "d",
+"last": "t",
+"pos": "other",
+"pic": "dicht",
+"alt": [
+"slot"
+]
+},
+{
+"w": "douche",
+"g": [
+"d",
+"ou",
+"ch",
+"e"
+],
+"syl": [
+"dou",
+"che"
+],
+"art": "de",
+"theme": [
+"huis",
+"lichaam"
+],
+"group": 7,
+"rhyme": "ouche",
+"first": "d",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "douche"
+},
+{
+"w": "handschoen",
+"g": [
+"h",
+"a",
+"n",
+"d",
+"sch",
+"oe",
+"n"
+],
+"syl": [
+"hand",
+"schoen"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 7,
+"rhyme": "oen",
+"first": "h",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "handschoen"
+},
+{
+"w": "honing",
+"g": [
+"h",
+"o",
+"n",
+"i",
+"ng"
+],
+"syl": [
+"ho",
+"ning"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 7,
+"rhyme": "oning",
+"first": "h",
+"last": "ng",
+"irr": true,
+"pos": "noun",
+"pic": "honing"
+},
+{
+"w": "honkbal",
+"g": [
+"h",
+"o",
+"nk",
+"b",
+"a",
+"l"
+],
+"syl": [
+"honk",
+"bal"
+],
+"art": "het",
+"theme": [
+"sport"
+],
+"group": 7,
+"rhyme": "onkbal",
+"first": "h",
+"last": "l",
+"pos": "noun",
+"pic": "honkbal",
+"alt": [
+"bal"
+]
+},
+{
+"w": "inktvis",
+"g": [
+"i",
+"nk",
+"t",
+"v",
+"i",
+"s"
+],
+"syl": [
+"inkt",
+"vis"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 7,
+"rhyme": "inktvis",
+"first": "i",
+"last": "s",
+"pos": "noun",
+"pic": "inktvis",
+"alt": [
+"octopus"
+]
+},
+{
+"w": "juichen",
+"g": [
+"j",
+"ui",
+"ch",
+"e",
+"n"
+],
+"syl": [
+"jui",
+"chen"
+],
+"art": null,
+"theme": [
+"acties"
+],
+"group": 7,
+"rhyme": "uichen",
+"first": "j",
+"last": "n",
+"pos": "verb",
+"pic": "juichen",
+"alt": [
+"hoera"
+]
+},
+{
+"w": "ketting",
+"g": [
+"k",
+"e",
+"t",
+"t",
+"i",
+"ng"
+],
+"syl": [
+"ket",
+"ting"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 7,
+"rhyme": "etting",
+"first": "k",
+"last": "ng",
+"pos": "noun",
+"pic": "ketting"
+},
+{
+"w": "koning",
+"g": [
+"k",
+"o",
+"n",
+"i",
+"ng"
+],
+"syl": [
+"ko",
+"ning"
+],
+"art": "de",
+"theme": [
+"mensen",
+"sprookjes"
+],
+"group": 7,
+"rhyme": "oning",
+"first": "k",
+"last": "ng",
+"irr": true,
+"pos": "noun",
+"pic": "koning"
+},
+{
+"w": "krakeling",
+"g": [
+"k",
+"r",
+"a",
+"k",
+"e",
+"l",
+"i",
+"ng"
+],
+"syl": [
+"kra",
+"ke",
+"ling"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 7,
+"rhyme": "akeling",
+"first": "k",
+"last": "ng",
+"irr": true,
+"pos": "noun",
+"pic": "krakeling"
+},
+{
+"w": "lachen",
+"g": [
+"l",
+"a",
+"ch",
+"e",
+"n"
+],
+"syl": [
+"la",
+"chen"
+],
+"art": null,
+"theme": [
+"acties",
+"gevoelens"
+],
+"group": 7,
+"rhyme": "achen",
+"first": "l",
+"last": "n",
+"irr": true,
+"pos": "verb",
+"pic": "lachen",
+"alt": [
+"lol"
+]
+},
+{
+"w": "langhals",
+"g": [
+"l",
+"a",
+"ng",
+"h",
+"a",
+"l",
+"s"
+],
+"syl": [
+"lang",
+"hals"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 7,
+"rhyme": "als",
+"first": "l",
+"last": "s",
+"pos": "noun",
+"pic": "langhals",
+"alt": [
+"dinosaurus"
+]
+},
+{
+"w": "langzaam",
+"g": [
+"l",
+"a",
+"ng",
+"z",
+"aa",
+"m"
+],
+"syl": [
+"lang",
+"zaam"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 7,
+"rhyme": "angzaam",
+"first": "l",
+"last": "m",
+"pos": "other",
+"pic": "langzaam",
+"alt": [
+"slak"
+]
+},
+{
+"w": "leerling",
+"g": [
+"l",
+"ee",
+"r",
+"l",
+"i",
+"ng"
+],
+"syl": [
+"leer",
+"ling"
+],
+"art": "de",
+"theme": [
+"school",
+"mensen"
+],
+"group": 7,
+"rhyme": "eerling",
+"first": "l",
+"last": "ng",
+"pos": "noun",
+"pic": "leerling",
+"alt": [
+"kind"
+]
+},
+{
+"w": "licht",
+"g": [
+"l",
+"i",
+"ch",
+"t"
+],
+"syl": [
+"licht"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 7,
+"rhyme": "icht",
+"first": "l",
+"last": "t",
+"pos": "other",
+"pic": "licht",
+"alt": [
+"lamp"
+]
+},
+{
+"w": "links",
+"g": [
+"l",
+"i",
+"nk",
+"s"
+],
+"syl": [
+"links"
+],
+"art": null,
+"theme": [
+"richtingen"
+],
+"group": 7,
+"rhyme": "inks",
+"first": "l",
+"last": "s",
+"pos": "other",
+"pic": "links"
+},
+{
+"w": "long",
+"g": [
+"l",
+"o",
+"ng"
+],
+"syl": [
+"long"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 7,
+"rhyme": "ong",
+"first": "l",
+"last": "ng",
+"pos": "noun",
+"pic": "long"
+},
+{
+"w": "lucht",
+"g": [
+"l",
+"u",
+"ch",
+"t"
+],
+"syl": [
+"lucht"
+],
+"art": "de",
+"theme": [
+"natuur",
+"weer"
+],
+"group": 7,
+"rhyme": "ucht",
+"first": "l",
+"last": "t",
+"pos": "noun",
+"pic": "lucht"
+},
+{
+"w": "nacht",
+"g": [
+"n",
+"a",
+"ch",
+"t"
+],
+"syl": [
+"nacht"
+],
+"art": "de",
+"theme": [
+"tijd",
+"natuur"
+],
+"group": 7,
+"rhyme": "acht",
+"first": "n",
+"last": "t",
+"pos": "noun",
+"pic": "nacht",
+"alt": [
+"donker"
+]
+},
+{
+"w": "ochtend",
+"g": [
+"o",
+"ch",
+"t",
+"e",
+"n",
+"d"
+],
+"syl": [
+"och",
+"tend"
+],
+"art": "de",
+"theme": [
+"tijd"
+],
+"group": 7,
+"rhyme": "ochtent",
+"first": "o",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "ochtend",
+"alt": [
+"morgen"
+]
+},
+{
+"w": "parachute",
+"g": [
+"p",
+"a",
+"r",
+"a",
+"ch",
+"u",
+"t",
+"e"
+],
+"syl": [
+"pa",
+"ra",
+"chu",
+"te"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 7,
+"rhyme": "arachute",
+"first": "p",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "parachute"
+},
+{
+"w": "pudding",
+"g": [
+"p",
+"u",
+"d",
+"d",
+"i",
+"ng"
+],
+"syl": [
+"pud",
+"ding"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 7,
+"rhyme": "udding",
+"first": "p",
+"last": "ng",
+"pos": "noun",
+"pic": "pudding"
+},
+{
+"w": "rechts",
+"g": [
+"r",
+"e",
+"ch",
+"t",
+"s"
+],
+"syl": [
+"rechts"
+],
+"art": null,
+"theme": [
+"richtingen"
+],
+"group": 7,
+"rhyme": "echts",
+"first": "r",
+"last": "s",
+"pos": "other",
+"pic": "rechts"
+},
+{
+"w": "ring",
+"g": [
+"r",
+"i",
+"ng"
+],
+"syl": [
+"ring"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 7,
+"rhyme": "ing",
+"first": "r",
+"last": "ng",
+"pos": "noun",
+"pic": "ring"
+},
+{
+"w": "rolschaats",
+"g": [
+"r",
+"o",
+"l",
+"sch",
+"aa",
+"t",
+"s"
+],
+"syl": [
+"rol",
+"schaats"
+],
+"art": "de",
+"theme": [
+"sport"
+],
+"group": 7,
+"rhyme": "aats",
+"first": "r",
+"last": "s",
+"pos": "noun",
+"pic": "rolschaats",
+"alt": [
+"schaats"
+]
+},
+{
+"w": "schaap",
+"g": [
+"sch",
+"aa",
+"p"
+],
+"syl": [
+"schaap"
+],
+"art": "het",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 7,
+"rhyme": "aap",
+"first": "sch",
+"last": "p",
+"pos": "noun",
+"pic": "schaap",
+"alt": [
+"lam"
+]
+},
+{
+"w": "schaar",
+"g": [
+"sch",
+"aa",
+"r"
+],
+"syl": [
+"schaar"
+],
+"art": "de",
+"theme": [
+"school",
+"huis"
+],
+"group": 7,
+"rhyme": "aar",
+"first": "sch",
+"last": "r",
+"pos": "noun",
+"pic": "schaar"
+},
+{
+"w": "schaats",
+"g": [
+"sch",
+"aa",
+"t",
+"s"
+],
+"syl": [
+"schaats"
+],
+"art": "de",
+"theme": [
+"sport"
+],
+"group": 7,
+"rhyme": "aats",
+"first": "sch",
+"last": "s",
+"pos": "noun",
+"pic": "schaats"
+},
+{
+"w": "schelp",
+"g": [
+"sch",
+"e",
+"l",
+"p"
+],
+"syl": [
+"schelp"
+],
+"art": "de",
+"theme": [
+"zee"
+],
+"group": 7,
+"rhyme": "elp",
+"first": "sch",
+"last": "p",
+"pos": "noun",
+"pic": "schelp"
+},
+{
+"w": "schep",
+"g": [
+"sch",
+"e",
+"p"
+],
+"syl": [
+"schep"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 7,
+"rhyme": "ep",
+"first": "sch",
+"last": "p",
+"pos": "noun",
+"pic": "schep"
+},
+{
+"w": "schilder",
+"g": [
+"sch",
+"i",
+"l",
+"d",
+"e",
+"r"
+],
+"syl": [
+"schil",
+"der"
+],
+"art": "de",
+"theme": [
+"beroepen"
+],
+"group": 7,
+"rhyme": "ilder",
+"first": "sch",
+"last": "r",
+"pos": "noun",
+"pic": "schilder",
+"alt": [
+"kunstenaar"
+]
+},
+{
+"w": "schilderij",
+"g": [
+"sch",
+"i",
+"l",
+"d",
+"e",
+"r",
+"ij"
+],
+"syl": [
+"schil",
+"de",
+"rij"
+],
+"art": "het",
+"theme": [
+"huis"
+],
+"group": 7,
+"rhyme": "ilderij",
+"first": "sch",
+"last": "ij",
+"irr": true,
+"pos": "noun",
+"pic": "schilderij",
+"alt": [
+"kleurplaat"
+]
+},
+{
+"w": "schildpad",
+"g": [
+"sch",
+"i",
+"l",
+"d",
+"p",
+"a",
+"d"
+],
+"syl": [
+"schild",
+"pad"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 7,
+"rhyme": "ildpat",
+"first": "sch",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "schildpad",
+"alt": []
+},
+{
+"w": "schip",
+"g": [
+"sch",
+"i",
+"p"
+],
+"syl": [
+"schip"
+],
+"art": "het",
+"theme": [
+"voertuigen",
+"zee"
+],
+"group": 7,
+"rhyme": "ip",
+"first": "sch",
+"last": "p",
+"pos": "noun",
+"pic": "schip",
+"alt": [
+"boot"
+]
+},
+{
+"w": "schoen",
+"g": [
+"sch",
+"oe",
+"n"
+],
+"syl": [
+"schoen"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 7,
+"rhyme": "oen",
+"first": "sch",
+"last": "n",
+"pos": "noun",
+"pic": "schoen"
+},
+{
+"w": "schommel",
+"g": [
+"sch",
+"o",
+"m",
+"m",
+"e",
+"l"
+],
+"syl": [
+"schom",
+"mel"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"plaatsen"
+],
+"group": 7,
+"rhyme": "ommel",
+"first": "sch",
+"last": "l",
+"pos": "noun",
+"pic": "schommel"
+},
+{
+"w": "school",
+"g": [
+"sch",
+"oo",
+"l"
+],
+"syl": [
+"school"
+],
+"art": "de",
+"theme": [
+"plaatsen",
+"school"
+],
+"group": 7,
+"rhyme": "ool",
+"first": "sch",
+"last": "l",
+"pos": "noun",
+"pic": "school"
+},
+{
+"w": "schrift",
+"g": [
+"sch",
+"r",
+"i",
+"f",
+"t"
+],
+"syl": [
+"schrift"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 7,
+"rhyme": "ift",
+"first": "sch",
+"last": "t",
+"pos": "noun",
+"pic": "schrift"
+},
+{
+"w": "schrijven",
+"g": [
+"sch",
+"r",
+"ij",
+"v",
+"e",
+"n"
+],
+"syl": [
+"schrij",
+"ven"
+],
+"art": null,
+"theme": [
+"acties",
+"school"
+],
+"group": 7,
+"rhyme": "ijven",
+"first": "sch",
+"last": "n",
+"pos": "verb",
+"pic": "schrijven"
+},
+{
+"w": "schroef",
+"g": [
+"sch",
+"r",
+"oe",
+"f"
+],
+"syl": [
+"schroef"
+],
+"art": "de",
+"theme": [
+"gereedschap"
+],
+"group": 7,
+"rhyme": "oef",
+"first": "sch",
+"last": "f",
+"pos": "noun",
+"pic": "schroef"
+},
+{
+"w": "schuur",
+"g": [
+"sch",
+"uu",
+"r"
+],
+"syl": [
+"schuur"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"plaatsen"
+],
+"group": 7,
+"rhyme": "uur",
+"first": "sch",
+"last": "r",
+"pos": "noun",
+"pic": "schuur"
+},
+{
+"w": "slang",
+"g": [
+"s",
+"l",
+"a",
+"ng"
+],
+"syl": [
+"slang"
+],
+"art": "de",
+"theme": [
+"dieren"
+],
+"group": 7,
+"rhyme": "ang",
+"first": "s",
+"last": "ng",
+"pos": "noun",
+"pic": "slang"
+},
+{
+"w": "slecht",
+"g": [
+"s",
+"l",
+"e",
+"ch",
+"t"
+],
+"syl": [
+"slecht"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 7,
+"rhyme": "echt",
+"first": "s",
+"last": "t",
+"pos": "other",
+"pic": "slecht"
+},
+{
+"w": "sportschoen",
+"g": [
+"s",
+"p",
+"o",
+"r",
+"t",
+"sch",
+"oe",
+"n"
+],
+"syl": [
+"sport",
+"schoen"
+],
+"art": "de",
+"theme": [
+"kleding"
+],
+"group": 7,
+"rhyme": "oen",
+"first": "s",
+"last": "n",
+"pos": "noun",
+"pic": "sportschoen",
+"alt": [
+"schoen"
+]
+},
+{
+"w": "sprinkhaan",
+"g": [
+"s",
+"p",
+"r",
+"i",
+"nk",
+"h",
+"aa",
+"n"
+],
+"syl": [
+"sprink",
+"haan"
+],
+"art": "de",
+"theme": [
+"insecten"
+],
+"group": 7,
+"rhyme": "inkhaan",
+"first": "s",
+"last": "n",
+"pos": "noun",
+"pic": "sprinkhaan",
+"alt": [
+"krekel"
+]
+},
+{
+"w": "stinkdier",
+"g": [
+"s",
+"t",
+"i",
+"nk",
+"d",
+"ie",
+"r"
+],
+"syl": [
+"stink",
+"dier"
+],
+"art": "het",
+"theme": [
+"dieren"
+],
+"group": 7,
+"rhyme": "inkdier",
+"first": "s",
+"last": "r",
+"pos": "noun",
+"pic": "stinkdier"
+},
+{
+"w": "stoplicht",
+"g": [
+"s",
+"t",
+"o",
+"p",
+"l",
+"i",
+"ch",
+"t"
+],
+"syl": [
+"stop",
+"licht"
+],
+"art": "het",
+"theme": [
+"voertuigen"
+],
+"group": 7,
+"rhyme": "oplicht",
+"first": "s",
+"last": "t",
+"pos": "noun",
+"pic": "stoplicht",
+"alt": [
+"verkeerslicht"
+]
+},
+{
+"w": "tankstation",
+"g": [
+"t",
+"a",
+"nk",
+"s",
+"t",
+"a",
+"t",
+"i",
+"o",
+"n"
+],
+"syl": [
+"tank",
+"sta",
+"tion"
+],
+"art": "het",
+"theme": [
+"voertuigen"
+],
+"group": 7,
+"rhyme": "ankstation",
+"first": "t",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "tankstation",
+"alt": [
+"benzinepomp"
+]
+},
+{
+"w": "tankwagen",
+"g": [
+"t",
+"a",
+"nk",
+"w",
+"a",
+"g",
+"e",
+"n"
+],
+"syl": [
+"tank",
+"wa",
+"gen"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 7,
+"rhyme": "ankwagen",
+"first": "t",
+"last": "n",
+"pos": "noun",
+"pic": "tankwagen",
+"alt": [
+"vrachtwagen"
+]
+},
+{
+"w": "tong",
+"g": [
+"t",
+"o",
+"ng"
+],
+"syl": [
+"tong"
+],
+"art": "de",
+"theme": [
+"lichaam"
+],
+"group": 7,
+"rhyme": "ong",
+"first": "t",
+"last": "ng",
+"pos": "noun",
+"pic": "tong"
+},
+{
+"w": "vinkje",
+"g": [
+"v",
+"i",
+"nk",
+"j",
+"e"
+],
+"syl": [
+"vink",
+"je"
+],
+"art": "het",
+"theme": [
+"school"
+],
+"group": 7,
+"rhyme": "inkje",
+"first": "v",
+"last": "e",
+"pos": "noun",
+"pic": "vinkje",
+"alt": [
+"goed"
+]
+},
+{
+"w": "vrachtwagen",
+"g": [
+"v",
+"r",
+"a",
+"ch",
+"t",
+"w",
+"a",
+"g",
+"e",
+"n"
+],
+"syl": [
+"vracht",
+"wa",
+"gen"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 7,
+"rhyme": "achtwagen",
+"first": "v",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "vrachtwagen"
+},
+{
+"w": "winkel",
+"g": [
+"w",
+"i",
+"nk",
+"e",
+"l"
+],
+"syl": [
+"win",
+"kel"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 7,
+"rhyme": "inkel",
+"first": "w",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "winkel"
+},
+{
+"w": "winkelwagen",
+"g": [
+"w",
+"i",
+"nk",
+"e",
+"l",
+"w",
+"a",
+"g",
+"e",
+"n"
+],
+"syl": [
+"win",
+"kel",
+"wa",
+"gen"
+],
+"art": "de",
+"theme": [
+"huis",
+"voertuigen"
+],
+"group": 7,
+"rhyme": "agen",
+"first": "w",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "winkelwagen"
+},
+{
+"w": "zacht",
+"g": [
+"z",
+"a",
+"ch",
+"t"
+],
+"syl": [
+"zacht"
+],
+"art": null,
+"theme": [
+"woordjes"
+],
+"group": 7,
+"rhyme": "acht",
+"first": "z",
+"last": "t",
+"pos": "other",
+"pic": "zacht",
+"alt": [
+"zachtjes"
+]
+},
+{
+"w": "zonsopgang",
+"g": [
+"z",
+"o",
+"n",
+"s",
+"o",
+"p",
+"g",
+"a",
+"ng"
+],
+"syl": [
+"zons",
+"op",
+"gang"
+],
+"art": "de",
+"theme": [
+"natuur",
+"tijd"
+],
+"group": 7,
+"rhyme": "onsopgang",
+"first": "z",
+"last": "ng",
+"pos": "noun",
+"pic": "zonsopgang",
+"alt": [
+"zonsopkomst"
+]
+},
+{
+"w": "ambulance",
+"g": [
+"a",
+"m",
+"b",
+"u",
+"l",
+"a",
+"n",
+"c",
+"e"
+],
+"syl": [
+"am",
+"bu",
+"lan",
+"ce"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 8,
+"rhyme": "ambulanke",
+"first": "a",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "ambulance"
+},
+{
+"w": "avocado",
+"g": [
+"a",
+"v",
+"o",
+"c",
+"a",
+"d",
+"o"
+],
+"syl": [
+"a",
+"vo",
+"ca",
+"do"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 8,
+"rhyme": "ado",
+"first": "a",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "avocado"
+},
+{
+"w": "baby",
+"g": [
+"b",
+"a",
+"b",
+"y"
+],
+"syl": [
+"ba",
+"by"
+],
+"art": "de",
+"theme": [
+"mensen"
+],
+"group": 8,
+"rhyme": "abie",
+"first": "b",
+"last": "ie",
+"irr": true,
+"pos": "noun",
+"pic": "baby"
+},
+{
+"w": "bioscoop",
+"g": [
+"b",
+"i",
+"o",
+"s",
+"c",
+"oo",
+"p"
+],
+"syl": [
+"bi",
+"os",
+"coop"
+],
+"art": "de",
+"theme": [
+"plaatsen"
+],
+"group": 8,
+"rhyme": "oop",
+"first": "b",
+"last": "p",
+"irr": true,
+"pos": "noun",
+"pic": "bioscoop"
+},
+{
+"w": "broccoli",
+"g": [
+"b",
+"r",
+"o",
+"c",
+"c",
+"o",
+"l",
+"i"
+],
+"syl": [
+"broc",
+"co",
+"li"
+],
+"art": "de",
+"theme": [
+"groente",
+"eten"
+],
+"group": 8,
+"rhyme": "okkoli",
+"first": "b",
+"last": "i",
+"irr": true,
+"pos": "noun",
+"pic": "broccoli"
+},
+{
+"w": "cactus",
+"g": [
+"c",
+"a",
+"c",
+"t",
+"u",
+"s"
+],
+"syl": [
+"cac",
+"tus"
+],
+"art": "de",
+"theme": [
+"natuur",
+"planten"
+],
+"group": 8,
+"rhyme": "aktus",
+"first": "k",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "cactus"
+},
+{
+"w": "cadeau",
+"g": [
+"c",
+"a",
+"d",
+"e",
+"au"
+],
+"syl": [
+"ca",
+"deau"
+],
+"art": "het",
+"theme": [
+"feest"
+],
+"group": 8,
+"rhyme": "eou",
+"first": "k",
+"last": "ou",
+"irr": true,
+"pos": "noun",
+"pic": "cadeau"
+},
+{
+"w": "camera",
+"g": [
+"c",
+"a",
+"m",
+"e",
+"r",
+"a"
+],
+"syl": [
+"ca",
+"me",
+"ra"
+],
+"art": "de",
+"theme": [
+"huis"
+],
+"group": 8,
+"rhyme": "amera",
+"first": "k",
+"last": "a",
+"irr": true,
+"pos": "noun",
+"pic": "camera",
+"alt": [
+"fototoestel"
+]
+},
+{
+"w": "chocolade",
+"g": [
+"ch",
+"o",
+"c",
+"o",
+"l",
+"a",
+"d",
+"e"
+],
+"syl": [
+"cho",
+"co",
+"la",
+"de"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 8,
+"rhyme": "ade",
+"first": "ch",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "chocolade",
+"alt": [
+"chocola"
+]
+},
+{
+"w": "circus",
+"g": [
+"c",
+"i",
+"r",
+"c",
+"u",
+"s"
+],
+"syl": [
+"cir",
+"cus"
+],
+"art": "het",
+"theme": [
+"plaatsen",
+"feest"
+],
+"group": 8,
+"rhyme": "irkus",
+"first": "k",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "circus"
+},
+{
+"w": "cirkel",
+"g": [
+"c",
+"i",
+"r",
+"k",
+"e",
+"l"
+],
+"syl": [
+"cir",
+"kel"
+],
+"art": "de",
+"theme": [
+"vormen"
+],
+"group": 8,
+"rhyme": "irkel",
+"first": "k",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "cirkel",
+"alt": [
+"rond"
+]
+},
+{
+"w": "citroen",
+"g": [
+"c",
+"i",
+"t",
+"r",
+"oe",
+"n"
+],
+"syl": [
+"ci",
+"troen"
+],
+"art": "de",
+"theme": [
+"fruit",
+"eten"
+],
+"group": 8,
+"rhyme": "itroen",
+"first": "k",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "citroen"
+},
+{
+"w": "clown",
+"g": [
+"c",
+"l",
+"o",
+"w",
+"n"
+],
+"syl": [
+"clown"
+],
+"art": "de",
+"theme": [
+"mensen",
+"feest"
+],
+"group": 8,
+"rhyme": "own",
+"first": "k",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "clown"
+},
+{
+"w": "computer",
+"g": [
+"c",
+"o",
+"m",
+"p",
+"u",
+"t",
+"e",
+"r"
+],
+"syl": [
+"com",
+"pu",
+"ter"
+],
+"art": "de",
+"theme": [
+"huis",
+"school"
+],
+"group": 8,
+"rhyme": "omputer",
+"first": "k",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "computer"
+},
+{
+"w": "croissant",
+"g": [
+"c",
+"r",
+"o",
+"i",
+"s",
+"s",
+"a",
+"n",
+"t"
+],
+"syl": [
+"crois",
+"sant"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 8,
+"rhyme": "asan",
+"first": "k",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "croissant"
+},
+{
+"w": "cupcake",
+"g": [
+"c",
+"u",
+"p",
+"c",
+"a",
+"k",
+"e"
+],
+"syl": [
+"cup",
+"cake"
+],
+"art": "de",
+"theme": [
+"eten",
+"feest"
+],
+"group": 8,
+"rhyme": "upkake",
+"first": "k",
+"last": "e",
+"irr": true,
+"pos": "noun",
+"pic": "cupcake",
+"alt": [
+"taartje",
+"muffin"
+]
+},
+{
+"w": "lolly",
+"g": [
+"l",
+"o",
+"l",
+"l",
+"y"
+],
+"syl": [
+"lol",
+"ly"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 8,
+"rhyme": "ollie",
+"first": "l",
+"last": "ie",
+"irr": true,
+"pos": "noun",
+"pic": "lolly"
+},
+{
+"w": "microfoon",
+"g": [
+"m",
+"i",
+"c",
+"r",
+"o",
+"f",
+"oo",
+"n"
+],
+"syl": [
+"mi",
+"cro",
+"foon"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 8,
+"rhyme": "oon",
+"first": "m",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "microfoon"
+},
+{
+"w": "microscoop",
+"g": [
+"m",
+"i",
+"c",
+"r",
+"o",
+"s",
+"c",
+"oo",
+"p"
+],
+"syl": [
+"mi",
+"cro",
+"scoop"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 8,
+"rhyme": "oop",
+"first": "m",
+"last": "p",
+"irr": true,
+"pos": "noun",
+"pic": "microscoop"
+},
+{
+"w": "octopus",
+"g": [
+"o",
+"c",
+"t",
+"o",
+"p",
+"u",
+"s"
+],
+"syl": [
+"oc",
+"to",
+"pus"
+],
+"art": "de",
+"theme": [
+"zee",
+"dieren"
+],
+"group": 8,
+"rhyme": "oktopus",
+"first": "o",
+"last": "s",
+"irr": true,
+"pos": "noun",
+"pic": "octopus",
+"alt": [
+"inktvis"
+]
+},
+{
+"w": "paperclip",
+"g": [
+"p",
+"a",
+"p",
+"e",
+"r",
+"c",
+"l",
+"i",
+"p"
+],
+"syl": [
+"pa",
+"per",
+"clip"
+],
+"art": "de",
+"theme": [
+"school"
+],
+"group": 8,
+"rhyme": "aperklip",
+"first": "p",
+"last": "p",
+"irr": true,
+"pos": "noun",
+"pic": "paperclip"
+},
+{
+"w": "pony",
+"g": [
+"p",
+"o",
+"n",
+"y"
+],
+"syl": [
+"po",
+"ny"
+],
+"art": "de",
+"theme": [
+"boerderij",
+"dieren"
+],
+"group": 8,
+"rhyme": "onie",
+"first": "p",
+"last": "ie",
+"irr": true,
+"pos": "noun",
+"pic": "pony",
+"alt": [
+"paard"
+]
+},
+{
+"w": "popcorn",
+"g": [
+"p",
+"o",
+"p",
+"c",
+"o",
+"r",
+"n"
+],
+"syl": [
+"pop",
+"corn"
+],
+"art": "de",
+"theme": [
+"eten"
+],
+"group": 8,
+"rhyme": "opkorn",
+"first": "p",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "popcorn"
+},
+{
+"w": "raceauto",
+"g": [
+"r",
+"a",
+"c",
+"e",
+"au",
+"t",
+"o"
+],
+"syl": [
+"race",
+"au",
+"to"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 8,
+"rhyme": "akeouto",
+"first": "r",
+"last": "o",
+"irr": true,
+"pos": "noun",
+"pic": "raceauto",
+"alt": [
+"auto"
+]
+},
+{
+"w": "saxofoon",
+"g": [
+"s",
+"a",
+"x",
+"o",
+"f",
+"oo",
+"n"
+],
+"syl": [
+"sa",
+"xo",
+"foon"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 8,
+"rhyme": "oon",
+"first": "s",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "saxofoon"
+},
+{
+"w": "spelcomputer",
+"g": [
+"s",
+"p",
+"e",
+"l",
+"c",
+"o",
+"m",
+"p",
+"u",
+"t",
+"e",
+"r"
+],
+"syl": [
+"spel",
+"com",
+"pu",
+"ter"
+],
+"art": "de",
+"theme": [
+"speelgoed",
+"huis"
+],
+"group": 8,
+"rhyme": "elkomputer",
+"first": "s",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "spelcomputer",
+"alt": [
+"game"
+]
+},
+{
+"w": "taxi",
+"g": [
+"t",
+"a",
+"x",
+"i"
+],
+"syl": [
+"ta",
+"xi"
+],
+"art": "de",
+"theme": [
+"voertuigen"
+],
+"group": 8,
+"rhyme": "axi",
+"first": "t",
+"last": "i",
+"irr": true,
+"pos": "noun",
+"pic": "taxi"
+},
+{
+"w": "tractor",
+"g": [
+"t",
+"r",
+"a",
+"c",
+"t",
+"o",
+"r"
+],
+"syl": [
+"trac",
+"tor"
+],
+"art": "de",
+"theme": [
+"voertuigen",
+"boerderij"
+],
+"group": 8,
+"rhyme": "aktor",
+"first": "t",
+"last": "r",
+"irr": true,
+"pos": "noun",
+"pic": "tractor"
+},
+{
+"w": "volleybal",
+"g": [
+"v",
+"o",
+"l",
+"l",
+"e",
+"y",
+"b",
+"a",
+"l"
+],
+"syl": [
+"vol",
+"ley",
+"bal"
+],
+"art": "de",
+"theme": [
+"sport"
+],
+"group": 8,
+"rhyme": "olleiebal",
+"first": "v",
+"last": "l",
+"irr": true,
+"pos": "noun",
+"pic": "volleybal",
+"alt": [
+"bal"
+]
+},
+{
+"w": "xylofoon",
+"g": [
+"x",
+"y",
+"l",
+"o",
+"f",
+"oo",
+"n"
+],
+"syl": [
+"xy",
+"lo",
+"foon"
+],
+"art": "de",
+"theme": [
+"muziek"
+],
+"group": 8,
+"rhyme": "oon",
+"first": "x",
+"last": "n",
+"irr": true,
+"pos": "noun",
+"pic": "xylofoon"
+},
+{
+"w": "yoghurt",
+"g": [
+"y",
+"o",
+"g",
+"h",
+"u",
+"r",
+"t"
+],
+"syl": [
+"yo",
+"ghurt"
+],
+"art": "de",
+"theme": [
+"eten",
+"drinken"
+],
+"group": 8,
+"rhyme": "ieoghurt",
+"first": "ie",
+"last": "t",
+"irr": true,
+"pos": "noun",
+"pic": "yoghurt"
+}
+]

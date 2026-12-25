@@ -1,0 +1,47 @@
+voet-bal|de|sport,speelgoed|Soccer ball|alt=bal
+bas-ket-bal|de|sport,speelgoed|Basketball|alt=bal
+honk-bal|het|sport|Baseball|alt=bal
+vol-ley-bal|de|sport|Volleyball|irr;alt=bal
+bal|de|speelgoed,sport|Soccer ball|alt=voetbal
+ten-nis|het|sport|Tennis|alt=tennisbal
+me-*dail-le|de|sport,feest|Sports medal|irr
+goud|het|sport,kleuren|1st place medal|alt=medaille
+zil-ver|het|sport,kleuren|2nd place medal|alt=medaille
+brons|het|sport,kleuren|3rd place medal|alt=medaille
+tro-*fee|de|sport,feest|Trophy|irr;alt=beker
+pi-on|de|speelgoed|Chess pawn|irr
+doel|het|sport|Goal net
+fris-bee|de|speelgoed,sport|Flying disc|irr
+vlag|de|speelgoed,plaatsen|Triangular flag
+dob-bel-steen|de|speelgoed|Game die|alt=dobbelsteen
+puz-zel|de|speelgoed|Puzzle piece
+knuf-fel|de|speelgoed|Teddy bear|alt=beer
+vlie-ger|de|speelgoed,natuur|Kite
+jo-jo|de|speelgoed|Yo-yo|irr
+to-ver-staf|de|speelgoed,sprookjes|Magic wand|irr;alt=staf
+glij-baan|de|speelgoed,plaatsen|Playground slide
+draai-mo-len|de|speelgoed,plaatsen|Carousel horse|irr
+reu-zen-rad|het|speelgoed,plaatsen|Ferris wheel|irr
+acht-baan|de|speelgoed,plaatsen|Roller coaster
+cir-cus|het|plaatsen,feest|Circus tent|irr
+bal-lon|de|feest|Balloon
+ca-*deau|het|feest|Wrapped gift|irr
+vuur-werk|het|feest|Fireworks
+pom-poen|de|feest,groente|Jack-o-lantern|alt=pompoen
+spel-com-pu-ter|de|speelgoed,huis|Video game|alt=game
+we-reld-kaart|de|school,plaatsen|World map|alt=kaart
+kom-pas|het|gereedschap|Compass
+kij-ker|de|gereedschap|Telescope
+zak-lamp|de|gereedschap|Flashlight|alt=lamp
+noot|de|muziek|Musical note|alt=muzieknoot
+gi-*taar|de|muziek|Guitar|irr
+vi-*ool|de|muziek|Violin|irr
+trom-pet|de|muziek|Trumpet
+trom-mel|de|muziek|Drum
+fluit|de|muziek|Flute
+pi-a-no|de|muziek|Musical keyboard|irr
+sa-xo-*foon|de|muziek|Saxophone|irr
+mi-cro-*foon|de|muziek|Microphone|irr
+bel|de|muziek,huis|Bell
+me-ga-*foon|de|muziek|Megaphone|irr;alt=luidspreker
+kop-te-le-*foon|de|muziek|Headphone|irr

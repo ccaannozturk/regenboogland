@@ -1,0 +1,49 @@
+{
+  "id": "sur-le-pont-davignon",
+  "title": "Sur le pont d'Avignon",
+  "bpm": 108,
+  "beats": 4,
+  "level": 2,
+  "key": "G",
+  "source": "traditional (Frankrijk, 15e eeuw)",
+  "pic": "dansen",
+  "lines": [6, 8, 6, 7],
+  "verses": [
+    "Sur le pont d'Avignon,",
+    "l'on y danse, l'on y danse,",
+    "sur le pont d'Avignon,",
+    "l'on y danse tout en rond."
+  ],
+  "notes": [
+    { "m": 67, "d": 1, "l": "Sur" },
+    { "m": 67, "d": 1, "l": "le" },
+    { "m": 67, "d": 2, "l": "pont" },
+    { "m": 69, "d": 1, "l": "d'A-" },
+    { "m": 69, "d": 1, "l": "vi-" },
+    { "m": 69, "d": 2, "l": "gnon," },
+
+    { "m": 71, "d": 1, "l": "l'on" },
+    { "m": 72, "d": 1, "l": "y" },
+    { "m": 74, "d": 1, "l": "dan-" },
+    { "m": 67, "d": 1, "l": "se," },
+    { "m": 69, "d": 1, "l": "l'on" },
+    { "m": 71, "d": 1, "l": "y" },
+    { "m": 72, "d": 1, "l": "dan-" },
+    { "m": 74, "d": 1, "l": "se," },
+
+    { "m": 67, "d": 1, "l": "sur" },
+    { "m": 67, "d": 1, "l": "le" },
+    { "m": 67, "d": 2, "l": "pont" },
+    { "m": 69, "d": 1, "l": "d'A-" },
+    { "m": 69, "d": 1, "l": "vi-" },
+    { "m": 69, "d": 2, "l": "gnon," },
+
+    { "m": 71, "d": 1, "l": "l'on" },
+    { "m": 72, "d": 1, "l": "y" },
+    { "m": 74, "d": 1, "l": "dan-" },
+    { "m": 67, "d": 1, "l": "se" },
+    { "m": 69, "d": 2, "l": "tout" },
+    { "m": 69, "d": 1, "l": "en" },
+    { "m": 67, "d": 1, "l": "rond." }
+  ]
+}

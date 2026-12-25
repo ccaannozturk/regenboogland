@@ -1,0 +1,48 @@
+{
+  "id": "happy-birthday",
+  "title": "Happy Birthday",
+  "bpm": 100,
+  "beats": 3,
+  "pickup": 1,
+  "level": 2,
+  "key": "F",
+  "source": "Patty & Mildred Hill, 1893",
+  "pic": "ballon",
+  "lines": [6, 6, 7, 6],
+  "verses": [
+    "Happy birthday to you,",
+    "happy birthday to you,",
+    "happy birthday dear friend,",
+    "happy birthday to you!"
+  ],
+  "notes": [
+    { "m": 60, "d": 0.5, "l": "Hap-" },
+    { "m": 60, "d": 0.5, "l": "py" },
+    { "m": 62, "d": 1, "l": "birth-" },
+    { "m": 60, "d": 1, "l": "day" },
+    { "m": 65, "d": 1, "l": "to" },
+    { "m": 64, "d": 2, "l": "you," },
+
+    { "m": 60, "d": 0.5, "l": "hap-" },
+    { "m": 60, "d": 0.5, "l": "py" },
+    { "m": 62, "d": 1, "l": "birth-" },
+    { "m": 60, "d": 1, "l": "day" },
+    { "m": 67, "d": 1, "l": "to" },
+    { "m": 65, "d": 2, "l": "you," },
+
+    { "m": 60, "d": 0.5, "l": "hap-" },
+    { "m": 60, "d": 0.5, "l": "py" },
+    { "m": 72, "d": 1, "l": "birth-" },
+    { "m": 69, "d": 1, "l": "day" },
+    { "m": 65, "d": 1, "l": "dear" },
+    { "m": 64, "d": 1, "l": "friend," },
+    { "m": 62, "d": 1, "l": "" },
+
+    { "m": 70, "d": 0.5, "l": "hap-" },
+    { "m": 70, "d": 0.5, "l": "py" },
+    { "m": 69, "d": 1, "l": "birth-" },
+    { "m": 65, "d": 1, "l": "day" },
+    { "m": 67, "d": 1, "l": "to" },
+    { "m": 65, "d": 2, "l": "you!" }
+  ]
+}

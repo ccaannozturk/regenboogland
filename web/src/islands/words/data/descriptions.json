@@ -1,0 +1,4681 @@
+[
+{
+"w": "banaan",
+"d": "Het is geel en een beetje krom. Je kunt het eten.",
+"cat": "eten",
+"col": [
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:geel",
+"t:boom"
+],
+"claims": [
+"cat:eten",
+"col:geel"
+],
+"art": "de"
+},
+{
+"w": "citroen",
+"d": "Het is geel en heel zuur. Je kunt er limonade van maken.",
+"cat": "eten",
+"col": [
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:geel",
+"t:boom",
+"t:rond",
+"t:zuur"
+],
+"claims": [
+"cat:eten",
+"col:geel",
+"t:zuur"
+],
+"art": "de"
+},
+{
+"w": "appel",
+"d": "Het groeit aan een boom en het is rond. Je kunt het eten.",
+"cat": "eten",
+"col": [
+"rood",
+"groen",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:rood",
+"col:groen",
+"col:geel",
+"t:boom",
+"t:rond"
+],
+"claims": [
+"cat:eten",
+"t:boom",
+"t:rond"
+],
+"art": "de"
+},
+{
+"w": "peer",
+"d": "Het groeit aan een boom. Het is dik onderaan en dun bovenaan.",
+"cat": "eten",
+"col": [
+"groen",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:groen",
+"col:geel",
+"t:boom",
+"t:peervorm"
+],
+"claims": [
+"cat:eten",
+"t:boom",
+"t:peervorm"
+],
+"art": "de"
+},
+{
+"w": "kers",
+"d": "Het is klein en rood en heeft een lang steeltje.",
+"cat": "eten",
+"col": [
+"rood"
+],
+"tags": [
+"cat:eten",
+"col:rood",
+"t:boom",
+"t:rond",
+"t:klein"
+],
+"claims": [
+"cat:eten",
+"col:rood"
+],
+"art": "de"
+},
+{
+"w": "aardbei",
+"d": "Het is rood en heeft kleine pitjes aan de buitenkant.",
+"cat": "eten",
+"col": [
+"rood"
+],
+"tags": [
+"cat:eten",
+"col:rood",
+"t:klein"
+],
+"claims": [
+"cat:eten",
+"col:rood"
+],
+"art": "de"
+},
+{
+"w": "tomaat",
+"d": "Het is rond en rood. Het zit in de salade en op de pizza.",
+"cat": "eten",
+"col": [
+"rood"
+],
+"tags": [
+"cat:eten",
+"col:rood",
+"t:rond",
+"t:groente"
+],
+"claims": [
+"cat:eten",
+"col:rood"
+],
+"art": "de"
+},
+{
+"w": "wortel",
+"d": "Het is oranje en lang. Konijnen vinden het lekker.",
+"cat": "eten",
+"col": [
+"oranje"
+],
+"tags": [
+"cat:eten",
+"col:oranje",
+"t:groente",
+"t:ondergronds"
+],
+"claims": [
+"cat:eten",
+"col:oranje"
+],
+"art": "de"
+},
+{
+"w": "sinaasappel",
+"d": "Het is oranje en rond. Je kunt er sap van maken.",
+"cat": "eten",
+"col": [
+"oranje"
+],
+"tags": [
+"cat:eten",
+"col:oranje",
+"t:boom",
+"t:rond"
+],
+"claims": [
+"cat:eten",
+"col:oranje"
+],
+"art": "de"
+},
+{
+"w": "druif",
+"d": "Het is klein en rond en het hangt in een tros.",
+"cat": "eten",
+"col": [
+"paars",
+"groen"
+],
+"tags": [
+"cat:eten",
+"col:paars",
+"col:groen",
+"t:klein",
+"t:tros"
+],
+"claims": [
+"cat:eten",
+"t:tros"
+],
+"art": "de"
+},
+{
+"w": "komkommer",
+"d": "Het is groen en lang. Het zit in de salade.",
+"cat": "eten",
+"col": [
+"groen"
+],
+"tags": [
+"cat:eten",
+"col:groen",
+"t:groente"
+],
+"claims": [
+"cat:eten",
+"col:groen"
+],
+"art": "de"
+},
+{
+"w": "broccoli",
+"d": "Het is groen en lijkt op een heel klein boompje.",
+"cat": "eten",
+"col": [
+"groen"
+],
+"tags": [
+"cat:eten",
+"col:groen",
+"t:groente"
+],
+"claims": [
+"cat:eten",
+"col:groen"
+],
+"art": "de"
+},
+{
+"w": "kiwi",
+"d": "Van buiten is het bruin en harig. Van binnen is het groen.",
+"cat": "eten",
+"col": [
+"bruin",
+"groen"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:groen",
+"t:fruit"
+],
+"claims": [
+"cat:eten",
+"col:bruin"
+],
+"art": "de"
+},
+{
+"w": "kaas",
+"d": "Het is geel en heeft soms gaten. Muizen vinden het lekker.",
+"cat": "eten",
+"col": [
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:geel",
+"t:melk"
+],
+"claims": [
+"cat:eten",
+"col:geel"
+],
+"art": "de"
+},
+{
+"w": "brood",
+"d": "De bakker maakt het. Je smeert er boter op.",
+"cat": "eten",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"t:bakker"
+],
+"claims": [
+"cat:eten",
+"t:bakker",
+"col:bruin"
+],
+"art": "het"
+},
+{
+"w": "taart",
+"d": "Het is zoet en groot. Je eet het op een feestje.",
+"cat": "eten",
+"col": [
+"roze",
+"wit",
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:roze",
+"col:wit",
+"col:bruin",
+"t:bakker",
+"t:feest",
+"t:zoet"
+],
+"claims": [
+"cat:eten",
+"t:feest",
+"t:zoet"
+],
+"art": "de"
+},
+{
+"w": "ijs",
+"d": "Het is koud en zoet. Je likt eraan in de zomer.",
+"cat": "eten",
+"col": [
+"wit",
+"roze",
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:wit",
+"col:roze",
+"col:bruin",
+"t:koud",
+"t:zoet"
+],
+"claims": [
+"cat:eten",
+"t:koud"
+],
+"art": "het"
+},
+{
+"w": "pizza",
+"d": "Het is rond en plat. Er zit kaas en tomaat op.",
+"cat": "eten",
+"col": [
+"rood",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:rood",
+"col:geel",
+"t:rond",
+"t:plat",
+"t:warm"
+],
+"claims": [
+"cat:eten",
+"t:plat",
+"t:rond"
+],
+"art": "de"
+},
+{
+"w": "pannenkoek",
+"d": "Het is rond en plat. Je eet het met stroop.",
+"cat": "eten",
+"col": [
+"bruin",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:geel",
+"t:rond",
+"t:plat",
+"t:warm",
+"t:bakker"
+],
+"claims": [
+"cat:eten",
+"t:plat",
+"t:rond"
+],
+"art": "de"
+},
+{
+"w": "friet",
+"d": "Het is geel en lang. Je eet het met mayonaise.",
+"cat": "eten",
+"col": [
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:geel",
+"t:lang"
+],
+"claims": [
+"cat:eten",
+"col:geel"
+],
+"art": "de"
+},
+{
+"w": "popcorn",
+"d": "Het knalt in de pan. Je eet het in de bioscoop.",
+"cat": "eten",
+"col": [
+"wit",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:wit",
+"col:geel",
+"t:bioscoop"
+],
+"claims": [
+"cat:eten",
+"t:bioscoop"
+],
+"art": "de"
+},
+{
+"w": "soep",
+"d": "Het is warm en je eet het met een lepel.",
+"cat": "eten",
+"col": [
+"bruin",
+"rood",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:rood",
+"col:geel",
+"t:warm",
+"t:lepel"
+],
+"claims": [
+"cat:eten",
+"t:lepel"
+],
+"art": "de"
+},
+{
+"w": "hamburger",
+"d": "Het zit in een rond broodje, met vlees en sla.",
+"cat": "eten",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"t:vlees",
+"t:broodje"
+],
+"claims": [
+"cat:eten",
+"t:broodje"
+],
+"art": "de"
+},
+{
+"w": "hotdog",
+"d": "Het is een worstje in een lang broodje.",
+"cat": "eten",
+"col": [
+"bruin",
+"rood"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:rood",
+"t:vlees",
+"t:broodje",
+"t:worst"
+],
+"claims": [
+"cat:eten",
+"t:worst"
+],
+"art": "de"
+},
+{
+"w": "koekje",
+"d": "Het is rond en bruin. Je doopt het in je melk.",
+"cat": "eten",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"t:bakker",
+"t:zoet"
+],
+"claims": [
+"cat:eten",
+"col:bruin",
+"t:zoet"
+],
+"art": "het"
+},
+{
+"w": "chocolade",
+"d": "Het is bruin en zoet. Het smelt in je mond.",
+"cat": "eten",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"t:zoet"
+],
+"claims": [
+"cat:eten",
+"col:bruin",
+"t:zoet"
+],
+"art": "de"
+},
+{
+"w": "pinda",
+"d": "Het is een kleine noot. Je kunt er een smeersel voor op brood van maken.",
+"cat": "eten",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"t:klein",
+"t:noot"
+],
+"claims": [
+"cat:eten",
+"t:noot"
+],
+"art": "de"
+},
+{
+"w": "boter",
+"d": "Het is geel en zacht. Je smeert het op je brood.",
+"cat": "eten",
+"col": [
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:geel",
+"t:melk",
+"t:smeren"
+],
+"claims": [
+"cat:eten",
+"col:geel",
+"t:smeren"
+],
+"art": "de"
+},
+{
+"w": "donut",
+"d": "Het is rond en zoet en heeft een gat in het midden.",
+"cat": "eten",
+"col": [
+"bruin",
+"roze"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:roze",
+"t:rond",
+"t:zoet",
+"t:gat",
+"t:bakker"
+],
+"claims": [
+"cat:eten",
+"t:gat"
+],
+"art": "de"
+},
+{
+"w": "rijst",
+"d": "Het zijn kleine witte korrels. Je kookt het in water.",
+"cat": "eten",
+"col": [
+"wit"
+],
+"tags": [
+"cat:eten",
+"col:wit",
+"t:korrel"
+],
+"claims": [
+"cat:eten",
+"col:wit",
+"t:korrel"
+],
+"art": "de"
+},
+{
+"w": "aardappel",
+"d": "Het groeit onder de grond. Je maakt er friet van.",
+"cat": "eten",
+"col": [
+"bruin",
+"geel"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:geel",
+"t:groente",
+"t:ondergronds"
+],
+"claims": [
+"cat:eten",
+"t:ondergronds"
+],
+"art": "de"
+},
+{
+"w": "ui",
+"d": "Als je het snijdt, moet je huilen.",
+"cat": "eten",
+"col": [
+"bruin",
+"geel",
+"wit"
+],
+"tags": [
+"cat:eten",
+"col:bruin",
+"col:geel",
+"col:wit",
+"t:groente",
+"t:ondergronds",
+"t:huilen"
+],
+"claims": [
+"cat:eten",
+"t:huilen"
+],
+"art": "de"
+},
+{
+"w": "watermeloen",
+"d": "Van buiten is het groen en van binnen rood. Het is groot en sappig.",
+"cat": "eten",
+"col": [
+"groen",
+"rood"
+],
+"tags": [
+"cat:eten",
+"col:groen",
+"col:rood",
+"t:fruit",
+"t:groot",
+"t:rond"
+],
+"claims": [
+"cat:eten",
+"t:groot",
+"col:groen"
+],
+"art": "de"
+},
+{
+"w": "olifant",
+"d": "Het is een heel groot, grijs dier met een lange slurf.",
+"cat": "dier",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"t:slurf",
+"t:groot",
+"t:rijden"
+],
+"claims": [
+"cat:dier",
+"t:slurf"
+],
+"art": "de"
+},
+{
+"w": "giraf",
+"d": "Het is een dier met een heel lange nek.",
+"cat": "dier",
+"col": [
+"geel",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:geel",
+"col:bruin",
+"t:langhals",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:langhals"
+],
+"art": "de"
+},
+{
+"w": "leeuw",
+"d": "Het is een groot dier met een bos haar rond zijn kop. Het brult.",
+"cat": "dier",
+"col": [
+"geel",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:geel",
+"col:bruin",
+"t:manen",
+"t:groot",
+"t:scherpetanden"
+],
+"claims": [
+"cat:dier",
+"t:manen"
+],
+"art": "de"
+},
+{
+"w": "tijger",
+"d": "Het is een groot dier met oranje en zwarte strepen.",
+"cat": "dier",
+"col": [
+"oranje",
+"zwart"
+],
+"tags": [
+"cat:dier",
+"col:oranje",
+"col:zwart",
+"t:strepen",
+"t:groot",
+"t:scherpetanden"
+],
+"claims": [
+"cat:dier",
+"t:strepen",
+"col:oranje"
+],
+"art": "de"
+},
+{
+"w": "zebra",
+"d": "Het lijkt op een paard, maar het heeft zwarte en witte strepen.",
+"cat": "dier",
+"col": [
+"zwart",
+"wit"
+],
+"tags": [
+"cat:dier",
+"col:zwart",
+"col:wit",
+"t:strepen",
+"t:paard"
+],
+"claims": [
+"cat:dier",
+"col:zwart",
+"col:wit",
+"t:strepen"
+],
+"art": "de"
+},
+{
+"w": "koe",
+"d": "Het is een dier op de boerderij. Het geeft melk en zegt boe.",
+"cat": "dier",
+"col": [
+"zwart",
+"wit",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:zwart",
+"col:wit",
+"col:bruin",
+"t:boerderij",
+"t:melk",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:melk",
+"t:boerderij"
+],
+"art": "de"
+},
+{
+"w": "varken",
+"d": "Het is een roze dier op de boerderij. Het rolt graag in de modder.",
+"cat": "dier",
+"col": [
+"roze"
+],
+"tags": [
+"cat:dier",
+"col:roze",
+"t:boerderij"
+],
+"claims": [
+"cat:dier",
+"col:roze",
+"t:boerderij"
+],
+"art": "het"
+},
+{
+"w": "schaap",
+"d": "Het heeft wol en zegt mee. Je kunt er een trui van maken.",
+"cat": "dier",
+"col": [
+"wit"
+],
+"tags": [
+"cat:dier",
+"col:wit",
+"t:boerderij",
+"t:wol"
+],
+"claims": [
+"cat:dier",
+"t:wol"
+],
+"art": "het"
+},
+{
+"w": "kip",
+"d": "Het is een vogel op de boerderij. Het legt eieren en zegt tok.",
+"cat": "dier",
+"col": [
+"wit",
+"bruin",
+"geel"
+],
+"tags": [
+"cat:dier",
+"col:wit",
+"col:bruin",
+"col:geel",
+"t:boerderij",
+"t:vogel",
+"t:ei",
+"t:vliegt"
+],
+"claims": [
+"cat:dier",
+"t:boerderij",
+"t:ei",
+"t:vogel"
+],
+"art": "de"
+},
+{
+"w": "paard",
+"d": "Je kunt erop rijden. Het heeft vier benen en een lange staart.",
+"cat": "dier",
+"col": [
+"bruin",
+"wit",
+"zwart"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"col:wit",
+"col:zwart",
+"t:boerderij",
+"t:manen",
+"t:rijden",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:rijden"
+],
+"art": "het"
+},
+{
+"w": "hond",
+"d": "Het is een huisdier dat blaft. Je gaat ermee wandelen.",
+"cat": "dier",
+"col": [
+"bruin",
+"zwart",
+"wit"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"col:zwart",
+"col:wit",
+"t:huisdier",
+"t:blaffen"
+],
+"claims": [
+"cat:dier",
+"t:blaffen"
+],
+"art": "de"
+},
+{
+"w": "kat",
+"d": "Het is een huisdier met snorharen. Het zegt miauw.",
+"cat": "dier",
+"col": [
+"grijs",
+"zwart",
+"wit",
+"oranje"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"col:zwart",
+"col:wit",
+"col:oranje",
+"t:huisdier",
+"t:miauw",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:miauw"
+],
+"art": "de"
+},
+{
+"w": "konijn",
+"d": "Het heeft lange oren en eet graag wortels. Het springt.",
+"cat": "dier",
+"col": [
+"wit",
+"bruin",
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:wit",
+"col:bruin",
+"col:grijs",
+"t:huisdier",
+"t:langeoren",
+"t:springt",
+"t:graaft",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:langeoren"
+],
+"art": "het"
+},
+{
+"w": "muis",
+"d": "Het is heel klein en eet graag kaas. Het piept.",
+"cat": "dier",
+"col": [
+"grijs",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"col:bruin",
+"t:klein",
+"t:kaas"
+],
+"claims": [
+"cat:dier",
+"t:klein",
+"t:kaas"
+],
+"art": "de"
+},
+{
+"w": "vis",
+"d": "Het leeft in het water en heeft vinnen en schubben.",
+"cat": "dier",
+"col": [
+"blauw",
+"grijs",
+"oranje",
+"geel"
+],
+"tags": [
+"cat:dier",
+"col:blauw",
+"col:grijs",
+"col:oranje",
+"col:geel",
+"t:water",
+"t:vinnen",
+"t:geenpoten"
+],
+"claims": [
+"cat:dier",
+"t:water",
+"t:vinnen"
+],
+"art": "de"
+},
+{
+"w": "haai",
+"d": "Het is een grote vis met scherpe tanden. Het zwemt in de zee.",
+"cat": "dier",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"t:water",
+"t:vinnen",
+"t:scherpetanden",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:water",
+"t:scherpetanden"
+],
+"art": "de"
+},
+{
+"w": "walvis",
+"d": "Het is het grootste dier van de zee. Het spuit water uit zijn kop.",
+"cat": "dier",
+"col": [
+"blauw",
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:blauw",
+"col:grijs",
+"t:water",
+"t:groot",
+"t:vinnen"
+],
+"claims": [
+"cat:dier",
+"t:water",
+"t:groot"
+],
+"art": "de"
+},
+{
+"w": "dolfijn",
+"d": "Het zwemt in de zee en springt door de lucht. Het is heel slim.",
+"cat": "dier",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"t:water",
+"t:vinnen",
+"t:springt"
+],
+"claims": [
+"cat:dier",
+"t:water",
+"t:springt"
+],
+"art": "de"
+},
+{
+"w": "krab",
+"d": "Het loopt zijwaarts over het strand. Het heeft twee grote scharen.",
+"cat": "dier",
+"col": [
+"rood",
+"oranje"
+],
+"tags": [
+"cat:dier",
+"col:rood",
+"col:oranje",
+"t:water",
+"t:scharen",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:scharen"
+],
+"art": "de"
+},
+{
+"w": "kikker",
+"d": "Het is groen en springt. Het zegt kwaak.",
+"cat": "dier",
+"col": [
+"groen"
+],
+"tags": [
+"cat:dier",
+"col:groen",
+"t:water",
+"t:springt",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"col:groen",
+"t:springt"
+],
+"art": "de"
+},
+{
+"w": "slang",
+"d": "Het heeft geen poten en kruipt over de grond. Het sist.",
+"cat": "dier",
+"col": [
+"groen",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:groen",
+"col:bruin",
+"t:geenpoten",
+"t:ei",
+"t:scherpetanden",
+"t:sissen"
+],
+"claims": [
+"cat:dier",
+"t:geenpoten",
+"t:sissen"
+],
+"art": "de"
+},
+{
+"w": "vlinder",
+"d": "Het vliegt van bloem naar bloem met mooie gekleurde vleugels.",
+"cat": "dier",
+"col": [
+"geel",
+"oranje",
+"blauw",
+"wit",
+"rood"
+],
+"tags": [
+"cat:dier",
+"col:geel",
+"col:oranje",
+"col:blauw",
+"col:wit",
+"col:rood",
+"t:vliegt",
+"t:insect",
+"t:klein",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:vliegt",
+"t:insect"
+],
+"art": "de"
+},
+{
+"w": "bij",
+"d": "Het is geel met zwarte strepen. Het maakt honing en kan steken.",
+"cat": "dier",
+"col": [
+"geel",
+"zwart"
+],
+"tags": [
+"cat:dier",
+"col:geel",
+"col:zwart",
+"t:vliegt",
+"t:insect",
+"t:honing",
+"t:strepen",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:honing"
+],
+"art": "de"
+},
+{
+"w": "spin",
+"d": "Het heeft acht poten en maakt een web.",
+"cat": "dier",
+"col": [
+"zwart",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:zwart",
+"col:bruin",
+"t:insect",
+"t:web",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:web"
+],
+"art": "de"
+},
+{
+"w": "slak",
+"d": "Het draagt zijn huisje op zijn rug en is heel langzaam.",
+"cat": "dier",
+"col": [
+"bruin",
+"geel"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"col:geel",
+"t:insect",
+"t:huisje",
+"t:langzaam",
+"t:geenpoten",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:huisje",
+"t:langzaam"
+],
+"art": "de"
+},
+{
+"w": "schildpad",
+"d": "Het heeft een harde schaal op zijn rug en loopt langzaam.",
+"cat": "dier",
+"col": [
+"groen",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:groen",
+"col:bruin",
+"t:water",
+"t:huisje",
+"t:langzaam",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:huisje",
+"t:langzaam"
+],
+"art": "de"
+},
+{
+"w": "uil",
+"d": "Het is een vogel die in de nacht wakker is. Het zegt oehoe.",
+"cat": "dier",
+"col": [
+"bruin",
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"col:grijs",
+"t:vliegt",
+"t:vogel",
+"t:nacht",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:vogel",
+"t:nacht"
+],
+"art": "de"
+},
+{
+"w": "eend",
+"d": "Het is een vogel die kan zwemmen. Het zegt kwak.",
+"cat": "dier",
+"col": [
+"geel",
+"wit",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:geel",
+"col:wit",
+"col:bruin",
+"t:vliegt",
+"t:vogel",
+"t:water",
+"t:boerderij",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:vogel",
+"t:water"
+],
+"art": "de"
+},
+{
+"w": "zwaan",
+"d": "Het is een grote witte vogel met een lange nek. Het zwemt op het water.",
+"cat": "dier",
+"col": [
+"wit"
+],
+"tags": [
+"cat:dier",
+"col:wit",
+"t:vliegt",
+"t:vogel",
+"t:water",
+"t:langhals",
+"t:ei",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:vogel",
+"t:water",
+"col:wit"
+],
+"art": "de"
+},
+{
+"w": "papegaai",
+"d": "Het is een vogel met mooie kleuren. Het kan woorden nazeggen.",
+"cat": "dier",
+"col": [
+"groen",
+"rood",
+"blauw",
+"geel"
+],
+"tags": [
+"cat:dier",
+"col:groen",
+"col:rood",
+"col:blauw",
+"col:geel",
+"t:vliegt",
+"t:vogel",
+"t:praten",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:vogel",
+"t:praten"
+],
+"art": "de"
+},
+{
+"w": "pauw",
+"d": "Het is een vogel met een enorme staart vol mooie ogen.",
+"cat": "dier",
+"col": [
+"blauw",
+"groen"
+],
+"tags": [
+"cat:dier",
+"col:blauw",
+"col:groen",
+"t:vogel",
+"t:grotestaart",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:vogel",
+"t:grotestaart"
+],
+"art": "de"
+},
+{
+"w": "flamingo",
+"d": "Het is een roze vogel die op één poot staat.",
+"cat": "dier",
+"col": [
+"roze"
+],
+"tags": [
+"cat:dier",
+"col:roze",
+"t:vogel",
+"t:water",
+"t:langhals",
+"t:vliegt",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:vogel",
+"col:roze"
+],
+"art": "de"
+},
+{
+"w": "haan",
+"d": "Het is een vogel die in de ochtend kraait. Het heeft een rode kam.",
+"cat": "dier",
+"col": [
+"rood",
+"bruin",
+"zwart"
+],
+"tags": [
+"cat:dier",
+"col:rood",
+"col:bruin",
+"col:zwart",
+"t:boerderij",
+"t:vogel",
+"t:ei",
+"t:kraaien"
+],
+"claims": [
+"cat:dier",
+"t:kraaien"
+],
+"art": "de"
+},
+{
+"w": "kangoeroe",
+"d": "Het springt ver en heeft een buidel voor zijn baby.",
+"cat": "dier",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"t:springt",
+"t:buidel",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:buidel",
+"t:springt"
+],
+"art": "de"
+},
+{
+"w": "panda",
+"d": "Het is zwart en wit en eet bamboe.",
+"cat": "dier",
+"col": [
+"zwart",
+"wit"
+],
+"tags": [
+"cat:dier",
+"col:zwart",
+"col:wit",
+"t:bamboe",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:bamboe"
+],
+"art": "de"
+},
+{
+"w": "beer",
+"d": "Het is een groot dier dat van honing houdt. In de winter slaapt het lang.",
+"cat": "dier",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"t:groot",
+"t:honing",
+"t:winterslaap",
+"t:scherpetanden"
+],
+"claims": [
+"cat:dier",
+"t:winterslaap",
+"t:groot"
+],
+"art": "de"
+},
+{
+"w": "egel",
+"d": "Het heeft stekels op zijn rug en rolt zich op tot een bal.",
+"cat": "dier",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"t:stekels",
+"t:klein",
+"t:winterslaap"
+],
+"claims": [
+"cat:dier",
+"t:stekels"
+],
+"art": "de"
+},
+{
+"w": "vleermuis",
+"d": "Het slaapt ondersteboven en vliegt in de nacht. Het is geen vogel.",
+"cat": "dier",
+"col": [
+"zwart",
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:zwart",
+"col:grijs",
+"t:vliegt",
+"t:nacht",
+"t:klein",
+"t:geenvogel"
+],
+"claims": [
+"cat:dier",
+"t:nacht",
+"t:vliegt",
+"t:geenvogel"
+],
+"art": "de"
+},
+{
+"w": "krokodil",
+"d": "Het is een groot groen dier met heel veel scherpe tanden.",
+"cat": "dier",
+"col": [
+"groen"
+],
+"tags": [
+"cat:dier",
+"col:groen",
+"t:water",
+"t:scherpetanden",
+"t:groot",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"col:groen",
+"t:scherpetanden"
+],
+"art": "de"
+},
+{
+"w": "neushoorn",
+"d": "Het is groot en grijs en heeft een hoorn op zijn neus.",
+"cat": "dier",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"t:groot",
+"t:hoorn"
+],
+"claims": [
+"cat:dier",
+"t:hoorn",
+"t:groot"
+],
+"art": "de"
+},
+{
+"w": "aap",
+"d": "Het klimt in de bomen en houdt van bananen.",
+"cat": "dier",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"t:klimmen",
+"t:staart"
+],
+"claims": [
+"cat:dier",
+"t:klimmen"
+],
+"art": "de"
+},
+{
+"w": "eekhoorn",
+"d": "Het klimt in bomen en verzamelt noten voor de winter.",
+"cat": "dier",
+"col": [
+"bruin",
+"rood"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"col:rood",
+"t:klimmen",
+"t:noten",
+"t:staart",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:noten"
+],
+"art": "de"
+},
+{
+"w": "wolf",
+"d": "Het lijkt op een grote hond en huilt naar de maan.",
+"cat": "dier",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"t:huilt",
+"t:scherpetanden",
+"t:groot"
+],
+"claims": [
+"cat:dier",
+"t:huilt"
+],
+"art": "de"
+},
+{
+"w": "geit",
+"d": "Het heeft hoorntjes en een baardje en klimt op rotsen.",
+"cat": "dier",
+"col": [
+"wit",
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:wit",
+"col:bruin",
+"t:boerderij",
+"t:melk",
+"t:hoorn",
+"t:baard"
+],
+"claims": [
+"cat:dier",
+"t:baard"
+],
+"art": "de"
+},
+{
+"w": "ezel",
+"d": "Het is grijs met lange oren en zegt ie-aa.",
+"cat": "dier",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:grijs",
+"t:boerderij",
+"t:langeoren",
+"t:rijden"
+],
+"claims": [
+"cat:dier",
+"col:grijs",
+"t:langeoren"
+],
+"art": "de"
+},
+{
+"w": "mol",
+"d": "Het woont onder de grond en graaft tunnels.",
+"cat": "dier",
+"col": [
+"zwart",
+"grijs"
+],
+"tags": [
+"cat:dier",
+"col:zwart",
+"col:grijs",
+"t:ondergronds",
+"t:graaft",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:graaft"
+],
+"art": "de"
+},
+{
+"w": "bever",
+"d": "Het bouwt dammen in de rivier met zijn tanden.",
+"cat": "dier",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:dier",
+"col:bruin",
+"t:water",
+"t:dammen",
+"t:klein"
+],
+"claims": [
+"cat:dier",
+"t:dammen"
+],
+"art": "de"
+},
+{
+"w": "dinosaurus",
+"d": "Het was heel groot en leefde lang geleden. Nu leeft het niet meer.",
+"cat": "dier",
+"col": [
+"groen"
+],
+"tags": [
+"cat:dier",
+"col:groen",
+"t:groot",
+"t:scherpetanden",
+"t:uitgestorven",
+"t:ei"
+],
+"claims": [
+"cat:dier",
+"t:uitgestorven"
+],
+"art": "de"
+},
+{
+"w": "auto",
+"d": "Het heeft vier wielen en rijdt op de weg. Je zit erin.",
+"cat": "voertuig",
+"col": [
+"rood",
+"blauw",
+"wit",
+"zwart",
+"geel",
+"groen"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"col:blauw",
+"col:wit",
+"col:zwart",
+"col:geel",
+"col:groen",
+"t:wielen",
+"t:weg"
+],
+"claims": [
+"cat:voertuig",
+"t:wielen",
+"t:weg"
+],
+"art": "de"
+},
+{
+"w": "fiets",
+"d": "Het heeft twee wielen. Je trapt op de pedalen.",
+"cat": "voertuig",
+"col": [
+"rood",
+"blauw",
+"zwart"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"col:blauw",
+"col:zwart",
+"t:wielen",
+"t:weg",
+"t:trappen"
+],
+"claims": [
+"cat:voertuig",
+"t:trappen"
+],
+"art": "de"
+},
+{
+"w": "bus",
+"d": "Het is groot en er zitten veel mensen in. Het stopt bij de halte.",
+"cat": "voertuig",
+"col": [
+"geel",
+"rood",
+"blauw",
+"groen"
+],
+"tags": [
+"cat:voertuig",
+"col:geel",
+"col:rood",
+"col:blauw",
+"col:groen",
+"t:wielen",
+"t:weg",
+"t:halte",
+"t:groot",
+"t:betalen"
+],
+"claims": [
+"cat:voertuig",
+"t:halte"
+],
+"art": "de"
+},
+{
+"w": "trein",
+"d": "Het rijdt op rails en stopt op het station.",
+"cat": "voertuig",
+"col": [
+"rood",
+"blauw",
+"geel",
+"wit"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"col:blauw",
+"col:geel",
+"col:wit",
+"t:wielen",
+"t:rails",
+"t:groot",
+"t:betalen"
+],
+"claims": [
+"cat:voertuig",
+"t:rails"
+],
+"art": "de"
+},
+{
+"w": "vliegtuig",
+"d": "Het vliegt hoog in de lucht met grote vleugels.",
+"cat": "voertuig",
+"col": [
+"wit",
+"blauw"
+],
+"tags": [
+"cat:voertuig",
+"col:wit",
+"col:blauw",
+"t:lucht",
+"t:groot",
+"t:betalen"
+],
+"claims": [
+"cat:voertuig",
+"t:lucht"
+],
+"art": "het"
+},
+{
+"w": "helikopter",
+"d": "Het vliegt in de lucht en heeft draaiende wieken boven op.",
+"cat": "voertuig",
+"col": [
+"rood",
+"wit"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"col:wit",
+"t:lucht",
+"t:wieken"
+],
+"claims": [
+"cat:voertuig",
+"t:lucht",
+"t:wieken"
+],
+"art": "de"
+},
+{
+"w": "boot",
+"d": "Het drijft op het water. Je kunt ermee varen.",
+"cat": "voertuig",
+"col": [
+"rood",
+"blauw",
+"wit"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"col:blauw",
+"col:wit",
+"t:water",
+"t:betalen"
+],
+"claims": [
+"cat:voertuig",
+"t:water"
+],
+"art": "de"
+},
+{
+"w": "tractor",
+"d": "Het is groot en de boer rijdt ermee over het land.",
+"cat": "voertuig",
+"col": [
+"groen",
+"rood"
+],
+"tags": [
+"cat:voertuig",
+"col:groen",
+"col:rood",
+"t:wielen",
+"t:boer",
+"t:groot"
+],
+"claims": [
+"cat:voertuig",
+"t:boer"
+],
+"art": "de"
+},
+{
+"w": "brandweerauto",
+"d": "Het is rood en de brandweer rijdt ermee naar een brand.",
+"cat": "voertuig",
+"col": [
+"rood"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"t:wielen",
+"t:weg",
+"t:sirene",
+"t:brandweer"
+],
+"claims": [
+"cat:voertuig",
+"t:brandweer"
+],
+"art": "de"
+},
+{
+"w": "ambulance",
+"d": "Het rijdt met sirenes naar zieke mensen.",
+"cat": "voertuig",
+"col": [
+"wit",
+"rood"
+],
+"tags": [
+"cat:voertuig",
+"col:wit",
+"col:rood",
+"t:wielen",
+"t:weg",
+"t:sirene",
+"t:ziek"
+],
+"claims": [
+"cat:voertuig",
+"t:ziek"
+],
+"art": "de"
+},
+{
+"w": "politieauto",
+"d": "Het is blauw en wit. De agent rijdt ermee.",
+"cat": "voertuig",
+"col": [
+"blauw",
+"wit"
+],
+"tags": [
+"cat:voertuig",
+"col:blauw",
+"col:wit",
+"t:wielen",
+"t:weg",
+"t:sirene",
+"t:politie"
+],
+"claims": [
+"cat:voertuig",
+"t:politie"
+],
+"art": "de"
+},
+{
+"w": "raket",
+"d": "Het vliegt naar de maan en de sterren.",
+"cat": "voertuig",
+"col": [
+"wit",
+"rood"
+],
+"tags": [
+"cat:voertuig",
+"col:wit",
+"col:rood",
+"t:lucht",
+"t:ruimte"
+],
+"claims": [
+"cat:voertuig",
+"t:ruimte"
+],
+"art": "de"
+},
+{
+"w": "step",
+"d": "Je zet één voet erop en duwt jezelf vooruit.",
+"cat": "voertuig",
+"col": [
+"rood",
+"blauw"
+],
+"tags": [
+"cat:voertuig",
+"col:rood",
+"col:blauw",
+"t:wielen",
+"t:duwen"
+],
+"claims": [
+"cat:voertuig",
+"t:duwen"
+],
+"art": "de"
+},
+{
+"w": "vrachtwagen",
+"d": "Het is heel groot en vervoert spullen naar de winkel.",
+"cat": "voertuig",
+"col": [
+"wit",
+"rood",
+"blauw"
+],
+"tags": [
+"cat:voertuig",
+"col:wit",
+"col:rood",
+"col:blauw",
+"t:wielen",
+"t:weg",
+"t:groot",
+"t:spullen"
+],
+"claims": [
+"cat:voertuig",
+"t:spullen"
+],
+"art": "de"
+},
+{
+"w": "taxi",
+"d": "Je stapt erin en de chauffeur brengt je ergens naartoe. Daarna betaal je hem.",
+"cat": "voertuig",
+"col": [
+"geel"
+],
+"tags": [
+"cat:voertuig",
+"col:geel",
+"t:wielen",
+"t:weg",
+"t:betalen"
+],
+"claims": [
+"cat:voertuig",
+"t:betalen"
+],
+"art": "de"
+},
+{
+"w": "zeilboot",
+"d": "Een groot doek vangt de wind en laat het varen.",
+"cat": "voertuig",
+"col": [
+"wit",
+"blauw"
+],
+"tags": [
+"cat:voertuig",
+"col:wit",
+"col:blauw",
+"t:water",
+"t:zeil",
+"t:wind"
+],
+"claims": [
+"cat:voertuig",
+"t:zeil"
+],
+"art": "de"
+},
+{
+"w": "broek",
+"d": "Je trekt het aan je benen. Er zitten twee pijpen aan.",
+"cat": "kleding",
+"col": [
+"blauw",
+"zwart",
+"bruin"
+],
+"tags": [
+"cat:kleding",
+"col:blauw",
+"col:zwart",
+"col:bruin",
+"t:benen",
+"t:middel"
+],
+"claims": [
+"cat:kleding",
+"t:benen"
+],
+"art": "de"
+},
+{
+"w": "jurk",
+"d": "Een meisje trekt het aan. Het hangt in één stuk van haar schouders tot haar knieën.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"roze",
+"geel"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:roze",
+"col:geel",
+"t:meisje",
+"t:mouwen"
+],
+"claims": [
+"cat:kleding",
+"t:meisje"
+],
+"art": "de"
+},
+{
+"w": "rok",
+"d": "Het hangt vanaf je middel naar beneden. Meisjes trekken het aan.",
+"cat": "kleding",
+"col": [
+"roze",
+"blauw",
+"rood"
+],
+"tags": [
+"cat:kleding",
+"col:roze",
+"col:blauw",
+"col:rood",
+"t:meisje",
+"t:middel"
+],
+"claims": [
+"cat:kleding",
+"t:meisje",
+"t:middel"
+],
+"art": "de"
+},
+{
+"w": "sok",
+"d": "Je trekt het aan je voet, onder je schoen.",
+"cat": "kleding",
+"col": [
+"wit",
+"blauw",
+"geel"
+],
+"tags": [
+"cat:kleding",
+"col:wit",
+"col:blauw",
+"col:geel",
+"t:voet",
+"t:benen",
+"t:zacht"
+],
+"claims": [
+"cat:kleding",
+"t:voet",
+"t:zacht"
+],
+"art": "de"
+},
+{
+"w": "schoen",
+"d": "Je trekt het over je sok. Er zitten vaak veters in.",
+"cat": "kleding",
+"col": [
+"zwart",
+"bruin",
+"wit"
+],
+"tags": [
+"cat:kleding",
+"col:zwart",
+"col:bruin",
+"col:wit",
+"t:voet",
+"t:benen",
+"t:veters"
+],
+"claims": [
+"cat:kleding",
+"t:voet",
+"t:veters"
+],
+"art": "de"
+},
+{
+"w": "laars",
+"d": "Je trekt het aan als het regent en er plassen zijn.",
+"cat": "kleding",
+"col": [
+"zwart",
+"geel",
+"rood",
+"bruin"
+],
+"tags": [
+"cat:kleding",
+"col:zwart",
+"col:geel",
+"col:rood",
+"col:bruin",
+"t:voet",
+"t:benen",
+"t:regen"
+],
+"claims": [
+"cat:kleding",
+"t:regen"
+],
+"art": "de"
+},
+{
+"w": "muts",
+"d": "Je zet het op je hoofd als het koud is.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"wit",
+"groen"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:wit",
+"col:groen",
+"t:hoofd",
+"t:winter",
+"t:warm"
+],
+"claims": [
+"cat:kleding",
+"t:hoofd",
+"t:winter"
+],
+"art": "de"
+},
+{
+"w": "pet",
+"d": "Je zet het op je hoofd. Het heeft een klepje aan de voorkant.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"zwart"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:zwart",
+"t:hoofd",
+"t:klep"
+],
+"claims": [
+"cat:kleding",
+"t:hoofd",
+"t:klep"
+],
+"art": "de"
+},
+{
+"w": "hoed",
+"d": "Je zet het op je hoofd. Het heeft een brede rand.",
+"cat": "kleding",
+"col": [
+"bruin",
+"zwart",
+"geel"
+],
+"tags": [
+"cat:kleding",
+"col:bruin",
+"col:zwart",
+"col:geel",
+"t:hoofd",
+"t:rand"
+],
+"claims": [
+"cat:kleding",
+"t:hoofd",
+"t:rand"
+],
+"art": "de"
+},
+{
+"w": "helm",
+"d": "Je zet het op je hoofd als je gaat fietsen, zodat je veilig bent.",
+"cat": "kleding",
+"col": [
+"geel",
+"rood",
+"blauw",
+"wit"
+],
+"tags": [
+"cat:kleding",
+"col:geel",
+"col:rood",
+"col:blauw",
+"col:wit",
+"t:hoofd",
+"t:veilig"
+],
+"claims": [
+"cat:kleding",
+"t:veilig"
+],
+"art": "de"
+},
+{
+"w": "handschoen",
+"d": "Je trekt het aan je hand. Er zitten vijf vingertjes in.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"zwart"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:zwart",
+"t:hand",
+"t:winter",
+"t:warm"
+],
+"claims": [
+"cat:kleding",
+"t:hand"
+],
+"art": "de"
+},
+{
+"w": "sjaal",
+"d": "Je doet het om je nek als het koud is.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"geel"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:geel",
+"t:nek",
+"t:winter",
+"t:warm"
+],
+"claims": [
+"cat:kleding",
+"t:nek",
+"t:winter"
+],
+"art": "de"
+},
+{
+"w": "jas",
+"d": "Je trekt het aan over je kleren als het koud of nat is.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"zwart",
+"geel"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:zwart",
+"col:geel",
+"t:winter",
+"t:warm",
+"t:mouwen",
+"t:regen"
+],
+"claims": [
+"cat:kleding",
+"t:winter",
+"t:mouwen"
+],
+"art": "de"
+},
+{
+"w": "bril",
+"d": "Je zet het op je neus om beter te kunnen zien.",
+"cat": "kleding",
+"col": [
+"zwart",
+"bruin"
+],
+"tags": [
+"cat:kleding",
+"col:zwart",
+"col:bruin",
+"t:ogen",
+"t:glas",
+"t:gezicht"
+],
+"claims": [
+"cat:kleding",
+"t:ogen"
+],
+"art": "de"
+},
+{
+"w": "shirt",
+"d": "Het heeft korte mouwen. Je trekt het aan over je hoofd.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw",
+"wit",
+"geel"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"col:wit",
+"col:geel",
+"t:mouwen"
+],
+"claims": [
+"cat:kleding",
+"t:mouwen"
+],
+"art": "het"
+},
+{
+"w": "riem",
+"d": "Je doet het om je middel, zodat je broek niet zakt.",
+"cat": "kleding",
+"col": [
+"bruin",
+"zwart"
+],
+"tags": [
+"cat:kleding",
+"col:bruin",
+"col:zwart",
+"t:middel",
+"t:gesp"
+],
+"claims": [
+"cat:kleding",
+"t:middel",
+"t:gesp"
+],
+"art": "de"
+},
+{
+"w": "stropdas",
+"d": "Papa draagt het om zijn nek bij een pak.",
+"cat": "kleding",
+"col": [
+"rood",
+"blauw"
+],
+"tags": [
+"cat:kleding",
+"col:rood",
+"col:blauw",
+"t:nek",
+"t:pak"
+],
+"claims": [
+"cat:kleding",
+"t:nek",
+"t:pak"
+],
+"art": "de"
+},
+{
+"w": "badpak",
+"d": "Je trekt het aan als je gaat zwemmen.",
+"cat": "kleding",
+"col": [
+"blauw",
+"rood",
+"roze"
+],
+"tags": [
+"cat:kleding",
+"col:blauw",
+"col:rood",
+"col:roze",
+"t:zwemmen",
+"t:water"
+],
+"claims": [
+"cat:kleding",
+"t:zwemmen"
+],
+"art": "het"
+},
+{
+"w": "bal",
+"d": "Het is rond. Je kunt het gooien en schoppen.",
+"cat": "speelgoed",
+"col": [
+"rood",
+"blauw",
+"geel",
+"wit"
+],
+"tags": [
+"cat:speelgoed",
+"col:rood",
+"col:blauw",
+"col:geel",
+"col:wit",
+"t:rond",
+"t:gooien",
+"t:rollen"
+],
+"claims": [
+"cat:speelgoed",
+"t:rond",
+"t:gooien"
+],
+"art": "de"
+},
+{
+"w": "pop",
+"d": "Je kunt het kleertjes aandoen en het lijkt op een baby.",
+"cat": "speelgoed",
+"col": [
+"roze",
+"bruin"
+],
+"tags": [
+"cat:speelgoed",
+"col:roze",
+"col:bruin",
+"t:kleertjes",
+"t:zacht"
+],
+"claims": [
+"cat:speelgoed",
+"t:kleertjes"
+],
+"art": "de"
+},
+{
+"w": "knuffel",
+"d": "Het is zacht en je neemt het mee naar bed. Je pakt het vast als je bang bent.",
+"cat": "speelgoed",
+"col": [
+"bruin",
+"roze",
+"grijs"
+],
+"tags": [
+"cat:speelgoed",
+"col:bruin",
+"col:roze",
+"col:grijs",
+"t:zacht",
+"t:knuffelen",
+"t:bed"
+],
+"claims": [
+"cat:speelgoed",
+"t:zacht",
+"t:knuffelen"
+],
+"art": "de"
+},
+{
+"w": "puzzel",
+"d": "Het bestaat uit stukjes die je in elkaar legt.",
+"cat": "speelgoed",
+"col": [
+"blauw",
+"geel",
+"rood"
+],
+"tags": [
+"cat:speelgoed",
+"col:blauw",
+"col:geel",
+"col:rood",
+"t:stukjes"
+],
+"claims": [
+"cat:speelgoed",
+"t:stukjes"
+],
+"art": "de"
+},
+{
+"w": "blok",
+"d": "Je stapelt er een toren van. Ze zijn van hout of plastic.",
+"cat": "speelgoed",
+"col": [
+"rood",
+"blauw",
+"geel",
+"groen"
+],
+"tags": [
+"cat:speelgoed",
+"col:rood",
+"col:blauw",
+"col:geel",
+"col:groen",
+"t:bouwen",
+"t:stukjes"
+],
+"claims": [
+"cat:speelgoed",
+"t:bouwen"
+],
+"art": "het"
+},
+{
+"w": "vlieger",
+"d": "Het vliegt in de lucht aan een touwtje als het waait.",
+"cat": "speelgoed",
+"col": [
+"rood",
+"blauw",
+"geel"
+],
+"tags": [
+"cat:speelgoed",
+"col:rood",
+"col:blauw",
+"col:geel",
+"t:wind",
+"t:lucht",
+"t:touw"
+],
+"claims": [
+"cat:speelgoed",
+"t:wind",
+"t:touw"
+],
+"art": "de"
+},
+{
+"w": "schommel",
+"d": "Je zit erop en gaat heen en weer in de speeltuin.",
+"cat": "speelgoed",
+"col": [
+"geel",
+"rood"
+],
+"tags": [
+"cat:speelgoed",
+"col:geel",
+"col:rood",
+"t:speeltuin",
+"t:heenenweer"
+],
+"claims": [
+"cat:speelgoed",
+"t:heenenweer"
+],
+"art": "de"
+},
+{
+"w": "glijbaan",
+"d": "Je klimt omhoog en glijdt dan naar beneden.",
+"cat": "speelgoed",
+"col": [
+"rood",
+"geel",
+"blauw"
+],
+"tags": [
+"cat:speelgoed",
+"col:rood",
+"col:geel",
+"col:blauw",
+"t:speeltuin",
+"t:glijden"
+],
+"claims": [
+"cat:speelgoed",
+"t:glijden"
+],
+"art": "de"
+},
+{
+"w": "ballon",
+"d": "Het zit vol lucht en het knalt als je er een speld in prikt.",
+"cat": "speelgoed",
+"col": [
+"rood",
+"blauw",
+"geel",
+"groen"
+],
+"tags": [
+"cat:speelgoed",
+"col:rood",
+"col:blauw",
+"col:geel",
+"col:groen",
+"t:feest",
+"t:lucht",
+"t:knallen"
+],
+"claims": [
+"cat:speelgoed",
+"t:knallen"
+],
+"art": "de"
+},
+{
+"w": "dobbelsteen",
+"d": "Het is een blokje met stippen. Je gooit ermee in een spel.",
+"cat": "speelgoed",
+"col": [
+"wit",
+"rood"
+],
+"tags": [
+"cat:speelgoed",
+"col:wit",
+"col:rood",
+"t:gooien",
+"t:stippen"
+],
+"claims": [
+"cat:speelgoed",
+"t:stippen"
+],
+"art": "de"
+},
+{
+"w": "jojo",
+"d": "Het gaat aan een touwtje op en neer.",
+"cat": "speelgoed",
+"col": [
+"rood",
+"blauw"
+],
+"tags": [
+"cat:speelgoed",
+"col:rood",
+"col:blauw",
+"t:touw",
+"t:opneer"
+],
+"claims": [
+"cat:speelgoed",
+"t:touw",
+"t:opneer"
+],
+"art": "de"
+},
+{
+"w": "hamer",
+"d": "Je slaat er spijkers mee in hout.",
+"cat": "gereedschap",
+"col": [
+"bruin",
+"grijs"
+],
+"tags": [
+"cat:gereedschap",
+"col:bruin",
+"col:grijs",
+"t:spijker"
+],
+"claims": [
+"cat:gereedschap",
+"t:spijker"
+],
+"art": "de"
+},
+{
+"w": "zaag",
+"d": "Het heeft scherpe tandjes en gaat heen en weer door een plank.",
+"cat": "gereedschap",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:gereedschap",
+"col:grijs",
+"t:hout",
+"t:tanden",
+"t:zagen"
+],
+"claims": [
+"cat:gereedschap",
+"t:zagen"
+],
+"art": "de"
+},
+{
+"w": "schep",
+"d": "Je graaft er gaten mee in de tuin of in het zand.",
+"cat": "gereedschap",
+"col": [
+"rood",
+"blauw"
+],
+"tags": [
+"cat:gereedschap",
+"col:rood",
+"col:blauw",
+"t:zand",
+"t:graven"
+],
+"claims": [
+"cat:gereedschap",
+"t:graven"
+],
+"art": "de"
+},
+{
+"w": "ladder",
+"d": "Je klimt erop om hoog te kunnen komen.",
+"cat": "gereedschap",
+"col": [
+"geel",
+"grijs",
+"bruin"
+],
+"tags": [
+"cat:gereedschap",
+"col:geel",
+"col:grijs",
+"col:bruin",
+"t:klimmen",
+"t:hoog"
+],
+"claims": [
+"cat:gereedschap",
+"t:klimmen"
+],
+"art": "de"
+},
+{
+"w": "zaklamp",
+"d": "Het geeft licht in het donker en werkt op batterijen.",
+"cat": "gereedschap",
+"col": [
+"geel",
+"zwart",
+"rood"
+],
+"tags": [
+"cat:gereedschap",
+"col:geel",
+"col:zwart",
+"col:rood",
+"t:licht",
+"t:batterij"
+],
+"claims": [
+"cat:gereedschap",
+"t:licht"
+],
+"art": "de"
+},
+{
+"w": "magneet",
+"d": "Het trekt ijzer aan en blijft aan de koelkast kleven.",
+"cat": "gereedschap",
+"col": [
+"rood",
+"grijs"
+],
+"tags": [
+"cat:gereedschap",
+"col:rood",
+"col:grijs",
+"t:ijzer"
+],
+"claims": [
+"cat:gereedschap",
+"t:ijzer"
+],
+"art": "de"
+},
+{
+"w": "kompas",
+"d": "Het wijst naar het noorden. Daarmee vind je de weg.",
+"cat": "gereedschap",
+"col": [
+"bruin",
+"grijs"
+],
+"tags": [
+"cat:gereedschap",
+"col:bruin",
+"col:grijs",
+"t:richting",
+"t:naald"
+],
+"claims": [
+"cat:gereedschap",
+"t:richting"
+],
+"art": "het"
+},
+{
+"w": "bed",
+"d": "Je slaapt erin met een kussen en een warme deken.",
+"cat": "huis",
+"col": [
+"blauw",
+"wit",
+"bruin"
+],
+"tags": [
+"cat:huis",
+"col:blauw",
+"col:wit",
+"col:bruin",
+"t:slapen",
+"t:kussen"
+],
+"claims": [
+"cat:huis",
+"t:slapen"
+],
+"art": "het"
+},
+{
+"w": "stoel",
+"d": "Je zit erop aan tafel. Het heeft vier poten.",
+"cat": "huis",
+"col": [
+"bruin",
+"rood",
+"blauw"
+],
+"tags": [
+"cat:huis",
+"col:bruin",
+"col:rood",
+"col:blauw",
+"t:zitten",
+"t:poten"
+],
+"claims": [
+"cat:huis",
+"t:zitten",
+"t:poten"
+],
+"art": "de"
+},
+{
+"w": "lamp",
+"d": "Het hangt aan het plafond en geeft licht in de kamer.",
+"cat": "huis",
+"col": [
+"geel",
+"wit"
+],
+"tags": [
+"cat:huis",
+"col:geel",
+"col:wit",
+"t:licht",
+"t:plafond"
+],
+"claims": [
+"cat:huis",
+"t:licht",
+"t:plafond"
+],
+"art": "de"
+},
+{
+"w": "kaars",
+"d": "Het brandt met een vlammetje. Op je verjaardag staat het op je taart.",
+"cat": "huis",
+"col": [
+"wit",
+"rood",
+"geel"
+],
+"tags": [
+"cat:huis",
+"col:wit",
+"col:rood",
+"col:geel",
+"t:vlam",
+"t:licht",
+"t:feest"
+],
+"claims": [
+"cat:huis",
+"t:vlam"
+],
+"art": "de"
+},
+{
+"w": "klok",
+"d": "Het heeft twee wijzers en laat zien hoe laat het is.",
+"cat": "huis",
+"col": [
+"wit",
+"zwart",
+"rood"
+],
+"tags": [
+"cat:huis",
+"col:wit",
+"col:zwart",
+"col:rood",
+"t:tijd",
+"t:wijzers"
+],
+"claims": [
+"cat:huis",
+"t:wijzers"
+],
+"art": "de"
+},
+{
+"w": "wekker",
+"d": "Het gaat in de ochtend af met een hard geluid, zodat je wakker wordt.",
+"cat": "huis",
+"col": [
+"rood",
+"blauw",
+"zwart"
+],
+"tags": [
+"cat:huis",
+"col:rood",
+"col:blauw",
+"col:zwart",
+"t:tijd",
+"t:wijzers",
+"t:wakker"
+],
+"claims": [
+"cat:huis",
+"t:wakker"
+],
+"art": "de"
+},
+{
+"w": "deur",
+"d": "Je doet het open om naar binnen of naar buiten te lopen.",
+"cat": "huis",
+"col": [
+"bruin",
+"wit",
+"blauw"
+],
+"tags": [
+"cat:huis",
+"col:bruin",
+"col:wit",
+"col:blauw",
+"t:open",
+"t:inuit"
+],
+"claims": [
+"cat:huis",
+"t:inuit"
+],
+"art": "de"
+},
+{
+"w": "raam",
+"d": "Je kijkt erdoor naar buiten. Het is van glas.",
+"cat": "huis",
+"col": [
+"blauw",
+"wit"
+],
+"tags": [
+"cat:huis",
+"col:blauw",
+"col:wit",
+"t:glas",
+"t:open",
+"t:uitkijken"
+],
+"claims": [
+"cat:huis",
+"t:glas",
+"t:uitkijken"
+],
+"art": "het"
+},
+{
+"w": "spiegel",
+"d": "Je ziet jezelf erin als je ervoor staat.",
+"cat": "huis",
+"col": [
+"grijs",
+"bruin"
+],
+"tags": [
+"cat:huis",
+"col:grijs",
+"col:bruin",
+"t:glas",
+"t:gezicht"
+],
+"claims": [
+"cat:huis",
+"t:gezicht"
+],
+"art": "de"
+},
+{
+"w": "bezem",
+"d": "Je veegt er de vloer mee schoon.",
+"cat": "huis",
+"col": [
+"bruin",
+"geel"
+],
+"tags": [
+"cat:huis",
+"col:bruin",
+"col:geel",
+"t:vegen"
+],
+"claims": [
+"cat:huis",
+"t:vegen"
+],
+"art": "de"
+},
+{
+"w": "emmer",
+"d": "Je doet er water in. Het heeft een hengsel.",
+"cat": "huis",
+"col": [
+"blauw",
+"rood",
+"geel"
+],
+"tags": [
+"cat:huis",
+"col:blauw",
+"col:rood",
+"col:geel",
+"t:water",
+"t:hengsel"
+],
+"claims": [
+"cat:huis",
+"t:hengsel"
+],
+"art": "de"
+},
+{
+"w": "pan",
+"d": "Je kookt er je eten in op het fornuis.",
+"cat": "huis",
+"col": [
+"zwart",
+"grijs"
+],
+"tags": [
+"cat:huis",
+"col:zwart",
+"col:grijs",
+"t:koken",
+"t:steel"
+],
+"claims": [
+"cat:huis",
+"t:koken"
+],
+"art": "de"
+},
+{
+"w": "lepel",
+"d": "Je eet er soep en yoghurt mee.",
+"cat": "huis",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:huis",
+"col:grijs",
+"t:bestek",
+"t:eten",
+"t:soep"
+],
+"claims": [
+"cat:huis",
+"t:bestek",
+"t:soep"
+],
+"art": "de"
+},
+{
+"w": "vork",
+"d": "Het heeft vier tanden en je prikt er in je eten.",
+"cat": "huis",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:huis",
+"col:grijs",
+"t:bestek",
+"t:eten",
+"t:prikken",
+"t:tanden"
+],
+"claims": [
+"cat:huis",
+"t:prikken"
+],
+"art": "de"
+},
+{
+"w": "mes",
+"d": "Het is scherp en je snijdt er je brood mee.",
+"cat": "huis",
+"col": [
+"grijs"
+],
+"tags": [
+"cat:huis",
+"col:grijs",
+"t:bestek",
+"t:eten",
+"t:snijden",
+"t:scherp"
+],
+"claims": [
+"cat:huis",
+"t:snijden"
+],
+"art": "het"
+},
+{
+"w": "glas",
+"d": "Je drinkt er water uit. Je kunt erdoorheen kijken.",
+"cat": "huis",
+"col": [
+"wit"
+],
+"tags": [
+"cat:huis",
+"col:wit",
+"t:drinken",
+"t:glas",
+"t:water"
+],
+"claims": [
+"cat:huis",
+"t:drinken",
+"t:glas"
+],
+"art": "het"
+},
+{
+"w": "fles",
+"d": "Er zit een dop op en je schenkt er drinken uit.",
+"cat": "huis",
+"col": [
+"wit",
+"groen",
+"blauw"
+],
+"tags": [
+"cat:huis",
+"col:wit",
+"col:groen",
+"col:blauw",
+"t:drinken",
+"t:glas",
+"t:dop"
+],
+"claims": [
+"cat:huis",
+"t:dop"
+],
+"art": "de"
+},
+{
+"w": "telefoon",
+"d": "Je belt ermee en praat met iemand ver weg.",
+"cat": "huis",
+"col": [
+"zwart",
+"wit"
+],
+"tags": [
+"cat:huis",
+"col:zwart",
+"col:wit",
+"t:bellen",
+"t:scherm"
+],
+"claims": [
+"cat:huis",
+"t:bellen"
+],
+"art": "de"
+},
+{
+"w": "televisie",
+"d": "Je kijkt ernaar. Er zijn filmpjes en tekenfilms op.",
+"cat": "huis",
+"col": [
+"zwart"
+],
+"tags": [
+"cat:huis",
+"col:zwart",
+"t:scherm",
+"t:film"
+],
+"claims": [
+"cat:huis",
+"t:scherm",
+"t:film"
+],
+"art": "de"
+},
+{
+"w": "zeep",
+"d": "Je wast je handen ermee. Er komt schuim van.",
+"cat": "huis",
+"col": [
+"roze",
+"wit",
+"blauw"
+],
+"tags": [
+"cat:huis",
+"col:roze",
+"col:wit",
+"col:blauw",
+"t:wassen",
+"t:schuim"
+],
+"claims": [
+"cat:huis",
+"t:wassen",
+"t:schuim"
+],
+"art": "de"
+},
+{
+"w": "kam",
+"d": "Je haalt hem door je haar, dan zit het netjes.",
+"cat": "huis",
+"col": [
+"blauw",
+"zwart",
+"rood"
+],
+"tags": [
+"cat:huis",
+"col:blauw",
+"col:zwart",
+"col:rood",
+"t:haar",
+"t:tanden"
+],
+"claims": [
+"cat:huis",
+"t:haar"
+],
+"art": "de"
+},
+{
+"w": "tandenborstel",
+"d": "Je poetst er elke dag je tanden mee.",
+"cat": "huis",
+"col": [
+"blauw",
+"roze",
+"groen"
+],
+"tags": [
+"cat:huis",
+"col:blauw",
+"col:roze",
+"col:groen",
+"t:tanden",
+"t:poetsen"
+],
+"claims": [
+"cat:huis",
+"t:poetsen"
+],
+"art": "de"
+},
+{
+"w": "sleutel",
+"d": "Je steekt het in het slot om de deur open te doen.",
+"cat": "huis",
+"col": [
+"grijs",
+"geel"
+],
+"tags": [
+"cat:huis",
+"col:grijs",
+"col:geel",
+"t:slot",
+"t:deur"
+],
+"claims": [
+"cat:huis",
+"t:slot"
+],
+"art": "de"
+},
+{
+"w": "boek",
+"d": "Je leest erin. Er staan verhalen en plaatjes in.",
+"cat": "school",
+"col": [
+"rood",
+"blauw",
+"bruin"
+],
+"tags": [
+"cat:school",
+"col:rood",
+"col:blauw",
+"col:bruin",
+"t:lezen",
+"t:bladzijden"
+],
+"claims": [
+"cat:school",
+"t:lezen",
+"t:bladzijden"
+],
+"art": "het"
+},
+{
+"w": "potlood",
+"d": "Je schrijft en tekent ermee. Je kunt het uitgummen.",
+"cat": "school",
+"col": [
+"geel",
+"blauw",
+"rood"
+],
+"tags": [
+"cat:school",
+"col:geel",
+"col:blauw",
+"col:rood",
+"t:schrijven",
+"t:puntig",
+"t:gum"
+],
+"claims": [
+"cat:school",
+"t:schrijven",
+"t:puntig"
+],
+"art": "het"
+},
+{
+"w": "schaar",
+"d": "Je knipt er papier mee. Het heeft twee scherpe kanten.",
+"cat": "school",
+"col": [
+"rood",
+"blauw",
+"grijs"
+],
+"tags": [
+"cat:school",
+"col:rood",
+"col:blauw",
+"col:grijs",
+"t:knippen",
+"t:papier",
+"t:scherp"
+],
+"claims": [
+"cat:school",
+"t:knippen"
+],
+"art": "de"
+},
+{
+"w": "liniaal",
+"d": "Je trekt er rechte lijnen mee en je meet ermee.",
+"cat": "school",
+"col": [
+"geel",
+"blauw"
+],
+"tags": [
+"cat:school",
+"col:geel",
+"col:blauw",
+"t:meten",
+"t:recht"
+],
+"claims": [
+"cat:school",
+"t:meten"
+],
+"art": "de"
+},
+{
+"w": "gum",
+"d": "Je veegt er potloodstrepen mee weg.",
+"cat": "school",
+"col": [
+"roze",
+"wit",
+"blauw"
+],
+"tags": [
+"cat:school",
+"col:roze",
+"col:wit",
+"col:blauw",
+"t:uitvegen"
+],
+"claims": [
+"cat:school",
+"t:uitvegen"
+],
+"art": "de"
+},
+{
+"w": "wereldbol",
+"d": "Het is een ronde kaart van de hele aarde. Je kunt hem laten draaien.",
+"cat": "school",
+"col": [
+"blauw",
+"groen"
+],
+"tags": [
+"cat:school",
+"col:blauw",
+"col:groen",
+"t:aarde",
+"t:draaien"
+],
+"claims": [
+"cat:school",
+"t:aarde",
+"t:draaien"
+],
+"art": "de"
+},
+{
+"w": "rugzak",
+"d": "Je draagt het op je rug en doet je boeken erin.",
+"cat": "school",
+"col": [
+"blauw",
+"rood",
+"zwart"
+],
+"tags": [
+"cat:school",
+"col:blauw",
+"col:rood",
+"col:zwart",
+"t:rug",
+"t:dragen"
+],
+"claims": [
+"cat:school",
+"t:rug"
+],
+"art": "de"
+},
+{
+"w": "piano",
+"d": "Het heeft witte en zwarte toetsen waar je op drukt.",
+"cat": "instrument",
+"col": [
+"zwart",
+"wit"
+],
+"tags": [
+"cat:instrument",
+"col:zwart",
+"col:wit",
+"t:toetsen"
+],
+"claims": [
+"cat:instrument",
+"t:toetsen"
+],
+"art": "de"
+},
+{
+"w": "gitaar",
+"d": "Het heeft snaren en je tokkelt erop met je vingers.",
+"cat": "instrument",
+"col": [
+"bruin",
+"rood"
+],
+"tags": [
+"cat:instrument",
+"col:bruin",
+"col:rood",
+"t:snaren",
+"t:tokkelen"
+],
+"claims": [
+"cat:instrument",
+"t:tokkelen"
+],
+"art": "de"
+},
+{
+"w": "viool",
+"d": "Je legt het onder je kin en strijkt met een stok over de snaren.",
+"cat": "instrument",
+"col": [
+"bruin"
+],
+"tags": [
+"cat:instrument",
+"col:bruin",
+"t:snaren",
+"t:strijkstok",
+"t:tokkelen"
+],
+"claims": [
+"cat:instrument",
+"t:strijkstok"
+],
+"art": "de"
+},
+{
+"w": "trompet",
+"d": "Het is van glimmend goud. Je blaast erin en drukt op drie knoppen.",
+"cat": "instrument",
+"col": [
+"geel"
+],
+"tags": [
+"cat:instrument",
+"col:geel",
+"t:blazen",
+"t:toeter"
+],
+"claims": [
+"cat:instrument",
+"t:blazen",
+"col:geel"
+],
+"art": "de"
+},
+{
+"w": "fluit",
+"d": "Het is lang en dun. Je blaast erin en bedekt de gaatjes met je vingers.",
+"cat": "instrument",
+"col": [
+"grijs",
+"zwart",
+"bruin"
+],
+"tags": [
+"cat:instrument",
+"col:grijs",
+"col:zwart",
+"col:bruin",
+"t:blazen",
+"t:gaatjes"
+],
+"claims": [
+"cat:instrument",
+"t:blazen",
+"t:gaatjes"
+],
+"art": "de"
+},
+{
+"w": "trommel",
+"d": "Je slaat er met stokjes op. Het maakt een luid geluid.",
+"cat": "instrument",
+"col": [
+"rood",
+"blauw"
+],
+"tags": [
+"cat:instrument",
+"col:rood",
+"col:blauw",
+"t:slaan",
+"t:stokjes"
+],
+"claims": [
+"cat:instrument",
+"t:slaan"
+],
+"art": "de"
+},
+{
+"w": "xylofoon",
+"d": "Het heeft gekleurde staafjes. Je slaat er met stokjes op.",
+"cat": "instrument",
+"col": [
+"rood",
+"geel",
+"blauw",
+"groen"
+],
+"tags": [
+"cat:instrument",
+"col:rood",
+"col:geel",
+"col:blauw",
+"col:groen",
+"t:slaan",
+"t:stokjes",
+"t:staafjes"
+],
+"claims": [
+"cat:instrument",
+"t:staafjes"
+],
+"art": "de"
+},
+{
+"w": "microfoon",
+"d": "Je zingt of praat erin, zodat iedereen je kan horen.",
+"cat": "instrument",
+"col": [
+"zwart",
+"grijs"
+],
+"tags": [
+"cat:instrument",
+"col:zwart",
+"col:grijs",
+"t:zingen",
+"t:stem"
+],
+"claims": [
+"cat:instrument",
+"t:stem",
+"t:zingen"
+],
+"art": "de"
+},
+{
+"w": "roos",
+"d": "Het is een bloem met scherpe doorns aan de steel.",
+"cat": "plant",
+"col": [
+"rood",
+"roze",
+"wit",
+"geel"
+],
+"tags": [
+"cat:plant",
+"col:rood",
+"col:roze",
+"col:wit",
+"col:geel",
+"t:bloem",
+"t:doorns"
+],
+"claims": [
+"cat:plant",
+"t:doorns",
+"t:bloem"
+],
+"art": "de"
+},
+{
+"w": "tulp",
+"d": "Het is een bloem in de lente die uit een bolletje groeit.",
+"cat": "plant",
+"col": [
+"rood",
+"geel",
+"roze",
+"paars"
+],
+"tags": [
+"cat:plant",
+"col:rood",
+"col:geel",
+"col:roze",
+"col:paars",
+"t:bloem",
+"t:bol"
+],
+"claims": [
+"cat:plant",
+"t:bloem",
+"t:bol"
+],
+"art": "de"
+},
+{
+"w": "zonnebloem",
+"d": "Het is een heel grote gele bloem die naar de zon draait.",
+"cat": "plant",
+"col": [
+"geel",
+"bruin"
+],
+"tags": [
+"cat:plant",
+"col:geel",
+"col:bruin",
+"t:bloem",
+"t:groot"
+],
+"claims": [
+"cat:plant",
+"t:bloem",
+"t:groot",
+"col:geel"
+],
+"art": "de"
+},
+{
+"w": "cactus",
+"d": "Het is groen met stekels en het groeit in de woestijn.",
+"cat": "plant",
+"col": [
+"groen"
+],
+"tags": [
+"cat:plant",
+"col:groen",
+"t:doorns",
+"t:woestijn"
+],
+"claims": [
+"cat:plant",
+"t:woestijn"
+],
+"art": "de"
+},
+{
+"w": "boom",
+"d": "Het heeft een dikke stam en veel bladeren. Vogels maken er nesten in.",
+"cat": "plant",
+"col": [
+"groen",
+"bruin"
+],
+"tags": [
+"cat:plant",
+"col:groen",
+"col:bruin",
+"t:stam",
+"t:groot"
+],
+"claims": [
+"cat:plant",
+"t:stam"
+],
+"art": "de"
+},
+{
+"w": "klaver",
+"d": "Als je er één met vier blaadjes vindt, heb je geluk.",
+"cat": "plant",
+"col": [
+"groen"
+],
+"tags": [
+"cat:plant",
+"col:groen",
+"t:blaadjes"
+],
+"claims": [
+"cat:plant",
+"t:blaadjes"
+],
+"art": "de"
+},
+{
+"w": "gras",
+"d": "Het is groen en groeit op het veld. Koeien eten het.",
+"cat": "plant",
+"col": [
+"groen"
+],
+"tags": [
+"cat:plant",
+"col:groen",
+"t:veld"
+],
+"claims": [
+"cat:plant",
+"col:groen",
+"t:veld"
+],
+"art": "het"
+},
+{
+"w": "paddenstoel",
+"d": "Het groeit in het bos en heeft een hoedje op een steeltje.",
+"cat": "plant",
+"col": [
+"rood",
+"wit",
+"bruin"
+],
+"tags": [
+"cat:plant",
+"col:rood",
+"col:wit",
+"col:bruin",
+"t:bos",
+"t:hoedje"
+],
+"claims": [
+"cat:plant",
+"t:hoedje"
+],
+"art": "de"
+},
+{
+"w": "neus",
+"d": "Hiermee kun je ruiken.",
+"cat": "lichaam",
+"col": [
+"roze"
+],
+"tags": [
+"cat:lichaam",
+"col:roze",
+"t:ruiken",
+"t:gezicht"
+],
+"claims": [
+"cat:lichaam",
+"t:ruiken"
+],
+"art": "de"
+},
+{
+"w": "oog",
+"d": "Hiermee kun je zien. Je hebt er twee van.",
+"cat": "lichaam",
+"col": [
+"wit",
+"blauw",
+"bruin"
+],
+"tags": [
+"cat:lichaam",
+"col:wit",
+"col:blauw",
+"col:bruin",
+"t:zien",
+"t:gezicht"
+],
+"claims": [
+"cat:lichaam",
+"t:zien"
+],
+"art": "het"
+},
+{
+"w": "oor",
+"d": "Hiermee kun je horen. Je hebt er twee van.",
+"cat": "lichaam",
+"col": [
+"roze"
+],
+"tags": [
+"cat:lichaam",
+"col:roze",
+"t:horen",
+"t:gezicht"
+],
+"claims": [
+"cat:lichaam",
+"t:horen"
+],
+"art": "het"
+},
+{
+"w": "tong",
+"d": "Hiermee proef je hoe lekker het is. Het zit in je mond.",
+"cat": "lichaam",
+"col": [
+"roze",
+"rood"
+],
+"tags": [
+"cat:lichaam",
+"col:roze",
+"col:rood",
+"t:proeven",
+"t:mond"
+],
+"claims": [
+"cat:lichaam",
+"t:proeven"
+],
+"art": "de"
+},
+{
+"w": "tand",
+"d": "Hiermee bijt je in een appel. Je poetst hem elke dag.",
+"cat": "lichaam",
+"col": [
+"wit"
+],
+"tags": [
+"cat:lichaam",
+"col:wit",
+"t:bijten",
+"t:mond"
+],
+"claims": [
+"cat:lichaam",
+"t:bijten"
+],
+"art": "de"
+},
+{
+"w": "hand",
+"d": "Je hebt er vijf vingers aan en je kunt ermee zwaaien.",
+"cat": "lichaam",
+"col": [
+"roze"
+],
+"tags": [
+"cat:lichaam",
+"col:roze",
+"t:vingers",
+"t:pakken"
+],
+"claims": [
+"cat:lichaam",
+"t:vingers"
+],
+"art": "de"
+},
+{
+"w": "voet",
+"d": "Je zet hem in je schoen. Er zitten tenen aan.",
+"cat": "lichaam",
+"col": [
+"roze"
+],
+"tags": [
+"cat:lichaam",
+"col:roze",
+"t:lopen",
+"t:tenen"
+],
+"claims": [
+"cat:lichaam",
+"t:tenen"
+],
+"art": "de"
+},
+{
+"w": "hart",
+"d": "Het zit in je borst en gaat boem boem.",
+"cat": "lichaam",
+"col": [
+"rood"
+],
+"tags": [
+"cat:lichaam",
+"col:rood",
+"t:kloppen",
+"t:borst"
+],
+"claims": [
+"cat:lichaam",
+"t:kloppen"
+],
+"art": "het"
+},
+{
+"w": "zon",
+"d": "Het is een grote gele bal aan de hemel. Overdag geeft het licht en warmte.",
+"cat": "hemel",
+"col": [
+"geel",
+"oranje"
+],
+"tags": [
+"cat:hemel",
+"col:geel",
+"col:oranje",
+"t:dag",
+"t:warm",
+"t:licht"
+],
+"claims": [
+"cat:hemel",
+"t:dag"
+],
+"art": "de"
+},
+{
+"w": "maan",
+"d": "Je ziet hem in de nacht aan de hemel. Soms is hij rond en soms een sikkel.",
+"cat": "hemel",
+"col": [
+"geel",
+"wit",
+"grijs"
+],
+"tags": [
+"cat:hemel",
+"col:geel",
+"col:wit",
+"col:grijs",
+"t:nacht"
+],
+"claims": [
+"cat:hemel",
+"t:nacht"
+],
+"art": "de"
+},
+{
+"w": "ster",
+"d": "Het twinkelt in de nacht aan de hemel. Er zijn er heel veel.",
+"cat": "hemel",
+"col": [
+"geel",
+"wit"
+],
+"tags": [
+"cat:hemel",
+"col:geel",
+"col:wit",
+"t:nacht",
+"t:twinkelen"
+],
+"claims": [
+"cat:hemel",
+"t:twinkelen"
+],
+"art": "de"
+},
+{
+"w": "regenboog",
+"d": "Er zijn zeven kleuren in een grote boog. Je ziet hem als de zon schijnt en het regent.",
+"cat": "weer",
+"col": [
+"rood",
+"oranje",
+"geel",
+"groen",
+"blauw",
+"paars"
+],
+"tags": [
+"cat:weer",
+"col:rood",
+"col:oranje",
+"col:geel",
+"col:groen",
+"col:blauw",
+"col:paars",
+"t:boog",
+"t:kleuren"
+],
+"claims": [
+"cat:weer",
+"t:boog"
+],
+"art": "de"
+},
+{
+"w": "wolk",
+"d": "Het zweeft hoog aan de hemel. Het is wit of grijs en er kan regen uit vallen.",
+"cat": "weer",
+"col": [
+"wit",
+"grijs"
+],
+"tags": [
+"cat:weer",
+"col:wit",
+"col:grijs",
+"t:pluizig",
+"t:regen"
+],
+"claims": [
+"cat:weer",
+"t:pluizig"
+],
+"art": "de"
+},
+{
+"w": "sneeuwpop",
+"d": "Het is gemaakt van sneeuw, met een wortel als neus.",
+"cat": "weer",
+"col": [
+"wit"
+],
+"tags": [
+"cat:weer",
+"col:wit",
+"t:winter",
+"t:koud",
+"t:wortelneus"
+],
+"claims": [
+"cat:weer",
+"t:wortelneus"
+],
+"art": "de"
+},
+{
+"w": "bliksem",
+"d": "Het flitst aan de hemel bij onweer en daarna komt de donder.",
+"cat": "weer",
+"col": [
+"geel"
+],
+"tags": [
+"cat:weer",
+"col:geel",
+"t:onweer",
+"t:licht"
+],
+"claims": [
+"cat:weer",
+"t:onweer"
+],
+"art": "de"
+},
+{
+"w": "paraplu",
+"d": "Je spant hem open als het regent, zodat je droog blijft.",
+"cat": "weer",
+"col": [
+"rood",
+"blauw",
+"geel",
+"zwart"
+],
+"tags": [
+"cat:weer",
+"col:rood",
+"col:blauw",
+"col:geel",
+"col:zwart",
+"t:regen",
+"t:open"
+],
+"claims": [
+"cat:weer",
+"t:regen",
+"t:open"
+],
+"art": "de"
+},
+{
+"w": "kerk",
+"d": "Het is een gebouw met een hoge toren en klokken die luiden.",
+"cat": "gebouw",
+"col": [
+"bruin",
+"wit",
+"rood"
+],
+"tags": [
+"cat:gebouw",
+"col:bruin",
+"col:wit",
+"col:rood",
+"t:toren",
+"t:klokken"
+],
+"claims": [
+"cat:gebouw",
+"t:klokken"
+],
+"art": "de"
+},
+{
+"w": "kasteel",
+"d": "Er wonen een koning en een koningin. Het heeft torens en een gracht.",
+"cat": "gebouw",
+"col": [
+"grijs",
+"bruin"
+],
+"tags": [
+"cat:gebouw",
+"col:grijs",
+"col:bruin",
+"t:toren",
+"t:koning",
+"t:wonen"
+],
+"claims": [
+"cat:gebouw",
+"t:koning"
+],
+"art": "het"
+},
+{
+"w": "school",
+"d": "Hier leer je lezen en rekenen met je juf en je klas.",
+"cat": "gebouw",
+"col": [
+"rood",
+"geel"
+],
+"tags": [
+"cat:gebouw",
+"col:rood",
+"col:geel",
+"t:leren"
+],
+"claims": [
+"cat:gebouw",
+"t:leren"
+],
+"art": "de"
+},
+{
+"w": "ziekenhuis",
+"d": "Hier werken dokters die zieke mensen beter maken.",
+"cat": "gebouw",
+"col": [
+"wit",
+"rood"
+],
+"tags": [
+"cat:gebouw",
+"col:wit",
+"col:rood",
+"t:dokter",
+"t:ziek"
+],
+"claims": [
+"cat:gebouw",
+"t:dokter"
+],
+"art": "het"
+},
+{
+"w": "huis",
+"d": "Hier woon je met papa en mama. Het heeft een dak en een deur.",
+"cat": "gebouw",
+"col": [
+"rood",
+"bruin",
+"wit"
+],
+"tags": [
+"cat:gebouw",
+"col:rood",
+"col:bruin",
+"col:wit",
+"t:wonen",
+"t:dak"
+],
+"claims": [
+"cat:gebouw",
+"t:wonen",
+"t:dak"
+],
+"art": "het"
+},
+{
+"w": "tent",
+"d": "Je slaapt erin als je gaat kamperen. Het is van doek.",
+"cat": "gebouw",
+"col": [
+"groen",
+"oranje",
+"blauw"
+],
+"tags": [
+"cat:gebouw",
+"col:groen",
+"col:oranje",
+"col:blauw",
+"t:kamperen",
+"t:doek"
+],
+"claims": [
+"cat:gebouw",
+"t:kamperen"
+],
+"art": "de"
+},
+{
+"w": "brandweerman",
+"d": "Hij blust branden met een grote slang vol water.",
+"cat": "mensen",
+"col": [
+"rood",
+"geel"
+],
+"tags": [
+"cat:mensen",
+"col:rood",
+"col:geel",
+"t:brand",
+"t:helm"
+],
+"claims": [
+"cat:mensen",
+"t:brand"
+],
+"art": "de"
+},
+{
+"w": "dokter",
+"d": "Zij maakt zieke mensen beter. Ze draagt een witte jas.",
+"cat": "mensen",
+"col": [
+"wit"
+],
+"tags": [
+"cat:mensen",
+"col:wit",
+"t:ziek",
+"t:helpen"
+],
+"claims": [
+"cat:mensen",
+"t:ziek",
+"t:helpen"
+],
+"art": "de"
+},
+{
+"w": "kok",
+"d": "Hij kookt lekker eten en draagt een hoge witte muts.",
+"cat": "mensen",
+"col": [
+"wit"
+],
+"tags": [
+"cat:mensen",
+"col:wit",
+"t:koken",
+"t:muts"
+],
+"claims": [
+"cat:mensen",
+"t:koken"
+],
+"art": "de"
+},
+{
+"w": "astronaut",
+"d": "Hij reist met een raket naar de ruimte en draagt een speciaal pak.",
+"cat": "mensen",
+"col": [
+"wit"
+],
+"tags": [
+"cat:mensen",
+"col:wit",
+"t:ruimte",
+"t:helm"
+],
+"claims": [
+"cat:mensen",
+"t:ruimte"
+],
+"art": "de"
+},
+{
+"w": "boer",
+"d": "Hij heeft koeien en varkens en werkt op het land.",
+"cat": "mensen",
+"col": [
+"blauw",
+"groen"
+],
+"tags": [
+"cat:mensen",
+"col:blauw",
+"col:groen",
+"t:land",
+"t:dieren"
+],
+"claims": [
+"cat:mensen",
+"t:land"
+],
+"art": "de"
+},
+{
+"w": "clown",
+"d": "Hij heeft een rode neus en maakt iedereen aan het lachen in het circus.",
+"cat": "mensen",
+"col": [
+"rood",
+"wit",
+"geel"
+],
+"tags": [
+"cat:mensen",
+"col:rood",
+"col:wit",
+"col:geel",
+"t:circus",
+"t:neus"
+],
+"claims": [
+"cat:mensen",
+"t:circus"
+],
+"art": "de"
+},
+{
+"w": "prinses",
+"d": "Zij woont in een kasteel en draagt een kroon en een mooie jurk.",
+"cat": "mensen",
+"col": [
+"roze"
+],
+"tags": [
+"cat:mensen",
+"col:roze",
+"t:kroon",
+"t:jurk",
+"t:kasteel",
+"t:meisje"
+],
+"claims": [
+"cat:mensen",
+"t:kroon",
+"t:meisje"
+],
+"art": "de"
+},
+{
+"w": "koning",
+"d": "Hij draagt een gouden kroon en regeert over het land.",
+"cat": "mensen",
+"col": [
+"geel",
+"rood"
+],
+"tags": [
+"cat:mensen",
+"col:geel",
+"col:rood",
+"t:kroon",
+"t:kasteel",
+"t:regeren"
+],
+"claims": [
+"cat:mensen",
+"t:kroon",
+"t:regeren"
+],
+"art": "de"
+},
+{
+"w": "tovenaar",
+"d": "Hij kan toveren met zijn toverstaf. Hij draagt een puntige hoed.",
+"cat": "mensen",
+"col": [
+"paars",
+"blauw"
+],
+"tags": [
+"cat:mensen",
+"col:paars",
+"col:blauw",
+"t:toveren",
+"t:hoed"
+],
+"claims": [
+"cat:mensen",
+"t:toveren"
+],
+"art": "de"
+}
+]

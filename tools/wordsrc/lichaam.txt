@@ -1,0 +1,61 @@
+oog|het|lichaam|Eye|irr
+oor|het|lichaam|Ear
+neus|de|lichaam|Nose
+mond|de|lichaam|Mouth|irr
+tong|de|lichaam|Tongue
+tand|de|lichaam|Tooth|irr
+been|het|lichaam|Leg
+voet|de|lichaam|@custom|
+hand|de|lichaam|Hand with fingers splayed|irr
+arm|de|lichaam|Flexed biceps|alt=spier
+vin-ger|de|lichaam|Index pointing up|irr
+duim|de|lichaam|Thumbs up|alt=goed
+hart|het|lichaam,vormen|Red heart|alt=hard
+long|de|lichaam|Lungs
+voet-*stap-pen|de|lichaam|Footprints|alt=voetstap
+bril|de|kleding,lichaam|Glasses
+zon-ne-*bril|de|kleding,lichaam|Sunglasses|alt=bril
+kus|de|lichaam,gevoelens|Kiss mark
+tan-den-*bor-stel|de|huis,lichaam|Toothbrush
+zeep|de|huis,lichaam|Soap
+spons|de|huis,lichaam|Sponge
+bad|het|huis,lichaam|Bathtub|irr
+dou-che|de|huis,lichaam|Shower|irr
+toi-let|het|huis,lichaam|Toilet|irr
+pleis-ter|de|lichaam|Adhesive bandage
+ther-mo-*me-ter|de|lichaam|Thermometer|irr
+kam|de|huis,lichaam|Hair pick|alt=borstel
+zeep-*bel|de|huis,speelgoed|Bubbles
+jas|de|kleding|Coat
+broek|de|kleding|Jeans
+shirt|het|kleding|T-shirt|irr
+jurk|de|kleding|Dress
+sok|de|kleding|Socks|alt=sokken
+pet|de|kleding|Billed cap|alt=muts
+hoed|de|kleding|Womans hat|irr
+kroon|de|kleding,sprookjes|Crown
+schoen|de|kleding|Mans shoe
+laars|de|kleding|Womans boot
+san-*daal|de|kleding|Womans sandal|irr
+slip-per|de|kleding|Thong sandal
+sport-*schoen|de|kleding|Running shoe|alt=schoen
+bal-let-*schoen|de|kleding|Ballet shoes|alt=schoen
+hand-*schoen|de|kleding|Gloves|irr
+sjaal|de|kleding|Scarf|irr
+strop-*das|de|kleding|Necktie
+bad-pak|het|kleding|One-piece swimsuit|irr
+rug-zak|de|kleding,school|Backpack|irr
+tas|de|kleding|Handbag
+kof-fer|de|kleding,voertuigen|Luggage
+pa-ra-*plu|de|weer,kleding|Closed umbrella|irr
+ring|de|kleding|Ring
+di-a-*mant|de|kleding|Gem stone|irr;alt=juweel
+hor-lo-ge|het|kleding,tijd|Watch|irr;alt=uurwerk
+schaar|de|school,huis|Scissors
+naald|de|huis|Sewing needle|irr
+ga-ren|het|huis|Thread|irr
+wol|de|huis|Yarn
+lint|het|kleding,feest|Ribbon|alt=strik
+dok-ters-jas|de|beroepen,kleding|Lab coat|alt=jas
+he-sje|het|kleding|Safety vest|alt=jas
+helm|de|kleding,voertuigen|Rescue workers helmet

@@ -1,0 +1,106 @@
+# word|art|themes|fluent|opts      (hyphen = syllable break, ~ = break inside ng/nk, * = stressed syllable)
+kat|de|huisdieren,dieren|Cat|alt=poes
+hond|de|huisdieren,dieren|Dog|alt=pup
+vis|de|zee,dieren|Fish
+vos|de|dieren|Fox
+muis|de|dieren,huisdieren|Mouse
+rat|de|dieren|Rat
+ko-nijn|het|huisdieren,dieren|Rabbit|alt=haas
+koe|de|boerderij,dieren|Cow
+paard|het|boerderij,dieren|Horse|alt=pony
+var-ken|het|boerderij,dieren|Pig|alt=zwijn
+schaap|het|boerderij,dieren|Ewe|alt=lam
+geit|de|boerderij,dieren|Goat
+kip|de|boerderij,vogels|Chicken|alt=hen
+haan|de|boerderij,vogels|Rooster
+eend|de|boerderij,vogels|Duck
+gans|de|boerderij,vogels|Goose
+kal-koen|de|boerderij,vogels|Turkey
+e-zel|de|boerderij,dieren|Donkey
+os|de|boerderij,dieren|Ox|alt=stier
+ram|de|boerderij,dieren|Ram|alt=schaap
+kui-ken|het|boerderij,vogels|Baby chick|alt=kip
+vlin-der|de|insecten|Butterfly
+bij|de|insecten|Honeybee|alt=honingbij
+mier|de|insecten|Ant
+vlieg|de|insecten|Fly
+spin|de|insecten|Spider
+lie-ve-heers-*beest-je|het|insecten|Lady beetle|irr;alt=kever
+worm|de|insecten|Worm
+slak|de|insecten|Snail
+ke-ver|de|insecten|Beetle|alt=lieveheersbeestje
+mug|de|insecten|Mosquito
+sprink-haan|de|insecten|Cricket|alt=krekel
+spin-nen-*web|het|insecten|Spider web
+wal-vis|de|zee,dieren|Whale|alt=vis
+dol-fijn|de|zee,dieren|Dolphin|alt=vis
+haai|de|zee,dieren|Shark|alt=vis
+krab|de|zee,dieren|Crab
+kwal|de|zee,dieren|Jellyfish
+oc-to-pus|de|zee,dieren|Octopus|alt=inktvis;irr
+inkt-vis|de|zee,dieren|Squid|alt=octopus
+zee-hond|de|zee,dieren|Seal|alt=zeeleeuw
+schild-pad|de|zee,dieren|Turtle|alt=schildpad
+gar-naal|de|zee,dieren|Shrimp
+kreeft|de|zee,dieren|Lobster
+schelp|de|zee|Spiral shell
+ko-gel-vis|de|zee,dieren|Blowfish|alt=vis
+pin-guïn|de|dieren,vogels|Penguin|irr
+ot-ter|de|dieren|Otter
+be-ver|de|dieren|Beaver
+eek-hoorn|de|dieren|Chipmunk|alt=streepeekhoorn
+e-gel|de|dieren|Hedgehog
+was-beer|de|dieren|Raccoon
+stink-dier|het|dieren|Skunk
+lui-aard|de|dieren|Sloth
+ko-a-la|de|dieren|Koala|irr
+kan-goe-roe|de|dieren|Kangaroo
+pan-da|de|dieren|Panda
+ijs-beer|de|dieren|Polar bear|alt=beer
+beer|de|dieren|Bear|alt=ijsbeer
+wolf|de|dieren|Wolf
+leeuw|de|dieren|Lion
+tij-ger|de|dieren|Tiger
+lui-*paard|het|dieren|Leopard|alt=panter
+ze-bra|de|dieren|Zebra|irr
+gi-*raf|de|dieren|Giraffe|irr
+o-li-*fant|de|dieren|Elephant|irr
+neus-hoorn|de|dieren|Rhinoceros|alt=rhino
+nijl-*paard|het|dieren|Hippopotamus|alt=nijlpaard
+aap|de|dieren|Monkey|alt=gorilla
+go-ril-la|de|dieren|Gorilla|irr;alt=aap
+ka-*meel|de|dieren|Two-hump camel|alt=dromedaris
+dro-me-*da-ris|de|dieren|Camel|alt=kameel;irr
+kro-ko-*dil|de|dieren|Crocodile|alt=krokodil;irr
+ha-ge-*dis|de|dieren|Lizard|irr
+slang|de|dieren|Snake
+kik-ker|de|dieren|Frog
+vleer-muis|de|dieren,vogels|Bat
+uil|de|vogels,dieren|Owl
+a-de-*laar|de|vogels,dieren|Eagle|alt=arend;irr
+pa-pe-*gaai|de|vogels,dieren|Parrot|irr
+fla-*min-go|de|vogels,dieren|Flamingo|irr
+pauw|de|vogels,dieren|Peacock
+zwaan|de|vogels,dieren|Swan
+duif|de|vogels,dieren|Dove
+vo-gel|de|vogels,dieren|Bird|irr
+me-rel|de|vogels,dieren|Blackbird|alt=vogel;irr
+nest|het|vogels,natuur|Empty nest
+ei|het|boerderij,eten|Egg
+veer|de|vogels,natuur|Feather
+bot|het|lichaam|Bone
+di-no-*sau-rus|de|dieren|T-rex|irr
+lang-*hals|de|dieren|Sauropod|alt=dinosaurus
+draak|de|sprookjes,dieren|Dragon
+een-hoorn|de|sprookjes,dieren|Unicorn
+mam-moet|de|dieren|Mammoth
+do-do|de|dieren,vogels|Dodo|irr
+hert|het|dieren,natuur|Deer|alt=rendier
+e-land|de|dieren|Moose|irr
+la-ma|de|dieren|Llama|irr
+bi-zon|de|dieren|Bison|irr;alt=buffel
+buf-fel|de|dieren|Water buffalo|alt=bizon
+das|de|dieren|Badger
+ham-ster|de|huisdieren,dieren|Hamster
+zee-meer-min|de|sprookjes|Woman merpeople
+fee|de|sprookjes,mensen|Woman fairy

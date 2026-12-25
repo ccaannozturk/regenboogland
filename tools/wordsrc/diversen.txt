@@ -1,0 +1,57 @@
+rood|x|kleuren|Red circle
+blauw|x|kleuren|Blue circle
+geel|x|kleuren|Yellow circle
+groen|x|kleuren|Green circle
+o-ran-je|x|kleuren|Orange circle|irr
+paars|x|kleuren|Purple circle
+bruin|x|kleuren|Brown circle
+zwart|x|kleuren|Black circle
+wit|x|kleuren|White circle
+ro-ze|x|kleuren|Pink heart|irr
+grijs|x|kleuren|Grey heart
+twee|x|getallen|Keycap 2
+drie|x|getallen|Keycap 3
+vier|x|getallen|Keycap 4
+vijf|x|getallen|Keycap 5
+zes|x|getallen|Keycap 6
+ze-ven|x|getallen|Keycap 7|irr
+acht|x|getallen|Keycap 8
+ne-gen|x|getallen|Keycap 9|irr
+tien|x|getallen|Keycap 10
+cir-kel|de|vormen|Red circle|irr;alt=rond
+vier-kant|het|vormen|Red square|alt=vierkant
+drie-hoek|de|vormen|Red triangle
+ruit|de|vormen|Large blue diamond|alt=diamant
+links|x|richtingen|Left arrow
+rechts|x|richtingen|Right arrow
+bo-ven|x|richtingen|Up arrow|irr
+on-der|x|richtingen|Down arrow
+om-hoog|x|richtingen|Fast up button|irr
+om-laag|x|richtingen|Fast down button|irr
+ja|x|woordjes|Check mark button|irr
+nee|x|woordjes|Cross mark button
+goed|x|woordjes|Thumbs up|irr;alt=duim
+slecht|x|woordjes|Thumbs down
+plus|x|woordjes|Plus
+min|x|woordjes|Minus
+start|x|woordjes|Play button
+stop|x|woordjes|Stop button|alt=stoppen
+hard|x|woordjes|Speaker high volume|irr;alt=luid,hart
+zacht|x|woordjes|Speaker low volume|alt=zachtjes
+groot|x|woordjes|Elephant|alt=olifant
+klein|x|woordjes|Mouse|alt=muis
+o-pen|x|woordjes|Unlocked|irr;alt=los
+dicht|x|woordjes|Locked|alt=slot
+bin-nen|x|woordjes|House|alt=huis
+bui-ten|x|woordjes|Deciduous tree|alt=boom
+snel|x|woordjes|Leopard|alt=luipaard
+lang-zaam|x|woordjes|Snail|alt=slak
+droog|x|woordjes|Desert|irr
+nat|x|woordjes|Droplet|alt=druppel
+licht|x|woordjes|Light bulb|alt=lamp
+don-ker|x|woordjes|New moon|alt=nacht
+sterk|x|woordjes|Flexed biceps|alt=arm
+zwak|x|woordjes|Low battery|alt=leeg
+hoog|x|woordjes|Mountain|irr;alt=berg,heuvel
+laag|x|woordjes|Hole|irr;alt=gat
+gat|het|woordjes|Hole|alt=laag

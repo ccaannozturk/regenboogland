@@ -1,0 +1,25 @@
+/* sort board for Woordentuin. Prefix wo-sb. Chrome 80 safe. */
+.wo-sb { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: space-around; position: relative; }
+.wo-sb-items { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; max-width: calc(var(--u) * 12.2); min-height: calc(var(--u) * 2.2); }
+.wo-sb-item { position: relative; width: calc(var(--u) * 1.9); height: calc(var(--u) * 1.9); margin: calc(var(--u) * 0.1); border-radius: calc(var(--u) * 0.42); background: #fff; box-shadow: 0 calc(var(--u) * 0.08) 0 #e6cf8b, var(--shadow); touch-action: none; transition: transform 240ms var(--ease-pop); z-index: 1; animation: wo-sb-in 380ms var(--ease-pop) both; }
+.wo-sb-item.is-dragging { transition: none; z-index: 30; box-shadow: 0 calc(var(--u) * 0.3) calc(var(--u) * 0.4) rgba(58, 42, 106, 0.3); }
+.wo-sb-item.is-selected { box-shadow: 0 0 0 calc(var(--u) * 0.1) var(--purple), var(--shadow); }
+.wo-sb-itemin { position: absolute; left: calc(var(--u) * 0.1); top: calc(var(--u) * 0.1); right: calc(var(--u) * 0.1); bottom: calc(var(--u) * 0.1); display: flex; align-items: center; justify-content: center; border-radius: calc(var(--u) * 0.3); pointer-events: none; }
+.wo-sb-itemin .rb-pic { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.wo-sb-text { font-family: var(--f-read); font-weight: 700; font-size: calc(var(--u) * 1.05); color: var(--purple-dark); line-height: 1; pointer-events: none; }
+.wo-sb-item.is-shake .wo-sb-itemin { animation: wo-sb-shake 420ms ease-in-out; }
+@keyframes wo-sb-shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(calc(var(--u) * -0.18)); } 40% { transform: translateX(calc(var(--u) * 0.18)); } 60% { transform: translateX(calc(var(--u) * -0.12)); } 80% { transform: translateX(calc(var(--u) * 0.1)); } }
+@keyframes wo-sb-in { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.wo-sb-bins { display: flex; align-items: flex-end; justify-content: center; }
+.wo-sb-bin { position: relative; width: calc(var(--u) * 3.8); min-height: calc(var(--u) * 2.9); margin: 0 calc(var(--u) * 0.35); transition: transform 200ms var(--ease-pop); }
+.wo-sb-binin { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: calc(var(--u) * 0.3); background: #fff; box-shadow: 0 calc(var(--u) * 0.1) 0 #d8ccf7, var(--shadow); }
+.wo-sb-bin.is-hot, .wo-sb-bin.is-ready { transform: scale(1.05); }
+.wo-sb-bin.is-hot .wo-sb-binin { box-shadow: 0 0 0 calc(var(--u) * 0.12) var(--yellow), var(--shadow); }
+.wo-sb-bin.is-wiggle { animation: wo-sb-wig 450ms ease-in-out; }
+@keyframes wo-sb-wig { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-4deg) scale(1.04); } 75% { transform: rotate(4deg) scale(1.04); } }
+.wo-sb-label { font-family: var(--f-read); font-weight: 700; font-size: calc(var(--u) * 1.15); line-height: 1; color: #fff; pointer-events: none; }
+.wo-sb-inside { display: flex; flex-wrap: wrap; justify-content: center; max-width: 100%; padding: 0 calc(var(--u) * 0.12); pointer-events: none; }
+.wo-sb-mini { width: calc(var(--u) * 0.62); height: calc(var(--u) * 0.62); margin: calc(var(--u) * 0.03); animation: wo-sb-in 320ms var(--ease-pop) both; display: flex; align-items: center; justify-content: center; }
+.wo-sb-mini .rb-pic { width: 100%; height: 100%; object-fit: contain; }
+.wo-sb-minitext { font-family: var(--f-read); font-weight: 700; font-size: calc(var(--u) * 0.55); color: #fff; margin: 0 calc(var(--u) * 0.04); }

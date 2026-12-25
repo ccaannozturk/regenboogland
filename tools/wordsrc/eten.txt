@@ -1,0 +1,86 @@
+ap-pel|de|fruit,eten|Red apple
+ba-*naan|de|fruit,eten|Banana
+peer|de|fruit,eten|Pear
+si-*naas-ap-pel|de|fruit,eten|Tangerine|alt=mandarijn
+ci-troen|de|fruit,eten|Lemon|irr
+li-moen|de|fruit,eten|Lime|irr
+druif|de|fruit,eten|Grapes
+aard-*bei|de|fruit,eten|Strawberry
+kers|de|fruit,eten|Cherries
+me-*loen|de|fruit,eten|Melon
+wa-ter-me-*loen|de|fruit,eten|Watermelon|alt=meloen;irr
+a-na-nas|de|fruit,eten|Pineapple|irr
+per-zik|de|fruit,eten|Peach
+ko-kos-*noot|de|fruit,eten|Coconut|irr
+man-go|de|fruit,eten|Mango
+ki-wi|de|fruit,eten|Kiwi fruit|irr
+bos-bes|de|fruit,eten|Blueberries|alt=bes
+o-lijf|de|eten|Olive|irr
+to-*maat|de|groente,eten|Tomato
+wor-tel|de|groente,eten|Carrot
+kom-kom-mer|de|groente,eten|Cucumber
+aard-ap-pel|de|groente,eten|Potato
+ui|de|groente,eten|Onion
+sla|de|groente,eten|Leafy green|alt=salade;irr
+sa-*la-de|de|groente,eten|Green salad|alt=sla;irr
+broc-co-li|de|groente,eten|Broccoli|irr
+pa-*pri-ka|de|groente,eten|Bell pepper|irr
+pe-per|de|groente,eten|Hot pepper|irr
+pad-den-*stoel|de|groente,natuur|Mushroom
+knof-look|de|groente,eten|Garlic
+peul|de|groente,eten|Pea pod|alt=erwt
+pin-da|de|eten|Peanuts|alt=noot
+ka-stan-je|de|natuur,eten|Chestnut|irr
+a-vo-*ca-do|de|fruit,eten|Avocado|irr
+brood|het|eten|Bread|alt=boterham
+stok-*brood|het|eten|Baguette bread|alt=brood
+crois-*sant|de|eten|Croissant|irr;r=asan
+kaas|de|eten|Cheese wedge
+bo-ter|de|eten|Butter|irr
+melk|de|eten,drinken|Glass of milk
+koek-je|het|eten|Cookie|alt=koek
+taart|de|eten,feest|Birthday cake|alt=cake
+ge-*bak|het|eten|Shortcake|alt=taart
+cup-cake|de|eten,feest|Cupcake|irr;alt=taartje,muffin
+snoep|het|eten|Candy|alt=snoepje
+lol-ly|de|eten|Lollipop|irr
+cho-co-*la-de|de|eten|Chocolate bar|irr;alt=chocola
+ijs|het|eten|Ice cream|alt=ijsje
+ijs-blok-je|het|eten,natuur|Ice|alt=ijsklontje
+do-nut|de|eten|Doughnut|irr
+pan-nen-*koek|de|eten|Pancakes
+wa-fel|de|eten|Waffle|irr
+pi-zza|de|eten|Pizza|irr
+friet|de|eten|French fries|alt=patat
+ham-bur-ger|de|eten|Hamburger
+hot-dog|de|eten|Hot dog|irr
+bo-ter-ham|de|eten|Sandwich|irr;alt=broodje
+soep|de|eten|Bowl with spoon
+rijst|de|eten|Cooked rice
+pas-ta|de|eten|Spaghetti|alt=spaghetti
+pop-corn|de|eten|Popcorn|irr
+ho-ning|de|eten|Honey pot|irr
+pot|de|huis,eten|Jar|alt=jampot
+jam-pot|de|huis,eten|Jar|alt=pot
+zout|het|eten|Salt|alt=zoutvat
+kra-ke-ling|de|eten|Pretzel|irr
+ap-pel-*taart|de|eten|Pie|alt=taart
+pud-ding|de|eten|Custard
+spek|het|eten|Bacon
+kip-pen-*poot|de|eten|Poultry leg|alt=kippenbout
+vlees|het|eten|Cut of meat|alt=biefstuk
+boon|de|groente,eten|Beans
+blik|het|huis,eten|Canned food|alt=conserven
+kop|de|huis,drinken|Hot beverage|alt=kopje
+thee-pot|de|huis,drinken|Teapot|irr;alt=kan
+thee|de|drinken|Teacup without handle|irr
+be-ker|de|huis,drinken|Cup with straw|irr
+fles|de|huis,drinken|Baby bottle|alt=babyfles
+drup-pel|de|natuur,drinken|Droplet|alt=regendruppel
+bord|het|huis,eten|Fork and knife with plate|irr
+be-stek|het|huis,eten|Fork and knife|alt=vork,mes,lepel
+le-pel|de|huis,eten|Spoon|irr
+mes|het|huis,eten|Kitchen knife
+pan|de|huis,eten|Cooking|alt=koekenpan
+mand|de|huis|Basket|irr
+em-mer|de|huis|Bucket
