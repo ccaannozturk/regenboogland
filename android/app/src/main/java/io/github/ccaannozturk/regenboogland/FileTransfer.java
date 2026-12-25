@@ -12,6 +12,8 @@ import android.provider.MediaStore;
 import android.provider.OpenableColumns;
 import android.util.Base64;
 
+import androidx.annotation.RequiresApi;
+
 import org.json.JSONException;
 import org.json.JSONObject;
 
@@ -76,6 +78,7 @@ final class FileTransfer {
         return "{\"ok\":true}";
     }
 
+    @RequiresApi(Build.VERSION_CODES.Q)
     private void saveToDownloads(String name, byte[] bytes) {
         ContentResolver cr = activity.getContentResolver();
         Uri uri = null;

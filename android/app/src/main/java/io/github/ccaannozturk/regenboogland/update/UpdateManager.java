@@ -330,7 +330,7 @@ public final class UpdateManager {
                 s.commit(sender);
             }
         } catch (IOException e) {
-            if (e.getMessage() != null && e.getMessage().toLowerCase().contains("space")) throw UpdateException.storage(e);
+            if (e.getMessage() != null && e.getMessage().toLowerCase(java.util.Locale.ROOT).contains("space")) throw UpdateException.storage(e);
             throw new UpdateException("install_failed", InstallMessages.message(InstallMessages.FAILURE), e);
         } catch (SecurityException e) {
             throw new UpdateException("install_blocked", InstallMessages.message(InstallMessages.FAILURE_BLOCKED), e);
