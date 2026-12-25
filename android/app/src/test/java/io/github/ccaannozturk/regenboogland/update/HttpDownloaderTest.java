@@ -6,9 +6,6 @@ import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
 
-import com.sun.net.httpserver.HttpExchange;
-import com.sun.net.httpserver.HttpServer;
-
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Rule;
@@ -20,6 +17,12 @@ import java.io.IOException;
 import java.io.OutputStream;
 import java.net.InetAddress;
 import java.net.InetSocketAddress;
+import java.net.ServerSocket;
+import java.net.Socket;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.HashMap;
+import java.util.Map;
 import java.nio.file.Files;
 import java.util.Random;
 import java.util.concurrent.atomic.AtomicReference;
@@ -27,42 +30,109 @@ import java.util.concurrent.atomic.AtomicReference;
 public class HttpDownloaderTest {
     @Rule public TemporaryFolder tmp = new TemporaryFolder();
 
-    private HttpServer server;
+    // Minimal HTTP server on plain sockets (the JDK built-in http server is not visible to Android unit tests).
+    interface Handler { void handle(Ex ex) throws IOException; }
+
+    static final class Ex {
+        final String path;
+        final Map<String, String> req = new HashMap<>();
+        final Map<String, String> resHeaders = new HashMap<>();
+        final OutputStream out;
+        Ex(String path, OutputStream out) { this.path = path; this.out = out; }
+        String requestHeader(String n) { return req.get(n.toLowerCase()); }
+    }
+
+    private ServerSocket server;
+    private final Map<String, Handler> routes = new HashMap<>();
     private String base;
     private final byte[] payload = new byte[300_000];
     private final AtomicReference<String> lastRange = new AtomicReference<>();
     private HttpDownloader http;
 
+    private void context(String path, Handler h) { routes.put(path, h); }
+
+    private void serve(Socket sock) {
+        try (Socket s = sock) {
+            BufferedReader in = new BufferedReader(new InputStreamReader(s.getInputStream(), "ISO-8859-1"));
+            String line = in.readLine();
+            if (line == null) return;
+            String path = line.split(" ")[1];
+            Ex ex = new Ex(path, s.getOutputStream());
+            String h;
+            while ((h = in.readLine()) != null && !h.isEmpty()) {
+                int c = h.indexOf(':');
+                if (c > 0) ex.req.put(h.substring(0, c).trim().toLowerCase(), h.substring(c + 1).trim());
+            }
+            Handler best = null;
+            int bestLen = -1;
+            for (Map.Entry<String, Handler> e : routes.entrySet()) {
+                String k = e.getKey();
+                boolean match = path.equals(k) || path.startsWith(k + "/") || path.startsWith(k + "?");
+                if (match && k.length() > bestLen) { best = e.getValue(); bestLen = k.length(); }
+            }
+            if (best == null) { send(ex, 404, new byte[0]); return; }
+            best.handle(ex);
+            ex.out.flush();
+        } catch (IOException ignored) {
+            // client went away
+        }
+    }
+
+    private static String reason(int code) {
+        switch (code) {
+            case 200: return "OK";
+            case 206: return "Partial Content";
+            case 302: return "Found";
+            case 404: return "Not Found";
+            default: return "Status";
+        }
+    }
+
+    private static void head(Ex ex, int code, long length) throws IOException {
+        StringBuilder sb = new StringBuilder("HTTP/1.1 " + code + " " + reason(code) + "\r\n");
+        for (Map.Entry<String, String> e : ex.resHeaders.entrySet()) sb.append(e.getKey()).append(": ").append(e.getValue()).append("\r\n");
+        sb.append("Content-Length: ").append(length).append("\r\nConnection: close\r\n\r\n");
+        ex.out.write(sb.toString().getBytes("ISO-8859-1"));
+    }
+
     @Before
     public void start() throws Exception {
         new Random(42).nextBytes(payload);
-        server = HttpServer.create(new InetSocketAddress(InetAddress.getLoopbackAddress(), 0), 0);
-        base = "http://127.0.0.1:" + server.getAddress().getPort();
-        server.createContext("/json", ex -> send(ex, 200, "{\"ok\":true}".getBytes()));
-        server.createContext("/huge", ex -> send(ex, 200, new byte[200_000]));
-        server.createContext("/missing", ex -> send(ex, 404, new byte[0]));
-        server.createContext("/apk", this::serveRanged);
-        server.createContext("/apk-no-range", ex -> send(ex, 200, payload));
-        server.createContext("/apk-longer", ex -> send(ex, 200, concat(payload, new byte[10])));
-        server.createContext("/apk-cut", ex -> {
-            ex.getResponseHeaders().add("Content-Length", String.valueOf(payload.length));
-            ex.sendResponseHeaders(200, payload.length);
-            OutputStream o = ex.getResponseBody();
-            o.write(payload, 0, 100_000);
-            o.flush();
-            ex.close();
+        server = new ServerSocket(0, 50, InetAddress.getLoopbackAddress());
+        base = "http://127.0.0.1:" + server.getLocalPort();
+        context("/json", ex -> send(ex, 200, "{\"ok\":true}".getBytes()));
+        context("/huge", ex -> send(ex, 200, new byte[200_000]));
+        context("/missing", ex -> send(ex, 404, new byte[0]));
+        context("/apk", this::serveRanged);
+        context("/apk-no-range", ex -> send(ex, 200, payload));
+        context("/apk-longer", ex -> send(ex, 200, concat(payload, new byte[10])));
+        context("/apk-cut", ex -> {
+            head(ex, 200, payload.length);
+            ex.out.write(payload, 0, 100_000);
+            ex.out.flush();
         });
-        server.createContext("/redir1", ex -> redirect(ex, base + "/redir2"));
-        server.createContext("/redir2", ex -> redirect(ex, base + "/apk"));
-        server.createContext("/redir-out", ex -> redirect(ex, "http://example.com/evil.apk"));
-        server.createContext("/loop", ex -> redirect(ex, base + "/loop"));
-        server.start();
+        context("/redir1", ex -> redirect(ex, base + "/redir2"));
+        context("/redir2", ex -> redirect(ex, base + "/apk"));
+        context("/redir-out", ex -> redirect(ex, "http://example.com/evil.apk"));
+        context("/loop", ex -> redirect(ex, base + "/loop"));
+        Thread t = new Thread(() -> {
+            while (!server.isClosed()) {
+                try {
+                    Socket s = server.accept();
+                    new Thread(() -> serve(s)).start();
+                } catch (IOException e) {
+                    return;
+                }
+            }
+        });
+        t.setDaemon(true);
+        t.start();
         http = new HttpDownloader(new HostPolicy(true), "test");
     }
 
     @After
-    public void stop() {
-        server.stop(0);
+    public void stop() throws IOException {
+        server.close();
     }
 
     private static byte[] concat(byte[] a, byte[] b) {
@@ -72,20 +142,18 @@ public class HttpDownloaderTest {
         return r;
     }
 
-    private static void send(HttpExchange ex, int code, byte[] body) throws IOException {
-        ex.sendResponseHeaders(code, body.length == 0 ? -1 : body.length);
-        if (body.length > 0) ex.getResponseBody().write(body);
-        ex.close();
+    private static void send(Ex ex, int code, byte[] body) throws IOException {
+        head(ex, code, body.length);
+        ex.out.write(body);
     }
 
-    private static void redirect(HttpExchange ex, String to) throws IOException {
-        ex.getResponseHeaders().add("Location", to);
-        ex.sendResponseHeaders(302, -1);
-        ex.close();
+    private static void redirect(Ex ex, String to) throws IOException {
+        ex.resHeaders.put("Location", to);
+        head(ex, 302, 0);
     }
 
-    private void serveRanged(HttpExchange ex) throws IOException {
-        String range = ex.getRequestHeaders().getFirst("Range");
+    private void serveRanged(Ex ex) throws IOException {
+        String range = ex.requestHeader("Range");
         lastRange.set(range);
         if (range == null) {
             send(ex, 200, payload);
@@ -94,7 +162,7 @@ public class HttpDownloaderTest {
         long from = Long.parseLong(range.substring(6, range.indexOf('-')));
         byte[] part = new byte[(int) (payload.length - from)];
         System.arraycopy(payload, (int) from, part, 0, part.length);
-        ex.getResponseHeaders().add("Content-Range", "bytes " + from + "-" + (payload.length - 1) + "/" + payload.length);
+        ex.resHeaders.put("Content-Range", "bytes " + from + "-" + (payload.length - 1) + "/" + payload.length);
         send(ex, 206, part);
     }
 

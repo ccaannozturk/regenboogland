@@ -61,6 +61,7 @@ find "$APP/src/main/java" "$OUT/gen" -name '*.java' > "$OUT/main.txt"
 javac -Xlint:all,-deprecation,-processing,-options,-classfile -Xmaxwarns 0 --release 17 -d "$OUT/main" \
   -cp "$(cp_of android-all core webkit annotation)" @"$OUT/main.txt" 2>&1 | grep -E "src.(main|test|androidTest).*(error|warning)|error:" || true
 test -f "$OUT/main/io/github/ccaannozturk/regenboogland/MainActivity.class" || { echo "main compile FAILED"; exit 1; }
+if grep -rl "com\.sun\." app/src/test app/src/androidTest; then echo "com.sun.* is not on the Android unit-test classpath"; exit 1; fi
 echo "== compile unit tests"
 find "$APP/src/test/java" -name '*.java' > "$OUT/test.txt"
 javac -Xlint:all,-processing,-options --release 17 -d "$OUT/test" \
