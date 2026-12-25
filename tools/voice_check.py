@@ -4,7 +4,7 @@
   python tools/voice_check.py                    check all clips (resumable: transcripts are cached per clip hash)
   python tools/voice_check.py --fix              also regenerate failing clips with other settings (up to --tries rounds)
   python tools/voice_check.py --only w/k s/      only ids starting with these prefixes
-  python tools/voice_check.py --ph               letter sounds: objective measurements + blending test
+  python tools/voice_check.py --ph               letter sounds: objective measurements (add --blend for the slow blending test)
   python tools/voice_check.py --workers 3        parallel speech-recognition processes (default 3)
   python tools/voice_check.py --model medium     recognition model (default small; medium is slower but stricter)
 
@@ -242,7 +242,7 @@ def signal_checks(ids, man, items):
 
 
 # ------------------------------------------------------------------------------------------ letter sounds
-def check_ph(model):
+def check_ph(model, blend=False):
     import numpy as np
     import soundfile  # noqa: F401
     import voice_lib as L
@@ -255,6 +255,11 @@ def check_ph(model):
             clips[g] = L.mp3_to_array(f, eng.sr)
     rows = {g: P.analyse(eng, g, y) for g, y in clips.items()}
     conf, close = P.vowel_separation(eng, {g: y for g, y in clips.items() if P.SOUNDS[g][0] == "vowel"})
+    if not blend:       # the blending test (speech recogniser on blended letter sounds) takes about 9 minutes: opt in with --blend
+        out = dict(rows=rows, confusions=conf, closest_vowel_pairs=close, blend_ok=None, blend_n=0, blend=[])
+        (CHECK / "ph_report.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=float), encoding="utf-8")
+        print_ph(out)
+        return out
     # blending test: concatenate the letter sounds of real words and let the recogniser decide
     words = []
     for f in ("words.json", "words-extra.json"):
@@ -308,7 +313,7 @@ def print_ph(out):
         print(f"{g:4} {r['kind']:6} {r['dur']:5.2f} {r['peak']:5.2f} {r['click']:5.1f} {str(r.get('tail_shift', '')):>5} "
               f"{str(r.get('fdist', '')):>5} {str(r.get('shape_dist', '')):>5}  {', '.join(r['problems'])}")
     print("vowels recognised as another vowel:", out["confusions"] or "none", "| closest pairs:", out["closest_vowel_pairs"])
-    print(f"blending: {out['blend_ok']}/{out['blend_n']} recognised")
+    print(f"blending: {out['blend_ok']}/{out['blend_n']} recognised" if out["blend_n"] else "blending test not run (--blend)")
     for w, gs, got, good in out["blend"]:
         if not good:
             print(f"   {w} ({gs}) heard as '{got}'")
@@ -321,6 +326,7 @@ def main():
     ap.add_argument("--fix", action="store_true")
     ap.add_argument("--tries", type=int, default=4)
     ap.add_argument("--ph", action="store_true")
+    ap.add_argument("--blend", action="store_true", help="with --ph: also run the (slow, unreliable) blending test")
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--model", default="small")
     ap.add_argument("--threads", type=int, default=2)
@@ -335,7 +341,7 @@ def main():
         return 0
     CHECK.mkdir(parents=True, exist_ok=True)
     if a.ph:
-        check_ph(a.model)
+        check_ph(a.model, a.blend)
         return 0
     items = V.collect()
     man = V.load_manifest()

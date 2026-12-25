@@ -330,7 +330,115 @@ def cont_candidates(eng, tokens):
                 yield dict(ctx=ctx, rep=rep, length=length, audio=a, span=(s, e))
 
 
+def make_breath(eng, g, dur):
+    """h: Piper only gives a voiced, vowel-like h in isolation (100 % voiced, harmonics up to 4 kHz). The sound of the
+    letter h is a breath: noise with a neutral open-vowel envelope, slow attack, gentle decay, no pitch."""
+    sr = eng.sr
+    n = int(dur * sr)
+    rng = np.random.default_rng(5)
+    gain = lambda f: _hp(f, 300, 2) * (0.25 + _bump(f, 800, 0.4) + 0.8 * _bump(f, 1300, 0.35) + 0.6 * _bump(f, 2700, 0.3)
+                                       + 0.3 * _bump(f, 3600, 0.3)) * _lp(f, 6500, 2)
+    y = _shape_noise(n, sr, rng, gain)
+    t = np.arange(n) / sr
+    env = np.clip(t / 0.05, 0, 1) * np.where(t > dur - 0.15, np.cos(np.clip((t - (dur - 0.15)) / 0.15, 0, 1) * np.pi / 2) ** 2, 1.0)
+    y = (y * env).astype(np.float32)
+    return y / (np.abs(y).max() + 1e-9), dict(score=0.0, ctx="breath noise")
+
+
+# ---- fricatives ---------------------------------------------------------------------------------------------
+# Why f, s, ch, g were "voiced" with a ripple: a 100 ms stretch of the source was time-stretched 6-7x with WSOLA, which
+# repeats the same few frames (loop period 11.6 ms / 23.2 ms in the autocorrelation, 0.5-0.9). In real words the voice's
+# f and s are voiceless (voiced fraction 0 in all but 2 of 19 instances). So the noise sounds are now made fresh: noise
+# shaped with the average spectrum of the same sound in real words (no loop, hence no period), with slow level movement.
+FRIC_DUR = 0.6
+X_STANDARD = lambda f: _hp(f, 700, 3) * (_bump(f, 1500, 0.55) + 0.3 * _bump(f, 3000, 0.7) + 0.1) * _lp(f, 7500, 2)
+
+
+def ref_gain(eng, tokens, maxvoiced=0.2, minn=3):
+    """Magnitude curve gain(f) of the voiceless instances of `tokens` in real words of this voice (1/4-octave smoothed)."""
+    from scipy.signal import welch
+    sr = eng.sr
+    ps = []
+    for seg, pre, dur, *_ in instances(eng, tokens):
+        core = seg[pre: pre + dur]
+        k = len(core) // 5
+        core = core[k: len(core) - k]
+        if len(core) < int(0.035 * sr):
+            continue
+        m = burst_metrics(np.concatenate([np.zeros(800, np.float32), core.astype(np.float32), np.zeros(800, np.float32)]), sr)
+        if m["voiced"] > maxvoiced:
+            continue
+        f, p = welch(core, sr, nperseg=min(len(core), 512), nfft=2048)
+        ps.append(p / p.sum())
+    if len(ps) < minn:
+        return None, len(ps)
+    pm = np.mean(ps, 0)
+    lg = np.linspace(np.log(80), np.log(10500), 300)
+    pl = np.interp(lg, np.log(np.maximum(f, 1.0)), pm)
+    w = np.exp(-0.5 * (np.arange(-12, 13) * (lg[1] - lg[0]) / (0.25 * np.log(2) / 2.355 * 2)) ** 2)
+    pl = np.convolve(np.pad(pl, 12, mode="edge"), w / w.sum(), "valid")
+    amp = np.sqrt(pl)
+    return (lambda fr: _hp(fr, 220, 2) * np.interp(np.log(np.maximum(fr, 1.0)), lg, amp)), len(ps)
+
+
+def _slow_noise(n, sr, rng, rate=7.0):
+    from scipy.signal import butter, sosfiltfilt
+    x = rng.standard_normal(n)
+    x = sosfiltfilt(butter(2, rate / (sr / 2), "low", output="sos"), x)
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def synth_fric(gain, sr, dur=FRIC_DUR, seed=1, voiced=0.0, f0=135.0):
+    """Steady noise shaped by gain(f); optionally with a voicing source (voiced = buzz level re noise, rms)."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * sr)
+    y = _shape_noise(n, sr, rng, gain)
+    y /= np.sqrt((y ** 2).mean()) + 1e-9
+    t = np.arange(n) / sr
+    y *= 1.0 + 0.10 * _slow_noise(n, sr, rng)                                   # slight movement of the level
+    if voiced:
+        f0t = f0 * (1.0 - 0.07 * t / dur) * (1.0 + 0.012 * _slow_noise(n, sr, rng, 5.0))
+        ph = np.cumsum(f0t) / sr
+        buzz = sum(np.sin(2 * np.pi * h * ph + 0.3 * h) / h ** 1.1 for h in range(1, 16))
+        buzz = buzz / (np.sqrt((buzz ** 2).mean()) + 1e-9)
+        y = y * (0.65 + 0.35 * np.cos(2 * np.pi * ph)) + voiced * buzz            # noise pulsed with the voice + voicing
+    env = np.minimum(1.0, t / 0.06) ** 1.5 * np.where(t > dur - 0.16, np.cos(np.clip((t - (dur - 0.16)) / 0.16, 0, 1) * np.pi / 2) ** 2, 1.0)
+    y = (y * env).astype(np.float32)
+    return y / (np.abs(y).max() + 1e-9)
+
+
+_GAIN_CACHE = {}
+
+
+def fric_gain(eng, tok):
+    """(gain function, source description) for the voiceless fricative of token tok (f, s, x)."""
+    if tok not in _GAIN_CACHE:
+        g, n = ref_gain(eng, [tok]) if tok in ("f", "s") else (None, 0)
+        _GAIN_CACHE[tok] = (g, f"{n} words") if g is not None else (X_STANDARD, "standard velar envelope (Piper's x is partly voiced, over 55 % of its energy below 500 Hz)")
+    return _GAIN_CACHE[tok]
+
+
+def make_fric(eng, g, tokens):
+    tok = tokens[0]
+    voiced = tok in ("z", "v")
+    base = {"z": "s", "v": "f"}.get(tok, tok)
+    gain, src = fric_gain(eng, base)
+    best = None
+    for seed in range(8):
+        y = synth_fric(gain, eng.sr, FRIC_DUR, 11 + seed, voiced=1.0 if voiced else 0.0)
+        m = burst_metrics(np.concatenate([np.zeros(800, np.float32), y[int(0.1 * eng.sr): int(0.5 * eng.sr)], np.zeros(800, np.float32)]), eng.sr)
+        sc = m["voiced"] if not voiced else 1 - m["voiced"]
+        if best is None or sc < best[0]:
+            best = (sc, y, m, seed)
+    sc, y, m, seed = best
+    return y, dict(score=round(float(sc), 3), ctx=f"{'voiced ' if voiced else ''}noise from {src}", seed=seed)
+
+
 def make_cont(eng, g, tokens):
+    if tokens[0] in ("s", "f", "x", "z", "v"):
+        return make_fric(eng, g, tokens)
+    if tokens[0] == "h":
+        return make_breath(eng, g, DUR_OVERRIDE.get(g, DUR["cont"]))
     rshape, spread = ref_shape(eng, tokens)
     best = None
     for c in cont_candidates(eng, tokens):
@@ -356,6 +464,159 @@ def make_cont(eng, g, tokens):
     return _sustain_final(y, eng.sr, dur, 0.04, 0.12), dict(score=round(score, 3), ctx="".join(c["ctx"]), rep=c["rep"], length=c["length"])
 
 
+# ---- plosives ------------------------------------------------------------------------------------------------
+# Why the old p/t/k were "uh": Piper renders a word-initial voiceless plosive as a very weak burst (about 20-30 ms) that is
+# followed at once by the voiced vowel; the old cut took 95 ms from the burst, i.e. burst + vowel onset (100 % voiced,
+# 95 % of the energy below 500 Hz). Word-final releases of k and p are only diffuse low-level noise without a burst; only
+# the final t has a real burst. So: t is cut from a real release when one passes the criteria, k and p are synthesised
+# from shaped noise (burst + decaying breath) with the spectral region measured in real words; b and d are cut short.
+PLOS_LEAD = 0.04      # silence before the sound, so a tablet speaker does not cut off the start
+PLOS_TARGET = {       # spectral targets of the voiceless plosives: (centroid lo, hi in Hz, max share below 500 Hz)
+    "t": (3500, 8000, 0.08), "k": (1700, 2900, 0.12), "p": (700, 1700, 0.15)}
+PLOS_MID = {"t": 5800, "k": 2200, "p": 1150}   # centroids of the same plosives in real words of this voice: p 1.1k, t 6.2k, k 1.8k
+PLOS_RANGE = {"t": (0.06, 0.14), "k": (0.07, 0.14), "p": (0.04, 0.10)}   # audible length of the release (s)
+PLOS_LEN = {"t": 0.11, "k": 0.13, "p": 0.09}     # length kept after the burst (s); p is short and soft
+PLOS_GAIN_DB = {"t": 0.0, "k": 0.0, "p": -3.0}
+
+
+def _hi_env(y, sr, lo=1200, ms=2):
+    from scipy.signal import butter, sosfiltfilt
+    h = sosfiltfilt(butter(2, lo / (sr / 2), "high", output="sos"), y)
+    fr = int(ms / 1000 * sr)
+    n = len(h) // fr
+    return 20 * np.log10(np.sqrt((h[: n * fr].reshape(n, fr) ** 2).mean(1)) + 1e-7), fr
+
+
+def burst_metrics(y, sr):
+    """Measurements of a plosive clip: audible length (ms), voiced fraction (praat pitch, audible frames), share of the
+    energy below 500 Hz, spectral centroid (Hz), burst jump (dB, rise of the >1.2 kHz energy within 6 ms)."""
+    import parselmouth
+    y = np.asarray(y, np.float64)
+    k = max(1, int(0.002 * sr))
+    sm = np.sqrt(np.convolve(y ** 2, np.ones(k) / k, "same"))
+    aud = np.where(sm > sm.max() * 10 ** (-35 / 20))[0]
+    if len(aud) < 10:
+        return dict(audible_ms=0, voiced=0.0, low500=1.0, centroid=0, jump_db=0.0)
+    a0, a1 = aud[0], aud[-1]
+    seg = y[a0: a1 + 1]
+    p = np.abs(np.fft.rfft(seg * np.hanning(len(seg)), max(4096, len(seg)))) ** 2
+    fr = np.fft.rfftfreq(max(4096, len(seg)), 1 / sr)
+    low = float(p[fr < 500].sum() / p.sum())
+    cen = float((p * fr).sum() / p.sum())
+    pad = int(0.08 * sr)
+    snd = parselmouth.Sound(np.pad(y, (pad, pad)), sr)
+    pi = snd.to_pitch_ac(time_step=0.005, pitch_floor=75, pitch_ceiling=500, voicing_threshold=0.45)
+    t = pi.xs()
+    f0 = pi.selected_array["frequency"]
+    m = (t >= (a0 + pad) / sr) & (t <= (a1 + pad) / sr)
+    voiced = float((f0[m] > 0).mean()) if m.any() else 0.0
+    H, fs = _hi_env(y[max(0, a0 - int(0.01 * sr)):] + 1e-4 * np.random.default_rng(0).standard_normal(len(y) - max(0, a0 - int(0.01 * sr))), sr)
+    jump = float(max((H[i] - H[max(0, i - 3)] for i in range(1, len(H))), default=0.0))
+    return dict(audible_ms=round((a1 - a0) / sr * 1000), voiced=round(voiced, 2), low500=round(low, 3),
+                centroid=round(cen), jump_db=round(jump, 1))
+
+
+def _shape_noise(n, sr, rng, gain):
+    """White noise filtered with a magnitude curve gain(f) (zero-phase, in the frequency domain)."""
+    x = rng.standard_normal(n)
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1 / sr)
+    X *= gain(np.maximum(f, 1.0))
+    return np.fft.irfft(X, n)
+
+
+def _bump(f, c, oct_w):
+    return np.exp(-(np.log2(f / c) ** 2) / (2 * oct_w ** 2))
+
+
+def _hp(f, fc, order=3):
+    return 1 / np.sqrt(1 + (fc / f) ** (2 * order))
+
+
+def _lp(f, fc, order=2):
+    return 1 / np.sqrt(1 + (f / fc) ** (2 * order))
+
+
+# per sound: burst layer (filter, decay), breath layer (filter, decay, level in dB re burst)
+SYN = {
+    "t": dict(burst=lambda f: _hp(f, 3200) * _lp(f, 10000, 1), tb=0.006, asp=lambda f: _hp(f, 2600) * _lp(f, 9000, 1), ta=0.022, al=-10),
+    "k": dict(burst=lambda f: _bump(f, 2200, 0.38) * _hp(f, 900), tb=0.011, asp=lambda f: _bump(f, 2100, 0.5) * _hp(f, 900), ta=0.036, al=-9),
+    "p": dict(burst=lambda f: _hp(f, 550, 3) * _bump(f, 1000, 0.9) * _lp(f, 2600, 2), tb=0.005,
+              asp=lambda f: _hp(f, 550, 3) * _bump(f, 1000, 1.0) * _lp(f, 2400, 2), ta=0.016, al=-7),
+}
+
+
+def synth_release(g, sr, seed, tscale=1.0, total=0.16):
+    """Voiceless plosive release from shaped noise: sharp burst, then a decaying breath (a little aspiration)."""
+    d = SYN[g]
+    rng = np.random.default_rng(seed)
+    n = int(total * sr)
+    t = np.arange(n) / sr
+    att = np.clip(t / 0.0012, 0, 1)
+    eb = att * np.exp(-t / (d["tb"] * tscale))
+    ea = att * np.exp(-t / (d["ta"] * tscale)) * 10 ** (d["al"] / 20)
+    xb = _shape_noise(n, sr, rng, d["burst"])
+    xa = _shape_noise(n, sr, rng, d["asp"])
+    xb /= np.abs(xb).max() + 1e-9
+    xa /= np.abs(xa).max() + 1e-9
+    y = xb * eb + xa * ea * 1.6
+    return (y / (np.abs(y).max() + 1e-9)).astype(np.float32)
+
+
+def release_ok(g, m):
+    lo, hi, lowmax = PLOS_TARGET[g]
+    return (m["voiced"] == 0.0 and m["low500"] <= lowmax and lo <= m["centroid"] <= hi
+            and PLOS_RANGE[g][0] * 1000 <= m["audible_ms"] <= PLOS_RANGE[g][1] * 1000 and m["jump_db"] >= 10)
+
+
+def real_t_candidates(eng):
+    """Word-final t releases of the voice: cut from the burst (first big rise of the >1.5 kHz energy after the vowel)."""
+    sr = eng.sr
+    for V in ["ɛ", "ɔ", "ɵ", "ɑ", "ɪ"]:
+        for nz in (0.3, 0.5, 0.667, 0.8):
+            for ln in (1.0, 1.4):
+                a, b = eng.run(["m", "ˈ", V, "t", "."], ln, noise=nz)
+                s, e = b[3][1], b[3][2]
+                w0 = max(0, s - int(0.03 * sr))
+                w = a[w0: min(len(a), e + int(0.03 * sr))]
+                H, fr = _hi_env(w, sr, 1500)
+                for i in range(3, len(H)):
+                    if H[i] > H.max() - 22 and H[i] - H[i - 3] > 12:
+                        o = w0 + i * fr
+                        yield dict(V=V, nz=nz, ln=ln, clip=a[max(0, o - int(0.003 * sr)): o + int(0.12 * sr)].copy())
+                        break
+
+
+def _finish_release(y, sr, ms_total=0.11):
+    y = y[: int(ms_total * sr)].copy()
+    y = L.fade(y, sr, 0.0015, 0.03)
+    return np.concatenate([np.zeros(int(PLOS_LEAD * sr), np.float32), y.astype(np.float32)])
+
+
+def make_voiceless(eng, g):
+    sr = eng.sr
+    pool = []
+    if g == "t":
+        for c in real_t_candidates(eng):
+            y = L.highpass(c["clip"], sr, 400.0)
+            y = _finish_release(y, sr, PLOS_LEN[g])
+            m = burst_metrics(y, sr)
+            pool.append((release_ok(g, m), "real", f"{c['V']} noise {c['nz']} len {c['ln']}", y, m))
+    for seed in range(12):
+        for ts in (0.8, 1.0, 1.3):
+            y = _finish_release(synth_release(g, sr, 100 * seed + int(ts * 10)), sr, PLOS_LEN[g] + 0.02)
+            m = burst_metrics(y, sr)
+            pool.append((release_ok(g, m), "synth", f"seed {seed} decay x{ts}", y, m))
+    lo, hi, lowmax = PLOS_TARGET[g]
+    mid = PLOS_MID[g]
+    good = [c for c in pool if c[0]]
+    use = [c for c in good if c[1] == "real"] or good or pool
+    # closest to the middle of the target length and spectrum
+    use.sort(key=lambda c: abs(c[4]["audible_ms"] - 1000 * sum(PLOS_RANGE[g]) / 2) / 40 + abs(c[4]["centroid"] - mid) / mid)
+    ok, src, desc, y, m = use[0]
+    return y, dict(score=round(float(use[0][4]["audible_ms"]), 1), src=src, ctx=desc, cand=f"{len(good)}/{len(pool)} pass")
+
+
 def plos_candidates(eng, tokens):
     for ctx in [("ɑ", None), ("ɑ", "ɑ"), ("ɛ", None), ("ɔ", None), ("u", None), ("i", None), ("ɪ", None)]:
         for length in (1.2, 1.8):
@@ -366,31 +627,37 @@ def plos_candidates(eng, tokens):
                 yield dict(ctx=ctx, length=length, audio=a, span=(s, e), t=t)
 
 
-def make_plos(eng, g, tokens):
-    voiced = tokens[0] in ("b", "d")
+def make_voiced(eng, g, tokens):
+    """b, d: prevoicing + burst + at most about 28 ms of what follows (no schwa tail), chosen by the burst shape of words."""
+    sr = eng.sr
     rshape, spread = ref_shape(eng, tokens, burst=True)
-    dur = DUR["plos_v"] if voiced else DUR["plos_u"]
+    pre, post = 0.012, 0.028
     best = None
     for c in plos_candidates(eng, tokens):
         s, e = c["span"]
         a = c["audio"]
-        win = a[max(0, s - int(0.01 * eng.sr)): e + int(0.06 * eng.sr)]
-        o = burst_onset(win, eng.sr)
-        st = max(0, o - int(0.006 * eng.sr))
-        clip = win[st: st + int(dur * eng.sr)]
-        if len(clip) < int(0.04 * eng.sr):
+        win = a[max(0, s - int(0.01 * sr)): e + int(0.06 * sr)]
+        o = burst_onset(win, sr)
+        clip = win[max(0, o - int(pre * sr)): o + int(post * sr)]
+        if len(clip) < int(0.03 * sr):
             continue
-        bshape = shape(clip[: int(0.045 * eng.sr)], eng.sr)
+        bshape = shape(clip, sr)
         d = shape_dist(bshape, rshape) / spread if rshape is not None else 0
-        tail = clip[int(len(clip) * 0.6):]
-        tail_db = L.gated_rms_db(tail, eng.sr) - L.gated_rms_db(clip, eng.sr)
-        voice_tail = voicing(clip[-int(0.03 * eng.sr):], eng.sr)
-        score = d + (3.0 * max(0.0, voice_tail - 0.35) if not voiced else 1.0 * max(0.0, voice_tail - 0.6)) + 0.05 * max(0.0, tail_db + 12)
+        H, _ = _hi_env(clip, sr, 1200)
+        jump = float(max((H[i] - H[max(0, i - 3)] for i in range(1, len(H))), default=0.0))
+        score = d - 0.08 * min(jump, 25)
         if best is None or score < best[0]:
             best = (score, clip, c)
     score, clip, c = best
-    y = L.fade(clip, eng.sr, 0.002, 0.022 if not voiced else 0.02)
+    y = L.fade(clip, sr, 0.004, 0.018)
+    y = np.concatenate([np.zeros(int(PLOS_LEAD * sr), np.float32), y.astype(np.float32)])
     return y, dict(score=round(score, 3), ctx="".join(x for x in c["ctx"] if x), length=c["length"])
+
+
+def make_plos(eng, g, tokens):
+    if tokens[0] in ("b", "d"):
+        return make_voiced(eng, g, tokens)
+    return make_voiceless(eng, tokens[0])
 
 
 def make_ph(eng, g, built=None):
@@ -408,7 +675,10 @@ def make_ph(eng, g, built=None):
         for sub in tokens:
             if sub not in built:
                 built[sub] = make_ph(eng, sub, built)
-            parts.append(built[sub][0])
+            part = built[sub][0]
+            if SOUNDS[sub][0] == "plos":
+                part = part[int(PLOS_LEAD * eng.sr):]        # the lead silence belongs only at the start of a sound
+            parts.append(part)
         if g == "nk":
             a = parts[0][: int(0.45 * eng.sr)]
             y = np.concatenate([L.fade(a, eng.sr, 0.01, 0.01), np.zeros(int(0.015 * eng.sr), np.float32), parts[1]])
@@ -424,11 +694,11 @@ def make_ph(eng, g, built=None):
 
 
 def finish_ph(y, sr, g):
-    y = L.highpass(y, sr, 60.0)
     kind = SOUNDS[g][0]
+    y = L.highpass(y, sr, 400.0 if kind == "plos" and SOUNDS[g][1][0] in ("p", "t", "k") else 60.0)
     if kind == "plos":
-        y = y * (0.8 / (np.abs(y).max() + 1e-9))
-        return y.astype(np.float32)
+        voiced = SOUNDS[g][1][0] in ("b", "d")             # very short, weak burst: a few dB hotter to be heard
+        return L.normalise(y, sr, L.TARGET_RMS_DB - 1.0 + (4.0 if voiced else PLOS_GAIN_DB.get(SOUNDS[g][1][0], 0.0)))   # lead silence is kept
     return L.normalise(y, sr, L.TARGET_RMS_DB - 1.0)
 
 
@@ -447,7 +717,7 @@ def analyse(eng, g, y):
     if abs(float(y[0])) > 0.02 or abs(float(y[-1])) > 0.02:
         probs.append("ends not at zero")
     if kind == "plos":
-        lim = (0.03, 0.14)
+        lim = (0.03, 0.30)    # decoded mp3 incl. its ~60 ms padding: 40 ms lead silence + up to 130 ms release (was 0.14, for a cut without lead)
     elif kind == "combo":
         lim = (0.5, 1.0)
     else:
@@ -473,6 +743,15 @@ def analyse(eng, g, y):
         r["tail_voicing"] = round(voicing(y[-int(0.03 * sr):], sr), 2)
         if tokens[0] in ("p", "t", "k") and r["tail_voicing"] > 0.5 and r["after_burst_db"] > -30:
             probs.append("vowel tail")
+        bm = burst_metrics(y, sr)
+        r.update(voiced=bm["voiced"], low500=bm["low500"], centroid=bm["centroid"], audible_ms=bm["audible_ms"])
+        if tokens[0] in ("p", "t", "k"):
+            if bm["voiced"] > 0.0 or bm["low500"] > PLOS_TARGET[tokens[0]][2] * 1.5:
+                probs.append("voiced / low-frequency release (uh)")
+            if not (PLOS_TARGET[tokens[0]][0] <= bm["centroid"] <= PLOS_TARGET[tokens[0]][1]):
+                probs.append("release spectrum out of range")
+            if not (PLOS_RANGE[tokens[0]][0] * 1000 - 5 <= bm["audible_ms"] <= PLOS_RANGE[tokens[0]][1] * 1000 + 10):
+                probs.append("release length")
     # match to the same sound inside words of the same voice (envelope distance, in units of the spread between words)
     if kind == "vowel":
         rs, spread = ref_formants(eng, tokens)
@@ -489,12 +768,16 @@ def analyse(eng, g, y):
             probs.append("glide differs from words")
     elif kind == "cont":
         rs, spread = ref_shape(eng, tokens)
+        if tokens[0] in ("x", "h"):
+            rs = None       # Piper's own x and h are voiced; these sounds are made from a standard voiceless envelope / breath
         n = len(y)
         r["shape_dist"] = round(shape_dist(shape(y[int(n * 0.25): int(n * 0.75)], sr), rs) / spread, 2) if rs is not None else None
         if r["shape_dist"] is not None and r["shape_dist"] > 3.0:
             probs.append("differs from the sound in words")
     elif kind == "plos":
         rs, spread = ref_shape(eng, tokens, burst=True)
+        if tokens[0] in ("p", "t", "k"):
+            rs = None       # the in-word reference is burst + vowel onset; for p/t/k the release is checked by burst_metrics above
         o = burst_onset(y, sr)
         r["shape_dist"] = round(shape_dist(shape(y[max(0, o - int(0.004 * sr)): o + int(0.045 * sr)], sr), rs) / spread, 2) if rs is not None else None
         if r["shape_dist"] is not None and r["shape_dist"] > 3.0:

@@ -23,8 +23,10 @@ import {
   DEHET_FORMS,
   formLineId,
   maskIoU,
+  membersOfTheme,
   OPPOSITES,
   shapeOf,
+  THEME_EXCLUDED,
   THEME_META,
   wordInThemeFamily,
 } from '../src/islands/words/data/lexicon';
@@ -35,6 +37,7 @@ import {
   riddleFor,
   riddleLineId,
   RIDDLES,
+  riddleWordsInCat,
   SPY_CATS,
   SPY_COLOURS,
 } from '../src/islands/words/data/riddles';
@@ -166,6 +169,40 @@ describe('words content & voice lines', () => {
       expect(content.line(id), 'voice line: ' + id).toBeDefined();
     }
   });
+
+  it('riddleWordsInCat excludes paddenstoel, tent, and microfoon while matchesCat keeps them', () => {
+    const skipped: readonly (readonly [string, string])[] = [
+      ['plant', 'paddenstoel'],
+      ['gebouw', 'tent'],
+      ['instrument', 'microfoon'],
+    ];
+    for (const [cat, word] of skipped) {
+      expect(riddleWordsInCat(cat).map((w) => w.w), cat + ' excludes ' + word).not.toContain(word);
+      const item = content.word(word);
+      expect(item, 'word exists: ' + word).toBeDefined();
+      if (item) expect(matchesCat(item, cat), 'matchesCat keeps ' + word + ' in ' + cat).toBe(true);
+    }
+    for (const c of SPY_CATS) {
+      const words = riddleWordsInCat(c.cat).map((w) => w.w);
+      expect(words, c.cat + ' skips paddenstoel').not.toContain('paddenstoel');
+      expect(words, c.cat + ' skips tent').not.toContain('tent');
+      expect(words, c.cat + ' skips microfoon').not.toContain('microfoon');
+    }
+  });
+
+  it('membersOfTheme drops excluded words, keeps motor in voertuigen, and keeps wordInThemeFamily intact', () => {
+    for (const theme of Object.keys(THEME_EXCLUDED)) {
+      const excluded = THEME_EXCLUDED[theme];
+      const members = membersOfTheme(theme).map((w) => w.w);
+      for (const word of excluded) {
+        expect(members, theme + ' excludes ' + word).not.toContain(word);
+        const item = content.word(word);
+        expect(item, 'excluded word exists: ' + word).toBeDefined();
+        if (item) expect(wordInThemeFamily(item, theme), 'wordInThemeFamily keeps ' + word + ' in ' + theme).toBe(true);
+      }
+    }
+    expect(membersOfTheme('voertuigen').map((w) => w.w)).toContain('motor');
+  });
 });
 
 describe('words generators (500+ each)', () => {
@@ -183,6 +220,12 @@ describe('words generators (500+ each)', () => {
       expect(q.finds.length).toBe(3);
       for (const f of q.finds) expect(q.items).toContain(f);
       expect(new Set(q.finds.map((x) => x.w)).size).toBe(3);
+      const excluded = THEME_EXCLUDED[q.theme];
+      if (excluded) {
+        for (const w of q.items) {
+          expect(excluded, q.theme + ' explore item ' + w.w).not.toContain(w.w);
+        }
+      }
     });
     expect(n).toBeGreaterThanOrEqual(500);
   });
@@ -242,7 +285,11 @@ describe('words generators (500+ each)', () => {
       expect(noPairConfusable(q.options.map((o) => o.value))).toBe(true);
       if (q.kind === 'broad' || q.kind === 'narrow') {
         expect(wordInThemeFamily(q.odd, q.groupKey), q.groupKey + ' vs ' + q.odd.w).toBe(false);
-        for (const s of q.same) expect(s.theme).toContain(q.groupKey);
+        const excluded = THEME_EXCLUDED[q.groupKey];
+        for (const s of q.same) {
+          expect(s.theme).toContain(q.groupKey);
+          if (excluded) expect(excluded, q.groupKey + ' oddone same ' + s.w).not.toContain(s.w);
+        }
       } else {
         const ro = riddleFor(q.odd.w);
         expect(ro).toBeDefined();

@@ -1,5 +1,5 @@
 import { content } from '@/core/content';
-import { wordItem, wordsOfTheme } from '@/core/lexicon';
+import { wordItem } from '@/core/lexicon';
 import { makeOptions, soundScore } from '@/core/variety';
 import type { Option } from '@/core/variety';
 import type { ProgressView, Word } from '@/core/types';
@@ -13,6 +13,7 @@ import {
   localBin,
   maskFillRatio,
   maskIoU,
+  membersOfTheme,
   ODD_BROAD_THEMES,
   ODD_NARROW_THEMES,
   OPPOSITES,
@@ -57,16 +58,16 @@ export function exploreThemePool(level: number): string[] {
   const ok = EXPLORE_THEMES.filter((t) => {
     const m = THEME_META[t];
     if (!m || m.tier > maxTier) return false;
-    return independentCount(wordsOfTheme(t).filter((w) => !!w.pic)) >= 6;
+    return independentCount(membersOfTheme(t).filter((w) => !!w.pic)) >= 6;
   });
-  return ok.length ? ok : EXPLORE_THEMES.filter((t) => independentCount(wordsOfTheme(t).filter((w) => !!w.pic)) >= 4);
+  return ok.length ? ok : EXPLORE_THEMES.filter((t) => independentCount(membersOfTheme(t).filter((w) => !!w.pic)) >= 4);
 }
 
 export function genExplore(_p: ProgressView, ctx: GenCtx): ExploreQ {
   const pool = exploreThemePool(ctx.level);
   const theme = ctx.fresh(pool, 'explore.theme', (t) => t);
   const meta = THEME_META[theme] || { id: theme, label: theme, scene: 'garden' as const, icon: 'bloem', tier: 1 as const };
-  const cands = wordsOfTheme(theme).filter((w) => !!w.pic);
+  const cands = membersOfTheme(theme).filter((w) => !!w.pic);
   const count = Math.min(ctx.level <= 1 ? 6 : 8, independentCount(cands));
   const items = pickMany(ctx.fresh, cands, count, 'explore.word.' + theme);
   const finds = ctx.rng.shuffle(items).slice(0, Math.min(3, items.length));
@@ -198,10 +199,10 @@ export function genWordMemory(_p: ProgressView, ctx: GenCtx): WordMemoryQ {
   let pool = all;
   if (lv === 2) {
     // Same-theme memory makes L2 slightly richer and more fun!
-    const goodThemes = EXPLORE_THEMES.filter((t) => independentCount(wordsOfTheme(t).filter((w) => !!w.pic)) >= pairs + 1);
+    const goodThemes = EXPLORE_THEMES.filter((t) => independentCount(membersOfTheme(t).filter((w) => !!w.pic)) >= pairs + 1);
     if (goodThemes.length) {
       const th = ctx.fresh(goodThemes, 'memory.theme', (t) => t);
-      pool = wordsOfTheme(th).filter((w) => !!w.pic);
+      pool = membersOfTheme(th).filter((w) => !!w.pic);
     }
   }
   const chosen = pickMany(ctx.fresh, pool, pairs, 'memory.word.' + mode);
@@ -282,9 +283,9 @@ export function genOddOne(_p: ProgressView, ctx: GenCtx): OddOneQ {
   }
 
   const themeList = (lv <= 1 ? ODD_BROAD_THEMES : ODD_NARROW_THEMES)
-    .filter((t) => independentCount(wordsOfTheme(t).filter((w) => !!w.pic)) >= 3);
+    .filter((t) => independentCount(membersOfTheme(t).filter((w) => !!w.pic)) >= 3);
   const theme = ctx.fresh(themeList, 'oddone.theme.' + lv, (t) => t);
-  const samePool = wordsOfTheme(theme).filter((w) => !!w.pic);
+  const samePool = membersOfTheme(theme).filter((w) => !!w.pic);
   const same = pickMany(ctx.fresh, samePool, 3, 'oddone.same.' + theme);
 
   // Odd word must not belong to theme OR any overlapping family, and must not be confusable with any of the 3!

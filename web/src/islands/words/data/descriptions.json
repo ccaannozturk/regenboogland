@@ -492,7 +492,7 @@
 },
 {
 "w": "koekje",
-"d": "Het is rond en bruin. Je dopt het in je melk.",
+"d": "Het is rond en bruin. Je doopt het in je melk.",
 "cat": "eten",
 "col": [
 "bruin"
@@ -879,7 +879,7 @@
 },
 {
 "w": "paard",
-"d": "Je kunt erop rijden. Het heeft vier poten en een lange staart.",
+"d": "Je kunt erop rijden. Het heeft vier benen en een lange staart.",
 "cat": "dier",
 "col": [
 "bruin",
@@ -1413,7 +1413,7 @@
 },
 {
 "w": "flamingo",
-"d": "Het is een roze vogel die op een poot staat.",
+"d": "Het is een roze vogel die op één poot staat.",
 "cat": "dier",
 "col": [
 "roze"
@@ -2067,7 +2067,7 @@
 },
 {
 "w": "step",
-"d": "Je zet een voet erop en duwt jezelf vooruit.",
+"d": "Je zet één voet erop en duwt jezelf vooruit.",
 "cat": "voertuig",
 "col": [
 "rood",
@@ -2178,7 +2178,7 @@
 },
 {
 "w": "jurk",
-"d": "Een meisje trekt het aan. Het hangt in een stuk van haar schouders tot haar knieën.",
+"d": "Een meisje trekt het aan. Het hangt in één stuk van haar schouders tot haar knieën.",
 "cat": "kleding",
 "col": [
 "rood",
@@ -3068,7 +3068,7 @@
 },
 {
 "w": "kaars",
-"d": "Het brandt met een vlammetje. Op een taart zet je er een in.",
+"d": "Het brandt met een vlammetje. Op je verjaardag staat het op je taart.",
 "cat": "huis",
 "col": [
 "wit",
@@ -3960,7 +3960,7 @@
 },
 {
 "w": "klaver",
-"d": "Als je er een met vier blaadjes vindt, heb je geluk.",
+"d": "Als je er één met vier blaadjes vindt, heb je geluk.",
 "cat": "plant",
 "col": [
 "groen"

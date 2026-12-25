@@ -122,11 +122,22 @@ export function matchesCol(w: Word, col: string): boolean {
   return r.col.indexOf(col) >= 0;
 }
 
+/**
+ * Words whose descriptions.json category label is inaccurate as an example for a child
+ * (skipped by riddleWordsInCat, kept in matchesCat so they are never used as wrong answers for that group).
+ */
+const NOT_AN_EXAMPLE: readonly string[] = [
+  'paddenstoel', // fungus, not a plant
+  'tent',        // fabric shelter, not a building
+  'microfoon',   // audio device, not a musical instrument
+];
+
 /** Returns words that belong to `cat` and exist with pictures in content.words(). */
 export function riddleWordsInCat(cat: string): Word[] {
   const out: Word[] = [];
   for (const r of RIDDLES) {
     if (r.cat !== cat) continue;
+    if (NOT_AN_EXAMPLE.indexOf(r.w) >= 0) continue;
     const w = content.word(r.w);
     if (w && w.pic) out.push(w);
   }

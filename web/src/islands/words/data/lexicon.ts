@@ -1,5 +1,6 @@
 import rawShapes from './shapes.json';
 import { content } from '@/core/content';
+import { wordsOfTheme } from '@/core/lexicon';
 import type { Word } from '@/core/types';
 
 /**
@@ -84,6 +85,36 @@ export function themesRelated(t1: string, t2: string): boolean {
 /** True when word w belongs to theme t or any theme semantically overlapping with t. */
 export function wordInThemeFamily(w: Word, theme: string): boolean {
   return w.theme.some((t) => themesRelated(t, theme));
+}
+
+/**
+ * Words loosely linked to a theme in content/words.json that are not true examples of that theme.
+ * Excluded by membersOfTheme (explore, memory, odd-one-out "same", and theme size thresholds),
+ * while kept in w.theme and wordInThemeFamily so they are never picked as the odd one out of their own theme.
+ */
+export const THEME_EXCLUDED: Record<string, readonly string[]> = {
+  vogels: ['vleermuis', 'nest', 'veer'],
+  lichaam: ['zeep', 'bad', 'spons', 'bril', 'tandenborstel', 'toilet', 'zonnebril', 'pleister', 'douche', 'thermometer', 'voetstappen', 'kam'],
+  kleding: ['diamant', 'koffer', 'paraplu', 'lint'],
+  eten: ['bestek', 'bord', 'pan', 'vork', 'lepel', 'pot', 'blik', 'jampot', 'ijsblokje', 'lekker', 'kastanje'],
+  // motor is kept: web/public/assets/img/motor.webp shows a motorbike, not an engine.
+  voertuigen: ['spoor', 'straat', 'anker', 'benzinepomp', 'station', 'bushalte', 'helm', 'koffer', 'weg', 'stoplicht', 'tankstation', 'autosleutel', 'wiel', 'parachute', 'winkelwagen'],
+  gereedschap: ['batterij', 'stekker', 'baksteen'],
+  speelgoed: ['kist'],
+  insecten: ['spinnenweb'],
+  sport: ['brons', 'goud', 'zilver'],
+  beroepen: ['doktersjas'],
+  zee: ['goudvis'],
+  mensen: ['spook', 'robot'],
+  drinken: ['druppel'],
+};
+
+/** Members of a theme suitable as examples in games (wordsOfTheme minus THEME_EXCLUDED). */
+export function membersOfTheme(theme: string): Word[] {
+  const skip = THEME_EXCLUDED[theme];
+  const all = wordsOfTheme(theme);
+  if (!skip) return all;
+  return all.filter((w) => skip.indexOf(w.w) < 0);
 }
 
 /* ======================= opposites ======================= */
