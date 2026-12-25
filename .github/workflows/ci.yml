@@ -241,12 +241,15 @@ jobs:
     # the web job is skipped when only this job is asked for (real_app); a failed web job stops it
     if: ${{ !cancelled() && (needs.web.result == 'success' || needs.web.result == 'skipped') && !(github.event_name == 'workflow_dispatch' && inputs.only_android) }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
         include:
           - name: api36-1920x1200
+            size: 1920x1200
+            density: 240
+          - name: api36-1920x1200-b
             size: 1920x1200
             density: 240
           - name: api36-1340x800

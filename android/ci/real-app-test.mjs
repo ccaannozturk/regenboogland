@@ -396,6 +396,9 @@ async function touchRound(g, rounds) {
     if (st.phase === 'ask' && st.locked === '0') {
       const r = await rectOf(RIGHT);
       if (!r) {
+        // letters.meet: the question comes after every picture has been tapped
+        const pic = await rectOf('[data-meetpic]:not(.is-seen) button');
+        if (pic) { await tapCss(pic.x + pic.w / 2, pic.y + pic.h / 2); await sleep(500); continue; }
         if (taps === 0 && Date.now() - first > 6000) return 'skip';
         await sleep(200);
         continue;
