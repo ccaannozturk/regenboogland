@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
+import { audio } from '@/audio';
 import { now } from '@/core/clock';
 import { store } from '@/core/store';
 import { blobToBase64 } from '@/core/store';
@@ -9,10 +10,16 @@ export function Backup() {
   const [msg, setMsg] = useState('');
   const [pending, setPending] = useState<string>('');
   useEffect(() => {
-    const a = onNative<{ type: string; name?: string; base64?: string }>('file', (e) => {
-      try { setPending(decodeURIComponent(escape(atob(e.base64 || '')))); } catch { setMsg('Dit bestand is niet te lezen.'); }
+    const a = onNative<{ type: string; ok?: boolean; name?: string; base64?: string; data?: string; error?: string }>('file', (e) => {
+      if (e.ok === false) { setMsg(e.error || 'Bestand kiezen is niet gelukt.'); return; }
+      const b64 = e.base64 || e.data || '';
+      if (!b64) { setMsg('Dit bestand is leeg of niet te lezen.'); return; }
+      try { setPending(decodeURIComponent(escape(atob(b64)))); } catch { setMsg('Dit bestand is niet te lezen.'); }
     });
-    const b = onNative<{ type: string; ok?: boolean; name?: string }>('saved', (e) => setMsg(e.ok === false ? 'Bewaren is niet gelukt.' : 'Bewaard als ' + (e.name || 'bestand') + '.'));
+    const b = onNative<{ type: string; ok?: boolean; name?: string; where?: string; error?: string }>('saved', (e) => {
+      if (e.ok === false) setMsg(e.error || 'Bewaren is niet gelukt.');
+      else setMsg('Bewaard als ' + (e.name || 'bestand') + (e.where ? ' (' + e.where + ')' : '') + '.');
+    });
     return () => { a(); b(); };
   }, []);
   const doExport = async (): Promise<void> => {
@@ -23,6 +30,7 @@ export function Backup() {
   };
   const doImport = async (): Promise<void> => {
     const err = await store.importJson(pending);
+    if (!err) audio.invalidate('');
     setPending('');
     setMsg(err || 'Teruggezet. Alles staat weer zoals in de backup.');
   };

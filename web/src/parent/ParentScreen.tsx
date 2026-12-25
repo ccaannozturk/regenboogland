@@ -9,6 +9,7 @@ import { Gate } from './Gate';
 import { Settings } from './Settings';
 import { Studio } from './Studio';
 import { UpdateTab } from './UpdateTab';
+import { hasWaitingUpdate, useFullUpdate } from './updateState';
 
 const TABS = [
   { id: 'progress', name: 'Voortgang' }, { id: 'settings', name: 'Instellingen' }, { id: 'studio', name: 'Opnemen' },
@@ -19,6 +20,8 @@ export function ParentScreen() {
   const [ok, setOk] = useState(false);
   const [tab, setTab] = useState('progress');
   const upd = useUpdate();
+  const fullUpd = useFullUpdate();
+  const showDot = hasWaitingUpdate(fullUpd.state, upd.state);
   if (!ok) return <Gate onPass={() => setOk(true)} />;
   return (
     <div class="rb-screen rb-parent" data-testid="parent">
@@ -27,7 +30,7 @@ export function ParentScreen() {
         <div class="rb-ptabs" role="tablist">
           {TABS.map((t) => (
             <button key={t.id} type="button" role="tab" class={'rb-ptab' + (tab === t.id ? ' is-on' : '')} data-testid={'ptab-' + t.id} onClick={() => setTab(t.id)}>
-              {t.name}{t.id === 'update' && (upd.state === 'available' || upd.state === 'ready') ? <i class="rb-dot" /> : null}
+              {t.name}{t.id === 'update' && showDot ? <i class="rb-dot" /> : null}
             </button>
           ))}
         </div>

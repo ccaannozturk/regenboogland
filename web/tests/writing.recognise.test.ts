@@ -41,4 +41,34 @@ describe('recogniser', { timeout: 120000 }, () => {
     expect(rank(parts[1], STROKES.glyphs, LOWER)[0].key).toBe('e');
     void strokePolys;
   });
+  it('segments all lowercase letter pairs and multi-stroke words cleanly', () => {
+    const layout = (word: string): { polys: Pt[][]; counts: number[] } => {
+      const polys: Pt[][] = [];
+      const counts: number[] = [];
+      let x = 8;
+      for (const ch of word) {
+        const g = STROKES.glyphs[ch];
+        counts.push(g.strokes.length);
+        for (const s of g.strokes) {
+          const pts = s.p || [s.dot as Pt, s.dot as Pt];
+          polys.push(pts.map((p) => [p[0] + x, p[1]] as Pt));
+        }
+        x += g.adv - 2;
+      }
+      return { polys, counts };
+    };
+    const badPairs: string[] = [];
+    for (const a of LOWER) for (const b of LOWER) {
+      const { polys, counts } = layout(a + b);
+      const got = segment(polys, 2).map((p) => p.length);
+      if (got.length !== 2 || got[0] !== counts[0] || got[1] !== counts[1]) badPairs.push(a + b);
+    }
+    expect(badPairs.join(' ')).toBe('');
+    for (const word of ['aap', 'maan', 'kip', 'dak', 'ui', 'kikker']) {
+      const { polys, counts } = layout(word);
+      const parts = segment(polys, word.length);
+      expect(parts.map((p) => p.length), word).toEqual(counts);
+      for (let i = 0; i < word.length; i++) expect(isRight(rank(parts[i], STROKES.glyphs, LOWER), word[i]), word + '[' + i + ']').toBe(true);
+    }
+  });
 });

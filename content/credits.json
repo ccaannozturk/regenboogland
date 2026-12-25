@@ -1,4 +1,7 @@
 [
   {"what": "Pictures", "name": "Microsoft Fluent Emoji (3D)", "author": "Microsoft", "licence": "MIT", "url": "https://github.com/microsoft/fluentui-emoji", "note": "Converted to 256 px WebP. A few pictures (tak, mat, dak, muur, bos, schuur) are drawn for this project from the same style."},
-  {"what": "Dutch spelling check", "name": "OpenTaal word list", "author": "OpenTaal", "licence": "BSD 2-Clause / CC BY 3.0", "url": "https://github.com/OpenTaal/opentaal-wordlist", "note": "Used only to check spelling during development; not shipped."}
+  {"what": "Dutch spelling check", "name": "OpenTaal word list", "author": "OpenTaal", "licence": "BSD 2-Clause / CC BY 3.0", "url": "https://github.com/OpenTaal/opentaal-wordlist", "note": "Used only to check spelling during development; not shipped."},
+  {"what": "Voice", "name": "Piper, Dutch voice nl_NL-pim-medium", "author": "Open Home Foundation (OHF-Voice)", "licence": "CC0 (voice dataset)", "url": "https://github.com/OHF-Voice/voice-datasets", "note": "All speech clips were generated offline with this voice."},
+  {"what": "Piano", "name": "Salamander Grand Piano", "author": "Alexander Holm", "licence": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/", "note": "Samples shortened and converted to small mp3 files."},
+  {"what": "Fonts", "name": "Andika, Fredoka, Nunito", "author": "SIL International; The Fredoka Project Authors; The Nunito Project Authors", "licence": "SIL Open Font License 1.1", "url": "https://openfontlicense.org", "note": ""}
 ]

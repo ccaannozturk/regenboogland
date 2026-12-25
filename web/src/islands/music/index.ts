@@ -1,4 +1,11 @@
 import type { GameDef } from '@/core/types';
+import { listen } from './listen';
+import { catchGame } from './catch';
+import { nameGame } from './name';
+import { echo } from './echo';
+import { rhythm } from './rhythmgame';
+import { songs } from './songs';
+import { free } from './free';
 
-/** Games of this island. Add one import per game file and list it here. */
-export const games: GameDef[] = [];
+/** Games of Muziekmeer. */
+export const games: GameDef[] = [listen, catchGame, nameGame, echo, rhythm, songs, free];

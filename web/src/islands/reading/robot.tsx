@@ -6,7 +6,7 @@ import { makeOptions, pickDistractors } from '@/core/variety';
 import type { GameDef, GameProps, ProgressView } from '@/core/types';
 import { ChoiceGrid, GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { altClash, chooseWord, line, pictured, related } from './data';
+import { altClash, chooseWord, line, onResetCache, pictured, related } from './data';
 import type { RW } from './data';
 import './reading.css';
 
@@ -16,9 +16,14 @@ export type OQ =
   | { form: 'count'; w: RW; options: ChoiceOption[]; ask: string };
 
 const NOCOUNT = ['nk', 'sch', 'x', 'c', 'q', 'y'];
+let robotCache: RW[] | null = null;
+onResetCache(() => { robotCache = null; });
 /** words a robot can sound out cleanly: one syllable, regular, no double letters, no odd graphemes */
 export function robotWords(): RW[] {
-  return pictured().filter((w) => !w.irr && w.syl.length === 1 && w.g.length >= 2 && w.g.length <= 6 && !w.g.some((g) => NOCOUNT.indexOf(g) >= 0) && w.g.every((g, i) => i === 0 || g !== w.g[i - 1]));
+  if (!robotCache) {
+    robotCache = pictured().filter((w) => !w.irr && w.syl.length === 1 && w.g.length >= 2 && w.g.length <= 6 && !w.g.some((g) => NOCOUNT.indexOf(g) >= 0) && w.g.every((g, i) => i === 0 || g !== w.g[i - 1]));
+  }
+  return robotCache;
 }
 
 export function makeRobot(p: ProgressView, ctx: MakeCtx): RoundItem<OQ> {
@@ -108,7 +113,7 @@ function RobotBoard(p: { round: RoundApi<OQ>; q: OQ; first: boolean }) {
       </button>
       <div class="rd-robot-main">
         {q.form === 'count' ? <div class="rd-target"><PictureCard pic={q.w.pic} size="m" onTap={() => { void audio.play('w/' + q.w.w); }} /></div> : null}
-        <ChoiceGrid round={round as RoundApi<unknown>} options={q.options} colour="blue" size={q.form === 'count' ? 'm' : undefined} />
+        <ChoiceGrid round={round as RoundApi<unknown>} options={q.options} colour="blue" size="m" />
       </div>
     </div>
   );

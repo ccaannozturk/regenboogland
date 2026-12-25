@@ -96,7 +96,7 @@ function Catch(props: GameProps) {
     judge(round, ok, 'k' + midi);
   };
   useNotes((e) => onNote(e.midi));
-  useAutoplay(async () => { await pressKey(q.midi, 30); }, [q.midi, round.index]);
+  useAutoplay(async () => { await pressKey(q.midi, env.fast ? 4 : 30); }, [q.midi, round.index]);
 
   const hints: Record<number, KeyHint> = {};
   if (round.phase === 'reveal' || round.glowing('k' + q.midi)) hints[q.midi] = 'glow';

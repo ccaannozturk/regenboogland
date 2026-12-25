@@ -231,14 +231,15 @@ function Library(props: GameProps) {
     }
     await poll(() => document.querySelector('[data-testid="bookview"]'));
     if (viewRef.current === 'book') {
-      const j = (window as unknown as { __bookJump?: () => void }).__bookJump;
-      if (j) j();
-      const q = await poll(() => document.querySelector('[data-testid="quiz"]'), 1500);
+      const ready = await poll(() => (typeof (window as unknown as { __bookJump?: () => void }).__bookJump === 'function' ? document.body : null), 2000);
+      if (ready) { const j = (window as unknown as { __bookJump?: () => void }).__bookJump; if (j) j(); }
+      const q = await poll(() => document.querySelector('[data-testid="quiz"]'), 3000);
       if (q) (q as HTMLElement).click();
-      else { const s = await poll(() => document.querySelector('[data-testid="to-shelf"]')); if (s) (s as HTMLElement).click(); }
+      else { const s = await poll(() => document.querySelector('[data-testid="to-shelf"]'), 3000); if (s) (s as HTMLElement).click(); }
     }
-    for (let k = 0; k < 8; k++) {
-      if (!document.querySelector('.rd-quiz')) { await wait(env.fast ? 10 : 100); if (document.querySelector('[data-testid="round-done"]')) return; continue; }
+    for (let k = 0; k < 12; k++) {
+      if (document.querySelector('[data-testid="round-done"]')) return;
+      if (!document.querySelector('.rd-quiz')) { await wait(env.fast ? 10 : 100); continue; }
       const r = await poll(() => document.querySelector('.rd-quiz [data-answer="right"]:not([disabled])'), 3000);
       if (r) (r as HTMLElement).click();
       await wait(env.fast ? 30 : 1500);

@@ -4,7 +4,7 @@ import { makeOptions } from '@/core/variety';
 import type { GameDef, GameProps, ProgressView } from '@/core/types';
 import { ChoiceGrid, GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { altClash, firstGrapheme, firstKey, lastGrapheme, lastKey, line, pictured, related, sKey } from './data';
+import { altClash, firstGrapheme, firstKey, lastGrapheme, lastKey, line, onResetCache, pictured, related, sKey } from './data';
 import type { RW } from './data';
 import { Speaker } from './common';
 import './reading.css';
@@ -26,7 +26,12 @@ const FORMS: Record<number, string[]> = {
   4: ['first', 'last', 'samefirst', 'samelast', 'letterlast', 'first', 'last'],
 };
 
-function regular(): RW[] { return pictured().filter((w) => !w.irr && !w.sight); }
+let regularCache: RW[] | null = null;
+onResetCache(() => { regularCache = null; });
+function regular(): RW[] {
+  if (!regularCache) regularCache = pictured().filter((w) => !w.irr && !w.sight);
+  return regularCache;
+}
 /** certain first sound / certain last sound */
 const hasFirst = (w: RW): boolean => firstGrapheme(w) !== null;
 const hasLast = (w: RW): boolean => lastGrapheme(w) !== null;
@@ -143,10 +148,10 @@ function FirstLast(props: GameProps) {
         <div class="rd-fl-side"><Monster phase={round.phase} /></div>
         <div class="rd-fl-main">
           <div class="rd-fl-ask">
-            {'target' in q ? <PictureCard pic={q.target.pic} size="m" onTap={hear} /> : (q.letter ? <div class="rb-bigletter rd-fl-letter">{q.letter}</div> : null)}
+            {'target' in q ? <PictureCard pic={q.target.pic} size={q.options.length >= 4 ? 's' : 'm'} onTap={hear} /> : (q.letter ? <div class="rb-bigletter rd-fl-letter">{q.letter}</div> : null)}
             <Speaker onTap={hear} />
           </div>
-          <div class="rd-floaty"><ChoiceGrid round={round as RoundApi<unknown>} options={q.options} colour="purple" size={q.form === 'letter' ? 'm' : undefined} /></div>
+          <div class="rd-floaty"><ChoiceGrid round={round as RoundApi<unknown>} options={q.options} colour="purple" size={q.options.length <= 2 ? undefined : q.options.length === 3 ? 'm' : 's'} /></div>
         </div>
       </div>
     </GameFrame>

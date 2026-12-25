@@ -1,5 +1,5 @@
 import { audio } from '@/audio';
-import { env } from '@/core/env';
+import { env, wait } from '@/core/env';
 import { norm } from './data';
 
 /** Running text split into words that can be tapped: `t` as written, `w` normalised for the audio lookup. */
@@ -25,7 +25,7 @@ export function clipDuration(id: string, text: string): Promise<number> {
       a.preload = 'metadata';
       a.onloadedmetadata = () => finish(a.duration * 1000);
       a.onerror = () => finish(0);
-      setTimeout(() => finish(0), 1500);
+      void wait(1500).then(() => finish(0));
       a.src = audio.clipUrl(id);
     } catch { finish(0); }
   });
@@ -55,13 +55,20 @@ export async function playHighlighted(id: string, text: string, onWord: (i: numb
   const dur = await clipDuration(id, text);
   if (stopped()) return;
   const starts = wordStarts(toks, dur);
-  const timers: ReturnType<typeof setTimeout>[] = [];
-  const speed = env.fast ? 0.01 : 1;
-  starts.forEach((s, i) => { timers.push(setTimeout(() => { if (!stopped()) onWord(i); }, s * speed)); });
-  try { await audio.play(id); } finally { /* keep the timers honest below */ }
-  if (!env.fast) {
-    // the clip ended: if it ended earlier than estimated, show the remaining words quickly
-    for (const t of timers) clearTimeout(t);
-  } else { for (const t of timers) clearTimeout(t); }
+  let ended = false;
+  const playing = audio.play(id);
+  const highlight = async (): Promise<void> => {
+    let prev = 0;
+    for (let i = 0; i < starts.length; i++) {
+      const s = starts[i];
+      await wait(env.fast ? (s - prev) * 0.01 : s - prev);
+      prev = s;
+      if (ended || stopped()) return;
+      onWord(i);
+    }
+  };
+  void highlight();
+  await playing;
+  ended = true;
   if (!stopped()) onWord(-1);
 }

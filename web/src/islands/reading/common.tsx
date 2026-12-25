@@ -51,7 +51,7 @@ export async function playSteps(ids: string[], onStep: (i: number) => void, stop
     onStep(i);
     await audio.play(ids[i]);
     if (stop()) return;
-    if (gap && !env.fast) await new Promise((r) => setTimeout(r, gap));
+    if (gap && !env.fast) await wait(gap);
   }
 }
 

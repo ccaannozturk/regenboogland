@@ -1,0 +1,58 @@
+{
+  "id": "mary-had-a-little-lamb",
+  "title": "Mary Had a Little Lamb",
+  "bpm": 104,
+  "beats": 4,
+  "level": 1,
+  "key": "C",
+  "source": "traditional (Sarah Josepha Hale, 1830)",
+  "pic": "bloem",
+  "lines": [7, 6, 7, 6],
+  "verses": [
+    "Mary had a little lamb,",
+    "little lamb, little lamb,",
+    "Mary had a little lamb,",
+    "its fleece was white as snow."
+  ],
+  "notes": [
+    { "m": 64, "d": 1, "l": "Ma-" },
+    { "m": 62, "d": 1, "l": "ry" },
+    { "m": 60, "d": 1, "l": "had" },
+    { "m": 62, "d": 1, "l": "a" },
+    { "m": 64, "d": 1, "l": "lit-" },
+    { "m": 64, "d": 1, "l": "tle" },
+    { "m": 64, "d": 2, "l": "lamb," },
+
+    { "m": 62, "d": 1, "l": "lit-" },
+    { "m": 62, "d": 1, "l": "tle" },
+    { "m": 62, "d": 2, "l": "lamb," },
+    { "m": 64, "d": 1, "l": "lit-" },
+    { "m": 67, "d": 1, "l": "tle" },
+    { "m": 67, "d": 2, "l": "lamb," },
+
+    { "m": 64, "d": 1, "l": "Ma-" },
+    { "m": 62, "d": 1, "l": "ry" },
+    { "m": 60, "d": 1, "l": "had" },
+    { "m": 62, "d": 1, "l": "a" },
+    { "m": 64, "d": 1, "l": "lit-" },
+    { "m": 64, "d": 1, "l": "tle" },
+    { "m": 64, "d": 1, "l": "lamb," },
+    { "m": 64, "d": 1, "l": "its" },
+
+    { "m": 62, "d": 1, "l": "fleece" },
+    { "m": 62, "d": 1, "l": "was" },
+    { "m": 64, "d": 1, "l": "white" },
+    { "m": 62, "d": 1, "l": "as" },
+    { "m": 60, "d": 4, "l": "snow." }
+  ],
+  "lh": [
+    { "m": 48, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 55, "d": 4 },
+    { "m": 48, "d": 4 }
+  ]
+}

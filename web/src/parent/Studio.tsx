@@ -1,9 +1,9 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { removeRecordingFor, saveRecordingFor, startRecording } from '@/audio/recorder';
 import type { Rec } from '@/audio/recorder';
 import { content } from '@/core/content';
-import { useStore } from '@/core/store';
+import { store, useStore } from '@/core/store';
 
 type Cat = 'ph' | 'w' | 'v' | 'name';
 const CATS: { id: Cat; name: string }[] = [{ id: 'ph', name: 'Klanken' }, { id: 'w', name: 'Woorden' }, { id: 'v', name: 'Aanmoedigen en uitleg' }, { id: 'name', name: 'Naam' }];
@@ -32,6 +32,7 @@ export function Studio() {
   const [busy, setBusy] = useState('');
   const [msg, setMsg] = useState('');
   const rec = useRef<Rec | null>(null);
+  useEffect(() => () => { if (rec.current) { rec.current.cancel(); rec.current = null; } }, []);
   const graphemes: string[] = [];
   for (const x of content.curriculum().groups) graphemes.push(...x.graphemes);
   const rows = rowsFor(cat, cat === 'v' ? '' : g, q, d.profile.name);
@@ -53,6 +54,11 @@ export function Studio() {
       setBusy(id); setMsg('Aan het opnemen... tik nog een keer om te stoppen.');
     } catch { setMsg('De microfoon is niet beschikbaar. Zet "Eigen stem opnemen" aan in de instellingen en geef toestemming.'); }
   };
+  const del = async (id: string): Promise<void> => {
+    audio.stop();
+    await removeRecordingFor(id);
+    setMsg('Eigen opname verwijderd.');
+  };
   return (
     <div class="rb-pt" data-testid="studio">
       <div class="rb-seg">{CATS.map((c) => <button key={c.id} type="button" class={cat === c.id ? 'is-on' : ''} data-testid={'cat-' + c.id} onClick={() => { setCat(c.id); setG(''); setQ(''); }}>{c.name}</button>)}</div>
@@ -66,14 +72,14 @@ export function Studio() {
       {msg ? <p class="rb-pt-note" data-testid="studio-msg">{msg}</p> : null}
       <div class="rb-recrows">
         {rows.map((r) => {
-          const own = useOwn(r.id);
+          const own = store.hasRecording(r.id);
           return (
             <div key={r.id} class={'rb-recrow' + (busy === r.id ? ' is-rec' : '')} data-testid={'rec-' + r.id}>
               <div class="rb-recname"><b>{r.label}</b><span>{r.sub}</span></div>
               <span class={'rb-recstate' + (own ? ' is-own' : '')}>{own ? 'eigen stem' : 'standaard'}</span>
-              <button type="button" class="rb-rbtn" aria-label="Luister" onClick={() => void audio.play(r.id)}>▶</button>
+              <button type="button" class="rb-rbtn" aria-label="Luister" data-testid={'playbtn-' + r.id} onClick={() => void audio.play(r.id)}>▶</button>
               <button type="button" class={'rb-rbtn rb-rbtn-rec' + (busy === r.id ? ' is-on' : '')} aria-label={busy === r.id ? 'Stop' : 'Opnemen'} data-testid={'recbtn-' + r.id} onClick={() => void toggle(r.id)}>{busy === r.id ? '■' : '●'}</button>
-              <button type="button" class="rb-rbtn" aria-label="Verwijder eigen opname" disabled={!own} onClick={() => void removeRecordingFor(r.id)}>✕</button>
+              <button type="button" class="rb-rbtn" aria-label="Verwijder eigen opname" data-testid={'delbtn-' + r.id} disabled={!own} onClick={() => void del(r.id)}>✕</button>
             </div>
           );
         })}
@@ -82,5 +88,3 @@ export function Studio() {
     </div>
   );
 }
-import { store } from '@/core/store';
-function useOwn(id: string): boolean { return store.hasRecording(id); }

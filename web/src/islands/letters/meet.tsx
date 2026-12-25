@@ -76,7 +76,7 @@ function MeetBoard(p: { round: RoundApi<MeetQ>; q: MeetQ; level: number; prog: P
       {stage === 'look' ? (
         <div class="lt-meet-pics">
           {q.words.map((w, i) => (
-            <div key={w.w} data-meetpic={w.w} class={'lt-meet-pic' + (seen.indexOf(w.w) >= 0 ? ' is-seen' : '')} style={{ animationDelay: i * 90 + 'ms' }}>
+            <div key={w.w} data-meetpic={w.w} class={'lt-meet-pic' + (seen.indexOf(w.w) >= 0 ? ' is-seen' : '')} style={{ animationDelay: i * 30 + 'ms' }}>
               <PictureCard pic={w.pic} label={labelFor(p.prog, w)} size="s" onTap={() => tapWord(w.w, 'w/' + w.w)} class="lt-meet-card" />
               <span class="lt-meet-ring" />
             </div>

@@ -29,23 +29,25 @@ export function placePics(scene: string, pics: string[], seed: number): Spot[] {
   const spread = (list: string[], x0: number, x1: number, ys: number[], w: number, air: boolean, shadow: boolean): void => {
     const order = rng.shuffle(list);
     const n = order.length;
-    const xs = rng.shuffle(order.map((_, i) => x0 + ((i + 1) / (n + 1)) * (x1 - x0)));
+    // equal slots across the zone, centred in each slot, so neighbours stay apart even when they share a height
+    const xs = rng.shuffle(order.map((_, i) => x0 + ((i + 0.5) / n) * (x1 - x0)));
     order.forEach((p, i) => {
       const y = ys[(i + rng.int(2)) % ys.length];
-      const depth = air ? 1 : 0.9 + ((y - ys[0]) / Math.max(1, (ys[ys.length - 1] - ys[0]) || 1)) * 0.2;
+      const y0 = Math.min(...ys), y1 = Math.max(...ys);
+      const depth = air ? 1 : 0.9 + ((y - y0) / Math.max(1, y1 - y0)) * 0.2;
       out.push({ pic: p, x: Math.round(xs[i] * 10) / 10, y, w: Math.round(w * depth * 10) / 10, air, shadow });
     });
   };
   const total = pics.length;
   const base = total <= 1 ? 33 : total === 2 ? 29 : 25;
   if (zones.air.length) spread(zones.air, 18, 82, [34, 41, 37], Math.min(24, base * 0.8), true, false);
-  if (zones.wide.length) spread(zones.wide, 20, 80, [52, 62, 46, 70], base, true, false);
+  if (zones.wide.length) spread(zones.wide, 14, 86, [52, 62, 46, 70], base, true, false);
   if (zones.water.length) {
-    if (scene === 'zee') spread(zones.water, 16, 84, [74, 82, 68], base, false, false);
+    if (scene === 'zee') spread(zones.water, 16, 84, [70, 76, 84], base, false, false);
     else spread(zones.water, 16, 84, [54, 58], base * 0.9, false, false);
   }
   if (zones.ground.length) {
-    if (scene === 'zee') spread(zones.ground, 18, 82, [60, 64], base, false, false);
+    if (scene === 'zee') spread(zones.ground, 14, 86, [56, 60], base, false, false);
     else if (scene === 'kamer' || scene === 'keuken' || scene === 'school') spread(zones.ground, 14, 86, [86, 91], base, false, true);
     else if (scene === 'strand') spread(zones.ground, 14, 86, [80, 87, 92], base, false, true);
     else spread(zones.ground, 14, 86, [80, 87, 92], base, false, true);

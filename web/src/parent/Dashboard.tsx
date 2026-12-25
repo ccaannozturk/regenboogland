@@ -18,13 +18,14 @@ export function islandOfKey(key: string): IslandId {
   return 'letters';
 }
 
-const SKILL_NL: Record<string, string> = { hear: 'horen', see: 'zien', write: 'schrijven', read: 'lezen', spell: 'spellen', mean: 'betekenis' };
+const SKILL_NL: Record<string, string> = { hear: 'horen', see: 'zien', write: 'schrijven', read: 'lezen', spell: 'spellen', mean: 'betekenis', listen: 'luisteren', play: 'spelen', count: 'tellen' };
+const KIND_NL: Record<string, string> = { gr: 'letter', word: 'woord', glyph: 'letter schrijven', num: 'getal', phon: 'klank', book: 'boekje', note: 'noot', rhythm: 'ritme', song: 'liedje' };
 export function labelOfKey(key: string): string {
   const at = key.lastIndexOf('@');
   const item = key.slice(0, at), skill = key.slice(at + 1);
   const [kind, ...rest] = item.split(':');
   const what = rest.join(':');
-  const k = kind === 'gr' ? 'letter' : kind === 'word' ? 'woord' : kind === 'glyph' ? 'letter schrijven' : kind === 'num' ? 'getal' : kind;
+  const k = KIND_NL[kind] || kind;
   return k + ' ' + what.replace(/^(lower|upper|digit):/, '') + ' (' + (SKILL_NL[skill] || skill) + ')';
 }
 
@@ -101,10 +102,10 @@ export function Dashboard() {
         <ul class="rb-trouble" data-testid="trouble">{trouble.map((x) => <li key={x.key}>{labelOfKey(x.key)}: {x.wrong}x fout van {x.seen}</li>)}</ul>
       )}
       <h3>Lettergroepen openen</h3>
-      <label class="rb-row"><input type="checkbox" data-testid="open-all" checked={allOpen()} onChange={(e) => setOpenAll((e.target as HTMLInputElement).checked)} /> Alles openen (alle letters en spellen)</label>
+      <label class="rb-row"><input type="checkbox" data-testid="open-all" checked={allOpen()} onChange={(e) => { setOpenAll((e.target as HTMLInputElement).checked); void store.flush(); }} /> Alles openen (alle letters en spellen)</label>
       <div class="rb-groups">
         {groups().map((g) => (
-          <button key={g.id} type="button" class={'rb-gbtn' + (open.indexOf(g.id) >= 0 ? ' is-open' : '')} data-testid={'group-' + g.id} disabled={open.indexOf(g.id) >= 0} onClick={() => openGroupManually(g.id)}>
+          <button key={g.id} type="button" class={'rb-gbtn' + (open.indexOf(g.id) >= 0 ? ' is-open' : '')} data-testid={'group-' + g.id} disabled={open.indexOf(g.id) >= 0} onClick={() => { openGroupManually(g.id); void store.flush(); }}>
             <b>{g.name}</b><span>{g.graphemes.join(' ')}</span><i>{open.indexOf(g.id) >= 0 ? 'open' : 'open maken'}</i>
           </button>
         ))}

@@ -1,0 +1,49 @@
+{
+  "id": "row-your-boat",
+  "title": "Row, Row, Row Your Boat",
+  "bpm": 96,
+  "beats": 3,
+  "level": 2,
+  "key": "C",
+  "source": "traditional (19e eeuw)",
+  "pic": "boot",
+  "lines": [5, 5, 12, 5],
+  "verses": [
+    "Row, row, row your boat,",
+    "gently down the stream.",
+    "Merrily, merrily, merrily, merrily,",
+    "life is but a dream."
+  ],
+  "notes": [
+    { "m": 60, "d": 1.5, "l": "Row," },
+    { "m": 60, "d": 1.5, "l": "row," },
+    { "m": 60, "d": 1, "l": "row" },
+    { "m": 62, "d": 0.5, "l": "your" },
+    { "m": 64, "d": 1.5, "l": "boat," },
+
+    { "m": 64, "d": 1, "l": "gent-" },
+    { "m": 62, "d": 0.5, "l": "ly" },
+    { "m": 64, "d": 1, "l": "down" },
+    { "m": 65, "d": 0.5, "l": "the" },
+    { "m": 67, "d": 3, "l": "stream." },
+
+    { "m": 72, "d": 0.5, "l": "Mer-" },
+    { "m": 72, "d": 0.5, "l": "ri-" },
+    { "m": 72, "d": 0.5, "l": "ly," },
+    { "m": 67, "d": 0.5, "l": "mer-" },
+    { "m": 67, "d": 0.5, "l": "ri-" },
+    { "m": 67, "d": 0.5, "l": "ly," },
+    { "m": 64, "d": 0.5, "l": "mer-" },
+    { "m": 64, "d": 0.5, "l": "ri-" },
+    { "m": 64, "d": 0.5, "l": "ly," },
+    { "m": 60, "d": 0.5, "l": "mer-" },
+    { "m": 60, "d": 0.5, "l": "ri-" },
+    { "m": 60, "d": 0.5, "l": "ly," },
+
+    { "m": 67, "d": 1, "l": "life" },
+    { "m": 65, "d": 0.5, "l": "is" },
+    { "m": 64, "d": 1, "l": "but" },
+    { "m": 62, "d": 0.5, "l": "a" },
+    { "m": 60, "d": 3, "l": "dream." }
+  ]
+}

@@ -191,7 +191,10 @@ class Store {
   }
 
   subscribe(fn: Listener): () => void { this.listeners.add(fn); return () => { this.listeners.delete(fn); }; }
-  private emit(): void { this.listeners.forEach((l) => { try { l(); } catch { /* ignore */ } }); }
+  private emit(): void {
+    syncDomPrefs(this.data);
+    this.listeners.forEach((l) => { try { l(); } catch { /* ignore */ } });
+  }
 
   /** Write now. Safe to call often. Synchronous localStorage copy first (survives a hard exit), then IndexedDB. */
   flush(): Promise<void> {
@@ -310,6 +313,14 @@ export function base64ToBlob(b64: string, mime: string): Blob {
   const u = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
   return new Blob([u], { type: mime || 'audio/webm' });
+}
+
+function syncDomPrefs(d: SaveData): void {
+  if (typeof document === 'undefined' || !document.documentElement) return;
+  try {
+    document.documentElement.classList.toggle('rb-reduced', !!d.settings.reducedMotion);
+    document.documentElement.classList.toggle('rb-lefty', !!d.settings.leftHanded);
+  } catch { /* ignore */ }
 }
 
 export const store = new Store();

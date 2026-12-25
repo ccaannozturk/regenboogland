@@ -53,7 +53,10 @@ export async function arm(page: Page, base: string): Promise<Watch> {
     if (u.indexOf('data:') === 0 || u.indexOf('blob:') === 0) return;
     if (new URL(u).origin !== origin) w.foreign.push(u);
   });
-  page.on('requestfailed', (r) => w.failed.push('failed: ' + r.url()));
+  page.on('requestfailed', (r) => {
+    if (r.failure()?.errorText === 'net::ERR_ABORTED') return; // download cancelled by navigation; real 404s arrive via the response handler
+    w.failed.push('failed: ' + r.url());
+  });
   page.on('response', (r) => { if (r.status() >= 400) w.failed.push(r.status() + ' ' + r.url()); });
   if (useFixture()) {
     await page.addInitScript((words) => { (window as unknown as { __fixtureContent: unknown }).__fixtureContent = { words }; }, fixtureWords);

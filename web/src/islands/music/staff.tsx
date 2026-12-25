@@ -256,7 +256,7 @@ export function layoutStaff(voices: StaffVoice[], opts: StaffOpts): Layout {
   const usedStaffs: (ClefName | 'rhythm')[] = rhythm ? ['rhythm'] : opts.clef === 'grand' ? ['treble', 'bass'] : [opts.clef as ClefName];
   for (const c of usedStaffs) {
     if (c === 'rhythm') staves.push({ clef: c, ys: [yStep(34)] });
-    else { const cl = CLEF_LINES[c]; staves.push({ clef: c, ys: [0, 1, 2, 3, 4].map((i) => yStep(cl.bottom + 2 * i)) }); }
+    else { const cl = CLEF_LINES[c]; staves.push({ clef: c, ys: [0, 1, 2, 3, 4].map((i) => yStep(cl.top - 2 * i)) }); }
   }
   void clefs;
   const lyricY = bottom + 1.6 * S;
@@ -513,10 +513,6 @@ export function StaffView(p: StaffViewProps) {
         );
       })}
       {l.beams.map(beamOf)}
-      {l.beams.filter((b) => b.members.length >= 2).map((b, i) => {
-        // second beam for sixteenths is not drawn (not used)
-        void i; return null;
-      })}
       {p.cursorT !== undefined ? <line x1={xOfTime(l, p.cursorT)} y1={l.top + 4} x2={xOfTime(l, p.cursorT)} y2={barSpan[1] + S * 1.5} stroke="#ff6fa8" stroke-width="2.4" stroke-linecap="round" class="mu-cursor" /> : null}
       {p.cursorRef ? <line ref={p.cursorRef} x1={l.headWidth} y1={l.top + 4} x2={l.headWidth} y2={barSpan[1] + S * 1.5} stroke="#ff6fa8" stroke-width="2.6" stroke-linecap="round" class="mu-cursor" opacity="0" /> : null}
       {p.bubbles ? l.placed.filter((q) => q.voice === 0 && (p.bubbles as number[]).indexOf(q.idx) >= 0 && !q.ev.rest).map((q) => <circle key={'bb' + q.idx} class="mu-bubble" cx={q.x} cy={q.y} r={S * 1.5} fill="rgba(255,255,255,0.35)" stroke="#35b8ff" stroke-width="1.6" />) : null}

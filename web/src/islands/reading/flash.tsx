@@ -5,27 +5,37 @@ import { makeOptions } from '@/core/variety';
 import type { GameDef, GameProps, ProgressView } from '@/core/types';
 import { GameFrame, useRound } from '@/ui';
 import type { MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { chooseWord, line, pickText, readable, textWords } from './data';
+import { chooseWord, line, onResetCache, openView, pickText, readableV, textWords } from './data';
 import type { RW } from './data';
 import './reading.css';
 
 /** reading.flash: sight words and known words drift by on clouds; catch the one you hear. */
 export interface FQ2 { w: RW; clouds: { key: string; w: RW; right: boolean }[] }
 
+let sightCache: RW[] | null = null;
+const cloudCache = new Map<string, RW[]>();
+onResetCache(() => { sightCache = null; cloudCache.clear(); });
+
 export function sightWords(): RW[] {
-  const s = content.curriculum().sight;
-  return textWords().filter((w) => s.indexOf(w.w) >= 0);
+  if (!sightCache) { const s = new Set(content.curriculum().sight || []); sightCache = textWords().filter((w) => s.has(w.w)); }
+  return sightCache;
 }
 /** words that may sit on a cloud: sight words always, other words when their letters are open and the spelling is regular */
 export function cloudWords(p: ProgressView): RW[] {
-  const s = content.curriculum().sight;
+  const v = openView(p);
+  const key = p.openAll ? 'all' : Array.from(v.open).join(',');
+  const hit = cloudCache.get(key);
+  if (hit) return hit;
   const seen = new Set<string>();
-  return textWords().filter((w) => {
+  const out = textWords().filter((w) => {
     if (seen.has(w.w) || w.w.length > 8 || /[ -]/.test(w.w)) return false;
-    if (!(s.indexOf(w.w) >= 0 || (w.sight && !w.irr && p.canUseWord(w)) || readable(p, w))) return false;
+    if (!(v.sight.has(w.w) || (w.sight && !w.irr && w.g.every((g) => v.open.has(g))) || readableV(v, w))) return false;
     seen.add(w.w);
     return true;
   });
+  if (cloudCache.size >= 24) cloudCache.clear();
+  cloudCache.set(key, out);
+  return out;
 }
 
 export function makeFlash(p: ProgressView, ctx: MakeCtx): RoundItem<FQ2> {

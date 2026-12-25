@@ -114,7 +114,7 @@ word or cheer; backup to and restore from a file; **app update**; credits.
 | What | Source | Licence |
 |---|---|---|
 | Pictures | Microsoft Fluent Emoji (3D) | MIT |
-| Voice | Piper Dutch voices (OHF voice datasets) | CC0 datasets; voice generated offline |
+| Voice | Piper `nl_NL-pim-medium` (OHF voice datasets) | CC0 dataset; clips generated offline |
 | Piano | Salamander Grand Piano (Alexander Holm) | CC BY 3.0 |
 | Fonts | Andika, Fredoka, Nunito | OFL |
 | Sound effects | synthesised in the app or Kenney | own / CC0 |

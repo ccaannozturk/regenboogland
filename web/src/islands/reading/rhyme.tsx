@@ -5,7 +5,7 @@ import { conflicts, makeOptions, pickDistractors, strategyForLevel } from '@/cor
 import type { GameDef, GameProps } from '@/core/types';
 import { ChoiceGrid, GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { altClash, line, pictured, related, rhymeClasses, rhymeKey, rhymes } from './data';
+import { altClash, line, onResetCache, pictured, related, rhymeClasses, rhymeKey, rhymes } from './data';
 import type { RW } from './data';
 import { Speaker, tapEl, useAuto, useLater } from './common';
 import './reading.css';
@@ -27,11 +27,17 @@ const FORMS: Record<number, string[]> = {
 function pool(): RW[] { return pictured(); }
 const okAgainst = (...ws: RW[]) => (c: RW): boolean => ws.every((w) => rhymeKey(c) !== rhymeKey(w) && !altClash(w, c) && !related(c.w, w.w) && !conflicts(w, c));
 
+let rhymersCache: RW[] | null = null;
+let chainStartsCache: RW[] | null = null;
+onResetCache(() => { rhymersCache = null; chainStartsCache = null; });
 /** Words that have at least one rhyming partner. */
 function rhymers(): RW[] {
-  const out: RW[] = [];
-  rhymeClasses().forEach((l) => { for (const a of l) if (l.some((b) => rhymes(a, b))) out.push(a); });
-  return out;
+  if (!rhymersCache) {
+    const out: RW[] = [];
+    rhymeClasses().forEach((l) => { for (const a of l) if (l.some((b) => rhymes(a, b))) out.push(a); });
+    rhymersCache = out;
+  }
+  return rhymersCache;
 }
 export function partnersOf(a: RW): RW[] {
   const l = rhymeClasses().get(a.rhyme || '') || [];
@@ -76,8 +82,12 @@ function buildPairs(ctx: MakeCtx): RQ | null {
 }
 
 function buildChain(ctx: MakeCtx): RQ | null {
-  const starts: RW[] = [];
-  rhymeClasses().forEach((l) => { for (const a of l) if (partnersOf(a).length >= 3) starts.push(a); });
+  if (!chainStartsCache) {
+    const s: RW[] = [];
+    rhymeClasses().forEach((l) => { for (const a of l) if (partnersOf(a).length >= 3) s.push(a); });
+    chainStartsCache = s;
+  }
+  const starts = chainStartsCache;
   if (!starts.length) return null;
   for (let tries = 0; tries < 20; tries++) {
     const start = ctx.fresh(starts, 'rhyme.chain', (w) => w.w);
@@ -230,7 +240,7 @@ function Chain(p: { round: RoundApi<RQ>; q: Extract<RQ, { form: 'chain' }> }) {
           const wrong = round.wrongKeys.indexOf(o.key) >= 0;
           return (
             <span key={o.key} class="rd-opt" data-chain={o.ok && !used ? 'right' : 'x'}>
-              <PictureCard pic={o.w.pic} size="s" disabled={used} state={next && next.key === o.key ? 'glow' : wrong ? 'dim' : 'idle'}
+              <PictureCard pic={o.w.pic} size="s" disabled={used} answer={o.ok ? 'right' : 'wrong'} state={next && next.key === o.key ? 'glow' : wrong ? 'dim' : 'idle'}
                 class={used ? 'rd-gone' : ''} onTap={() => pick(o)} />
             </span>
           );

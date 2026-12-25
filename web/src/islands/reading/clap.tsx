@@ -6,7 +6,7 @@ import { makeOptions } from '@/core/variety';
 import type { GameDef, GameProps } from '@/core/types';
 import { ChoiceGrid, GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { line, pictured } from './data';
+import { line, onResetCache, pictured } from './data';
 import type { RW } from './data';
 import { Speaker, tapEl, useAuto, useLater } from './common';
 import './reading.css';
@@ -14,9 +14,15 @@ import './reading.css';
 /** reading.clap: clap the syllables on a drum (tap once per syllable), later choose the number. */
 export type CQ = { form: 'clap'; w: RW } | { form: 'count'; w: RW; options: ChoiceOption[] };
 
+const wordCaches = new Map<number, RW[]>();
+onResetCache(() => { wordCaches.clear(); });
 function wordsFor(level: number): RW[] {
+  const hit = wordCaches.get(level);
+  if (hit) return hit;
   const max = level <= 1 ? 2 : level === 2 ? 3 : 4;
-  return pictured().filter((w) => w.syl.length >= 1 && w.syl.length <= max && !/[ -]/.test(w.w));
+  const list = pictured().filter((w) => w.syl.length >= 1 && w.syl.length <= max && !/[ -]/.test(w.w));
+  wordCaches.set(level, list);
+  return list;
 }
 
 export function makeClap(ctx: MakeCtx): RoundItem<CQ> {

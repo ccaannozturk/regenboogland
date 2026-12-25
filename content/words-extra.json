@@ -4923,26 +4923,6 @@
 "sight": true
 },
 {
-"w": "nul",
-"g": [
-"n",
-"u",
-"l"
-],
-"syl": [
-"nul"
-],
-"art": null,
-"theme": [
-"getallen"
-],
-"group": 5,
-"rhyme": "ul",
-"first": "n",
-"last": "l",
-"pos": "num"
-},
-{
 "w": "oud",
 "g": [
 "ou",

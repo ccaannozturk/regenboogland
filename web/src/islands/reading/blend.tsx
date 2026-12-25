@@ -6,7 +6,7 @@ import { makeOptions, pickDistractors, strategyForLevel } from '@/core/variety';
 import type { GameDef, GameProps, ProgressView } from '@/core/types';
 import { ChoiceGrid, GameFrame, useRound } from '@/ui';
 import type { MakeCtx, RoundApi, RoundItem, ChoiceOption } from '@/ui';
-import { altClash, blendLevel, line, pictured, readable, related } from './data';
+import { altClash, blendLevel, line, onResetCache, openView, pictured, readableV, related } from './data';
 import type { RW } from './data';
 import { useAuto, useLater } from './common';
 import './reading.css';
@@ -17,15 +17,31 @@ import './reading.css';
  */
 export interface BQ { w: RW; options: ChoiceOption[]; groups: number[] }
 
+interface Blended { w: RW; l: number }
+let blendedCache: Blended[] | null = null;
+onResetCache(() => { blendedCache = null; });
+function blendedOnce(): Blended[] {
+  if (!blendedCache) {
+    const out: Blended[] = [];
+    for (const w of pictured()) { const l = blendLevel(w); if (l > 0) out.push({ w, l }); }
+    blendedCache = out;
+  }
+  return blendedCache;
+}
 function levelWords(p: ProgressView, level: number): RW[] {
-  const all = pictured().filter((w) => blendLevel(w) > 0 && readable(p, w));
-  let l = all.filter((w) => blendLevel(w) === level);
-  if (l.length < 4) l = all.filter((w) => blendLevel(w) > 0 && blendLevel(w) <= level);
-  if (l.length < 3) l = all;
-  if (!l.length) l = pictured().filter((w) => blendLevel(w) > 0).slice(0, 12);
+  const v = openView(p);
+  const all = blendedOnce().filter((x) => x.l > 0 && readableV(v, x.w));
+  const at = (xs: Blended[]): RW[] => xs.map((x) => x.w);
+  let l = at(all.filter((x) => x.l === level));
+  if (l.length < 4) l = at(all.filter((x) => x.l > 0 && x.l <= level));
+  if (l.length < 3) l = at(all);
+  if (!l.length) l = blendedOnce().slice(0, 12).map((x) => x.w);
   return l;
 }
-export function blendable(p: ProgressView): RW[] { return pictured().filter((w) => blendLevel(w) > 0 && readable(p, w)); }
+export function blendable(p: ProgressView): RW[] {
+  const v = openView(p);
+  return blendedOnce().filter((x) => x.l > 0 && readableV(v, x.w)).map((x) => x.w);
+}
 
 /** syllable group index for each grapheme (for a little gap between the pieces of a two-syllable word) */
 export function syllableGroups(w: RW): number[] {

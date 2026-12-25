@@ -107,17 +107,47 @@ export function isRight(ranked: Ranked[], target: string, maxDist = 22, slack = 
   return t.dist <= maxDist && t.dist <= ranked[0].dist * slack;
 }
 
-/** Split strokes into `n` letters left to right (largest gaps between stroke centres). Dots belong to the stem below them. */
+/**
+ * Split strokes into `n` letters left to right by the largest horizontal gaps between stroke groups.
+ * Uses x-interval gaps (suffix minX minus prefix maxX) so multi-stroke letters whose strokes overlap or
+ * touch (m, a, b, d, k, f, t, i, j, ...) stay together instead of splitting on wide internal centres.
+ */
 export function segment(strokes: Pt[][], n: number): Pt[][][] {
-  if (n <= 1 || strokes.length <= 1) return [strokes];
-  const cx = (s: Pt[]): number => (Math.min(...s.map((p) => p[0])) + Math.max(...s.map((p) => p[0]))) / 2;
-  const sorted = strokes.slice().sort((a, b) => cx(a) - cx(b));
-  const gaps = sorted.slice(1).map((s, i) => ({ i, g: cx(s) - cx(sorted[i]) }));
-  const cuts = gaps.slice().sort((a, b) => b.g - a.g).slice(0, n - 1).map((x) => x.i).sort((a, b) => a - b);
+  const valid = strokes.filter((s) => s.length > 0);
+  if (n <= 1 || valid.length <= 1) return [valid.length ? valid : strokes];
+  const info = valid.map((s) => {
+    let minX = s[0][0], maxX = s[0][0];
+    for (let i = 1; i < s.length; i++) {
+      const x = s[i][0];
+      if (x < minX) minX = x;
+      if (x > maxX) maxX = x;
+    }
+    return { minX, maxX, s };
+  });
+  info.sort((a, b) => a.minX - b.minX || a.maxX - b.maxX);
+  const m = info.length;
+  const preMax = new Array<number>(m);
+  let curMax = -Infinity;
+  for (let i = 0; i < m; i++) {
+    if (info[i].maxX > curMax) curMax = info[i].maxX;
+    preMax[i] = curMax;
+  }
+  const sufMin = new Array<number>(m);
+  let curMin = Infinity;
+  for (let i = m - 1; i >= 0; i--) {
+    if (info[i].minX < curMin) curMin = info[i].minX;
+    sufMin[i] = curMin;
+  }
+  const gaps = new Array<{ i: number; g: number }>(m - 1);
+  for (let i = 0; i < m - 1; i++) gaps[i] = { i, g: sufMin[i + 1] - preMax[i] };
+  const cuts = gaps.sort((a, b) => b.g - a.g).slice(0, n - 1).map((x) => x.i).sort((a, b) => a - b);
   const out: Pt[][][] = [];
   let from = 0;
-  for (const c of cuts) { out.push(sorted.slice(from, c + 1)); from = c + 1; }
-  out.push(sorted.slice(from));
+  for (const c of cuts) {
+    out.push(info.slice(from, c + 1).map((x) => x.s));
+    from = c + 1;
+  }
+  out.push(info.slice(from).map((x) => x.s));
   return out;
 }
 

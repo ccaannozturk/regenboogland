@@ -311,13 +311,16 @@ describe('read the word and pick the picture', () => {
       checkSay(it, bad);
       const q = it.q;
       if (open && !readable(p, q.w)) bad.push('word not readable ' + q.w.w);
-      const r = q.options.filter((o) => o.right);
-      if (r.length !== 1) bad.push('not exactly one right');
-      if (!uniq(q.options.map((o) => o.key))) bad.push('dup keys');
       if (q.form === 'read') {
+        const r = q.options.filter((o) => o.right);
+        if (r.length !== 1) bad.push('not exactly one right');
+        if (!uniq(q.options.map((o) => o.key))) bad.push('dup keys');
         if (r[0].pic !== q.w.pic) bad.push('right pic wrong');
         for (const o of q.options) if (!o.right) { const w = pictured().find((x) => x.pic === o.pic) as RW; if (altClash(w, q.w) || related(w.w, q.w.w)) bad.push('close picture ' + w.w + ' ' + q.w.w); }
       } else {
+        const r = q.options.filter((o) => o.right);
+        if (r.length !== 1) bad.push('not exactly one right');
+        if (!uniq(q.options.map((o) => o.key))) bad.push('dup keys');
         if (r[0].text !== q.w.w) bad.push('right text wrong');
         for (const o of q.options) if (!o.right) { const w = textWords().find((x) => x.w === o.text) as RW; if (altClash(w, q.w) || related(w.w, q.w.w) || (q.w.alt || []).indexOf(w.w) >= 0) bad.push('close word ' + w.w + ' ' + q.w.w); }
       }

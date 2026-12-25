@@ -6,6 +6,7 @@ import { getProgress } from '@/core/progress';
 import { store, useStore } from '@/core/store';
 import { nav } from '@/nav';
 import { useUpdate } from '@/native/update';
+import { hasWaitingUpdate, maybeDailyUpdateCheck, useFullUpdate } from '@/parent/updateState';
 import { Celebration, Sparky } from '@/ui';
 import { u } from '@/ui/units';
 import { IslandArt } from './IslandArt';
@@ -68,14 +69,17 @@ function SeasonLayer(p: { seasons: string[] }) {
 export function MapScreen() {
   const d = useStore();
   const upd = useUpdate();
+  const fullUpd = useFullUpdate();
   const p = getProgress();
   const [pop, setPop] = useState(-1);
   const [party, setParty] = useState(false);
   const games = allGames();
   const seasons = seasonsFor(new Date(), d.profile.birthday);
   const tripDone = d.trip.day === today() && d.trip.done;
+  const showDot = hasWaitingUpdate(fullUpd.state, upd.state);
 
   useEffect(() => {
+    maybeDailyUpdateCheck();
     if (!greeted) { greeted = true; void audio.playAll(['v/map.hello']); }
     const seen = Number(d.flags.rainbowSeen || 0);
     if (d.rewards.rainbow > seen) {
@@ -148,7 +152,7 @@ export function MapScreen() {
         </div>
         <button type="button" class="rb-gear" data-testid="gear" aria-label="Ouders" onClick={() => nav.go({ name: 'parent' })}>
           <Icon.gear />
-          {upd.state === 'available' || upd.state === 'ready' ? <span class="rb-gear-dot" data-testid="update-dot" /> : null}
+          {showDot ? <span class="rb-gear-dot" data-testid="update-dot" /> : null}
         </button>
         <SeasonLayer seasons={seasons} />
       </div>

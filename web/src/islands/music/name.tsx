@@ -78,7 +78,7 @@ function NameGame(props: GameProps) {
       const first = ctx.index === 0 ? ['v/music.name.intro'] : [];
       const ask = say3('music.name.ask.' + q.form, ctx.rng);
       const say = q.form === 'hear' ? first.concat([ask, noteVoice(q.target, q.style, q.pref)]) : first.concat([ask]);
-      return { item: 'note:' + q.target, skill: 'name', q, say };
+      return { item: 'note:' + q.target, skill: 'name', q, rightKey: 'n' + q.target, say };
     },
   });
   const q = round.q;

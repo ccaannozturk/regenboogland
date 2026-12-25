@@ -4,7 +4,7 @@ import { makeOptions, pickDistractors, strategyForLevel } from '@/core/variety';
 import type { GameDef, GameProps, ProgressView } from '@/core/types';
 import { ChoiceGrid, GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { altClash, chooseWord, extras, line, pickText, pictured, readable, readablePics, related } from './data';
+import { altClash, chooseWord, extras, line, openView, pickText, pictured, readablePics, readableV, related } from './data';
 import type { RW } from './data';
 import { Speaker, WordChoices } from './common';
 import type { WordOpt } from './common';
@@ -16,7 +16,8 @@ export type WQ =
   | { form: 'pic'; w: RW; options: WordOpt[] };
 
 function pool(p: ProgressView, level: number): RW[] {
-  let all = readablePics(p);
+  const v = openView(p);
+  let all = pictured().filter((w) => readableV(v, w));
   if (!all.length) all = pictured().filter((w) => !w.irr);
   const max = level <= 1 ? 3 : level === 2 ? 4 : 7;
   const l = all.filter((w) => w.g.length <= max);
@@ -36,7 +37,8 @@ export function makeWordpic(p: ProgressView, ctx: MakeCtx): RoundItem<WQ> {
     return { item, skill: 'read', q: { form: 'read', w, options: opts.map((o) => ({ key: o.key, right: o.right, pic: o.value.pic, say: 'w/' + o.value.w })) }, say: [line(ctx, 'reading.wordpic.ask')] };
   }
   // text options: look-alike words that are readable, from pictured and unpictured words
-  const textPool: RW[] = pictured().concat(extras()).filter((c) => readable(p, c) || !cands.length);
+  const v = openView(p);
+  const textPool: RW[] = pictured().concat(extras()).filter((c) => readableV(v, c) || !cands.length);
   const wrong = pickText(w, textPool, n - 1, ctx.level >= 4 ? 'look' : ctx.rng.pick(['look', 'random'] as const), ctx.rng);
   const opts = makeOptions(w, wrong, ctx.rng, (x) => x.w);
   return { item, skill: 'read', q: { form: 'pic', w, options: opts.map((o) => ({ key: o.key, right: o.right, text: o.value.w })) }, say: [line(ctx, 'reading.wordpic.pic')] };

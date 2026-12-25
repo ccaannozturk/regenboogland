@@ -25,8 +25,15 @@ export function makeMissing(p: ProgressView, ctx: MakeCtx): RoundItem<MQ> {
   let all = readablePics(p);
   if (!all.length) all = pictured().filter((w) => !w.irr);
   const max = ctx.level <= 1 ? 4 : ctx.level === 2 ? 5 : 7;
-  let cands = all.filter((w) => w.g.length >= 3 && w.g.length <= max && !w.g.some((g) => ['c', 'q', 'x', 'y'].indexOf(g) >= 0));
-  if (cands.length < 4) cands = all.filter((w) => w.g.length >= 2);
+  // only words whose letters are all open (the game is closed to a beginner with nothing open)
+  const openG = p.graphemes();
+  const openOk = (w: RW): boolean => p.openAll || w.g.every((x) => openG.indexOf(x) >= 0);
+  const fits = (w: RW): boolean => w.g.length >= 3 && w.g.length <= max && !w.g.some((g) => ['c', 'q', 'x', 'y'].indexOf(g) >= 0);
+  let cands = all.filter((w) => openOk(w) && fits(w));
+  if (cands.length < 4) {
+    const wide = all.filter((w) => openOk(w) && w.g.length >= 2);
+    cands = wide.length ? wide : all.filter((w) => w.g.length >= 2);
+  }
   const w = chooseWord(ctx, p, cands, 'missing.word', 'spell');
   // which slot
   const last = w.g.length - 1;
@@ -38,9 +45,21 @@ export function makeMissing(p: ProgressView, ctx: MakeCtx): RoundItem<MQ> {
   const g = w.g[slot];
   const n = ctx.level <= 1 ? 3 : ctx.level === 2 ? 3 : 4;
   const strat = ctx.level <= 1 ? 'random' : strategyForLevel(ctx.level + 1, ctx.rng);
-  const pool = allGraphemes(p).filter((x) => sKey(x) !== sKey(g) && (ctx.level < 2 || (VOW.indexOf(x) >= 0) === (VOW.indexOf(g) >= 0) || strat === 'random'));
-  let wrong = pickGraphemeDistractors(g, pool, n - 1, strat, ctx.rng, true).filter((x) => sKey(x) !== sKey(g));
-  if (wrong.length < n - 1) wrong = pickGraphemeDistractors(g, allGraphemes(p), n - 1, 'random', ctx.rng, true).filter((x) => sKey(x) !== sKey(g));
+  const allG = allGraphemes(p);
+  const gk = sKey(g);
+  const pool = allG.filter((x) => sKey(x) !== gk && (ctx.level < 2 || (VOW.indexOf(x) >= 0) === (VOW.indexOf(g) >= 0) || strat === 'random'));
+  const seen = new Set<string>([gk]);
+  const wrong: string[] = [];
+  const take = (list: string[]): void => {
+    for (const x of list) {
+      if (wrong.length >= n - 1) return;
+      const k = sKey(x);
+      if (!seen.has(k)) { seen.add(k); wrong.push(x); }
+    }
+  };
+  take(pickGraphemeDistractors(g, pool, n - 1, strat, ctx.rng, true));
+  if (wrong.length < n - 1) take(pickGraphemeDistractors(g, allG, n - 1, 'random', ctx.rng, true));
+  if (wrong.length < n - 1) take(ctx.rng.shuffle(allG));
   const opts = makeOptions(g, wrong, ctx.rng, (x) => x);
   return {
     item: 'word:' + w.w, skill: 'spell',

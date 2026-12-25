@@ -1,0 +1,49 @@
+{
+  "id": "yankee-doodle",
+  "title": "Yankee Doodle",
+  "bpm": 116,
+  "beats": 4,
+  "level": 2,
+  "key": "G",
+  "source": "traditional (18e eeuw)",
+  "pic": "hoed",
+  "lines": [7, 6, 7, 7],
+  "verses": [
+    "Yankee Doodle went to town,",
+    "riding on a pony.",
+    "Stuck a feather in his cap",
+    "and called it macaroni!"
+  ],
+  "notes": [
+    { "m": 67, "d": 1, "l": "Yan-" },
+    { "m": 67, "d": 1, "l": "kee" },
+    { "m": 69, "d": 1, "l": "Doo-" },
+    { "m": 71, "d": 1, "l": "dle" },
+    { "m": 67, "d": 1, "l": "went" },
+    { "m": 71, "d": 1, "l": "to" },
+    { "m": 69, "d": 2, "l": "town," },
+
+    { "m": 67, "d": 1, "l": "ri-" },
+    { "m": 67, "d": 1, "l": "ding" },
+    { "m": 69, "d": 1, "l": "on" },
+    { "m": 71, "d": 1, "l": "a" },
+    { "m": 67, "d": 2, "l": "po-" },
+    { "m": 66, "d": 2, "l": "ny." },
+
+    { "m": 67, "d": 1, "l": "Stuck" },
+    { "m": 67, "d": 1, "l": "a" },
+    { "m": 69, "d": 1, "l": "fea-" },
+    { "m": 71, "d": 1, "l": "ther" },
+    { "m": 72, "d": 1, "l": "in" },
+    { "m": 71, "d": 1, "l": "his" },
+    { "m": 69, "d": 1, "l": "cap" },
+    { "m": 67, "d": 1, "l": "and" },
+
+    { "m": 66, "d": 1, "l": "called" },
+    { "m": 62, "d": 1, "l": "it" },
+    { "m": 64, "d": 1, "l": "mac-" },
+    { "m": 66, "d": 1, "l": "a-" },
+    { "m": 67, "d": 2, "l": "ro-" },
+    { "m": 67, "d": 2, "l": "ni!" }
+  ]
+}

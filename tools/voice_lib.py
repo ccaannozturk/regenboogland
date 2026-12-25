@@ -17,7 +17,7 @@ os.environ.setdefault("HF_HOME", str(CACHE / "hf"))
 MODELS = CACHE / "models"
 
 # ---------------------------------------------------------------- voice choice (see docs/VOICE.md)
-VOICE = {"model": "nl_NL-mls-medium", "dir": "nl_NL-mls", "speaker": 10}
+VOICE = {"model": "nl_NL-pim-medium", "dir": "nl_NL-pim", "speaker": None}  # best of 11 measured: 87% of single words, 98% of sentence words understood
 ENGINE_VERSION = 1          # bump when the rendering recipe changes (invalidates every clip)
 LENGTH = 1.12               # global slowness: > 1 is slower than the voice default
 CARRIER = "Zeg maar,"       # words said alone are cut out of this carrier (natural falling end)

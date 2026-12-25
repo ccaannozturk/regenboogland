@@ -1,0 +1,46 @@
+{
+  "id": "hot-cross-buns",
+  "title": "Hot Cross Buns",
+  "bpm": 92,
+  "beats": 4,
+  "level": 1,
+  "key": "C",
+  "source": "traditional (18e eeuw)",
+  "pic": "taart",
+  "lines": [3, 3, 8, 3],
+  "verses": [
+    "Hot cross buns,",
+    "hot cross buns,",
+    "one a penny, two a penny,",
+    "hot cross buns!"
+  ],
+  "notes": [
+    { "m": 64, "d": 1, "l": "Hot" },
+    { "m": 62, "d": 1, "l": "cross" },
+    { "m": 60, "d": 2, "l": "buns," },
+
+    { "m": 64, "d": 1, "l": "hot" },
+    { "m": 62, "d": 1, "l": "cross" },
+    { "m": 60, "d": 2, "l": "buns," },
+
+    { "m": 60, "d": 0.5, "l": "one" },
+    { "m": 60, "d": 0.5, "l": "a" },
+    { "m": 60, "d": 0.5, "l": "pen-" },
+    { "m": 60, "d": 0.5, "l": "ny," },
+    { "m": 62, "d": 0.5, "l": "two" },
+    { "m": 62, "d": 0.5, "l": "a" },
+    { "m": 62, "d": 0.5, "l": "pen-" },
+    { "m": 62, "d": 0.5, "l": "ny," },
+
+    { "m": 64, "d": 1, "l": "hot" },
+    { "m": 62, "d": 1, "l": "cross" },
+    { "m": 60, "d": 2, "l": "buns!" }
+  ],
+  "lh": [
+    { "m": 48, "d": 4 },
+    { "m": 48, "d": 4 },
+    { "m": 48, "d": 2 },
+    { "m": 55, "d": 2 },
+    { "m": 48, "d": 4 }
+  ]
+}

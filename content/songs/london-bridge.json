@@ -1,0 +1,46 @@
+{
+  "id": "london-bridge",
+  "title": "London Bridge",
+  "bpm": 108,
+  "beats": 4,
+  "level": 2,
+  "key": "G",
+  "source": "traditional (18e eeuw)",
+  "pic": "huis",
+  "lines": [7, 6, 7, 4],
+  "verses": [
+    "London Bridge is falling down,",
+    "falling down, falling down.",
+    "London Bridge is falling down,",
+    "my fair lady."
+  ],
+  "notes": [
+    { "m": 74, "d": 1.5, "l": "Lon-" },
+    { "m": 76, "d": 0.5, "l": "don" },
+    { "m": 74, "d": 1, "l": "Bridge" },
+    { "m": 72, "d": 1, "l": "is" },
+    { "m": 71, "d": 1, "l": "fall-" },
+    { "m": 72, "d": 1, "l": "ing" },
+    { "m": 74, "d": 2, "l": "down," },
+
+    { "m": 69, "d": 1, "l": "fall-" },
+    { "m": 71, "d": 1, "l": "ing" },
+    { "m": 72, "d": 2, "l": "down," },
+    { "m": 71, "d": 1, "l": "fall-" },
+    { "m": 72, "d": 1, "l": "ing" },
+    { "m": 74, "d": 2, "l": "down." },
+
+    { "m": 74, "d": 1.5, "l": "Lon-" },
+    { "m": 76, "d": 0.5, "l": "don" },
+    { "m": 74, "d": 1, "l": "Bridge" },
+    { "m": 72, "d": 1, "l": "is" },
+    { "m": 71, "d": 1, "l": "fall-" },
+    { "m": 72, "d": 1, "l": "ing" },
+    { "m": 74, "d": 2, "l": "down," },
+
+    { "m": 69, "d": 2, "l": "my" },
+    { "m": 74, "d": 2, "l": "fair" },
+    { "m": 71, "d": 1, "l": "la-" },
+    { "m": 67, "d": 3, "l": "dy." }
+  ]
+}

@@ -20,6 +20,7 @@ export function WelcomeScreen() {
   const start = async (): Promise<void> => {
     const n = name.trim().slice(0, 14) || 'Mila';
     store.update((x) => { x.profile.name = n; x.profile.welcomed = true; });
+    await store.flush();
     setParty(true);
     setStep(1);
     audio.fx('fanfare');

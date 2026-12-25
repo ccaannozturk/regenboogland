@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { env, wait } from '@/core/env';
 import { getProgress } from '@/core/progress';
@@ -60,6 +60,7 @@ function Hear(props: GameProps) {
     },
   });
   const q = round.q;
+  useEffect(() => () => { window.clearTimeout(timer.current); }, [round.index]);
   const mode: 'free' | 'trace' = traceIdx === round.index ? 'trace' : 'free';
   const fs = freeSpec(q.letters);
   const expected = q.letters.reduce((n, k) => n + (strokeFile().glyphs[k]?.strokes.length || 1), 0);

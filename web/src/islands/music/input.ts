@@ -17,8 +17,8 @@ export type Link = 'none' | 'asking' | 'midi' | 'mic' | 'denied' | 'unsupported'
 
 type Listener = (e: NoteEvent) => void;
 
-interface MidiInputLike { id: string; name?: string | null; onmidimessage: ((e: { data: Uint8Array }) => void) | null }
-interface MidiAccessLike { inputs: { forEach(fn: (i: MidiInputLike) => void): void; size: number }; onstatechange: (() => void) | null }
+interface MidiInputLike { id: string; name?: string | null; onmidimessage: ((e: { data: Uint8Array | null }) => void) | null }
+interface MidiAccessLike { inputs: { forEach(fn: (i: MidiInputLike) => void): void; size: number }; onstatechange: ((e: unknown) => void) | null }
 
 class PianoInput {
   private ls = new Set<Listener>();
@@ -68,7 +68,7 @@ class PianoInput {
   async connect(): Promise<Link> {
     if (this.link === 'midi' || this.link === 'mic') return this.link;
     this.setLink('asking');
-    const nav = navigator as Navigator & { requestMIDIAccess?: () => Promise<MidiAccessLike> };
+    const nav = navigator as unknown as { requestMIDIAccess?: () => Promise<MidiAccessLike> };
     if (nav.requestMIDIAccess) {
       try {
         const acc = await nav.requestMIDIAccess();
@@ -77,7 +77,7 @@ class PianoInput {
           const names: string[] = [];
           acc.inputs.forEach((inp) => {
             names.push(inp.name || inp.id);
-            inp.onmidimessage = (ev) => this.onMidi(ev.data);
+            inp.onmidimessage = (ev) => { if (ev.data) this.onMidi(ev.data); };
           });
           this.deviceNames = names;
         };

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
-import { env } from '@/core/env';
+import { env, wait } from '@/core/env';
 import { pushBack } from '@/native/bridge';
 import type { Book } from '@/core/types';
 import { Pic } from '@/ui';
@@ -146,8 +146,9 @@ export function BookView(p: Props) {
     if (!settled) return undefined;
     setReadDone(false); setBounce('');
     if (cur >= 1 && cur <= n && p.mode === 'listen') {
-      const id = setTimeout(() => { if (alive.current) void readPage(cur); }, env.fast ? 5 : 550);
-      return () => clearTimeout(id);
+      let cancelled = false;
+      void wait(env.fast ? 5 : 550).then(() => { if (!cancelled && alive.current) void readPage(cur); });
+      return () => { cancelled = true; };
     }
     if (cur === last && !fin.current) { fin.current = true; p.onFinished(); }
     return undefined;
@@ -161,7 +162,7 @@ export function BookView(p: Props) {
     if (env.fast) { setCur(to); return; }
     audio.fx('page');
     setFlip({ from: cur, to, dir: dir > 0 ? 'f' : 'b' });
-    setTimeout(() => { if (alive.current) { setCur(to); setFlip(null); } }, 680);
+    void wait(680).then(() => { if (alive.current) { setCur(to); setFlip(null); } });
   };
   const again = (): void => { stopReading(); setFlip(null); setCur(1); };
   const toWord = (i: number): void => {
@@ -175,7 +176,7 @@ export function BookView(p: Props) {
     stopReading();
     setBounce(pic);
     void audio.play('w/' + wordOfPic(pic));
-    setTimeout(() => { if (alive.current) setBounce((b) => (b === pic ? '' : b)); }, 1600);
+    void wait(1600).then(() => { if (alive.current) setBounce((b) => (b === pic ? '' : b)); });
   };
   const klaar = (): void => { if (!playing) void readPage(cur); };
 

@@ -110,7 +110,7 @@ function BuildBoard(props: { q: BuildQ; round: RoundApi<BuildQ>; level: number; 
           const k = placed[i];
           return (
             <div key={i} class={'wr-slot' + (k ? ' is-full' : '')} ref={(el) => { slotEls.current[i] = el; }}>
-              {k ? <span class="wr-slot-g">{g}</span> : null}
+              {k ? <span class={'wr-slot-g' + (g.length >= 3 ? ' is-g3' : g.length === 2 ? ' is-g2' : '')}>{g}</span> : null}
             </div>
           );
         })}
@@ -120,7 +120,7 @@ function BuildBoard(props: { q: BuildQ; round: RoundApi<BuildQ>; level: number; 
           const isPlaced = placed.indexOf(t.key) >= 0;
           const ne2 = placed.indexOf(null);
           const isRight = ne2 >= 0 && t.g === q.slots[ne2];
-          const cls = 'wr-tile' + (isPlaced ? ' is-placed' : '') + (round.glowing(t.key) && !isPlaced ? ' is-glow' : '') + (bounce.indexOf(t.key + ':') === 0 ? ' is-bounce' : '');
+          const cls = 'wr-tile' + (t.g.length >= 3 ? ' is-g3' : t.g.length === 2 ? ' is-g2' : '') + (isPlaced ? ' is-placed' : '') + (round.glowing(t.key) && !isPlaced ? ' is-glow' : '') + (bounce.indexOf(t.key + ':') === 0 ? ' is-bounce' : '');
           return (
             <button type="button" key={t.key + (bounce.indexOf(t.key + ':') === 0 ? bounce : '')} class={cls} disabled={isPlaced} data-answer={isPlaced ? undefined : isRight ? 'right' : 'wrong'}
               ref={(el) => { tileEls.current[t.key] = el; }} onPointerDown={onDown(t.key)} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}>

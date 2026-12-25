@@ -88,7 +88,6 @@ export class NoteTracker {
   private candN = 0;
   private cur = -1;
   private lastOnset = -10;
-  private lastOnsetNote = -1;
   private strikeAt = -10;
   /** optional trace for tests */
   debug?: string[];
@@ -210,7 +209,7 @@ export class NoteTracker {
     const flip = this.cur >= 0 && Math.abs(m - this.cur) === 12 && since < 0.6 && !(this.strikeAt > this.lastOnset);
     if (flip) return null;
     if (m !== this.cur && this.candN >= 3 && !(since < 0.09)) {
-      this.cur = m; this.lastOnset = this.clock; this.lastOnsetNote = m;
+      this.cur = m; this.lastOnset = this.clock;
       return { midi: m, time: this.clock, rms };
     }
     if (m === this.cur && struck && since > this.opts.debounce && this.candN >= 2) {

@@ -31,6 +31,7 @@ export function MemBoard(p: MemBoardProps) {
   const [done, setDone] = useState<string[]>([]);
   const st = useRef({ open: [] as string[], done: [] as string[], busy: false, fails: 0, alive: true });
   const root = useRef<HTMLDivElement>(null);
+  const lastTap = useRef(0);
   const { cols, rows } = gridFor(p.cards.length);
   const size = Math.min(2.5, (7.7 - rows * 0.32) / rows, (12.2 - cols * 0.32) / cols);
   const pairs = p.cards.length / 2;
@@ -71,14 +72,15 @@ export function MemBoard(p: MemBoardProps) {
   useAuto(async () => {
     const host = root.current;
     if (!host) return;
-    const waitFree = async (): Promise<void> => { for (let i = 0; i < 400 && st.current.busy; i++) await new Promise((res) => setTimeout(res, 5)); };
+    const waitFree = async (): Promise<void> => { for (let i = 0; i < 400 && st.current.busy && root.current; i++) await wait(5); };
     for (const pair of Array.from(new Set(p.cards.map((c) => c.pair)))) {
+      if (!root.current) return;
       if (st.current.done.indexOf(pair) >= 0) continue;
       await waitFree();
       for (const c of p.cards.filter((x) => x.pair === pair)) {
         const el = host.querySelector('[data-card="' + c.id + '"]');
         if (el) tapEl(el);
-        await new Promise((res) => setTimeout(res, 12));
+        await wait(12);
       }
       await waitFree();
     }
@@ -93,7 +95,9 @@ export function MemBoard(p: MemBoardProps) {
           const found = done.indexOf(c.pair) >= 0;
           return (
             <button type="button" key={c.id} data-card={c.id} data-pair={c.pair} aria-label={c.label || 'kaart'}
-              class={P + '-mb-card' + (isOpen ? ' is-open' : '') + (found ? ' is-found' : '') + (hintPair && hintPair === c.pair ? ' is-glow' : '') + ' ' + (c.cls || '')} style={{ width: w, height: w }} onClick={() => tap(c)}>
+              class={P + '-mb-card' + (isOpen ? ' is-open' : '') + (found ? ' is-found' : '') + (hintPair && hintPair === c.pair ? ' is-glow' : '') + ' ' + (c.cls || '')} style={{ width: w, height: w }}
+              onPointerDown={(e: PointerEvent) => { if (e.button !== undefined && e.button > 0) return; e.preventDefault(); lastTap.current = Date.now(); tap(c); }}
+              onClick={() => { if (Date.now() - lastTap.current > 700) tap(c); }}>
               <span class={P + '-mb-flip'}>
                 <span class={P + '-mb-back'}><span class={P + '-mb-star'} /></span>
                 <span class={P + '-mb-front'}>{c.face}</span>

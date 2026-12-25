@@ -111,7 +111,8 @@ function Listen(props: GameProps) {
     make: (ctx) => {
       const q = makeListenQ(ctx.level, ctx.rng, ctx.fresh);
       const first = ctx.index === 0 ? ['v/music.listen.intro'] : [];
-      return { item: 'music:' + q.concept, skill: 'hear', q, say: first.concat([say3(ASK[q.concept], ctx.rng)]) };
+      const rightOpt = q.options.find((o) => o.right);
+      return { item: 'music:' + q.concept, skill: 'hear', q, rightKey: rightOpt ? rightOpt.key : undefined, say: first.concat([say3(ASK[q.concept], ctx.rng)]) };
     },
   });
   const q = round.q;

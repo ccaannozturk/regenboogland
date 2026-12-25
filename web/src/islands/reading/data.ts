@@ -3,7 +3,7 @@ import { speak } from '@/native/bridge';
 import { audio } from '@/audio';
 import type { MakeCtx } from '@/ui';
 import type { ProgressView, Word } from '@/core/types';
-import { lookScore, soundKey, soundScore, wordSoundKey } from '@/core/variety';
+import { soundKey, soundScore, wordSoundKey } from '@/core/variety';
 import type { Rng } from '@/core/rng';
 import extraWords from '@content/words-extra.json';
 import bookWords from '@content/words-books.json';
@@ -29,12 +29,19 @@ export function extras(): RW[] {
 }
 export function textWords(): RW[] { return pictured().concat(extras()); }
 
-/** Words that may appear in reading tasks: regular spelling and every grapheme open. Sight words are always allowed. */
-export function readable(p: ProgressView, w: RW): boolean {
-  if (w.sight || (content.curriculum().sight.indexOf(w.w) >= 0)) return true;
-  return !w.irr && p.canUseWord(w);
+/** Snapshot of the open graphemes and sight words, so a pool of words can be filtered without asking progress per word. */
+export interface OpenView { open: Set<string>; sight: Set<string> }
+export function openView(p: ProgressView): OpenView {
+  return { open: new Set(p.graphemes()), sight: new Set(content.curriculum().sight || []) };
 }
-export function readablePics(p: ProgressView): RW[] { return pictured().filter((w) => readable(p, w)); }
+/** Words that may appear in reading tasks: the curriculum sight words and regular words whose graphemes are all open. */
+export function readableV(v: OpenView, w: RW): boolean {
+  if (v.sight.has(w.w)) return true;
+  return !w.irr && w.g.every((g) => v.open.has(g));
+}
+export function readable(p: ProgressView, w: RW): boolean { return readableV(openView(p), w); }
+export function readablePicsV(v: OpenView): RW[] { return pictured().filter((w) => readableV(v, w)); }
+export function readablePics(p: ProgressView): RW[] { return readablePicsV(openView(p)); }
 
 /* ------------------------------------------------------------------ audio for single words */
 let audioSet: Set<string> | null = null;
@@ -134,9 +141,70 @@ export function rhymeClasses(): Map<string, RW[]> {
   classCache = out;
   return out;
 }
-export function resetCaches(): void { classCache = null; extraCache = null; audioSet = null; }
+const resetters: (() => void)[] = [];
+/** Games register their own module caches here so resetCaches() in the tests clears them too. */
+export function onResetCache(fn: () => void): void { resetters.push(fn); }
+const soundCache = new Map<string, string>();
+let lookSet: Set<number> | null = null;
+const editA = new Int32Array(64);
+const editB = new Int32Array(64);
 
-/* ------------------------------------------------------------------ choosing items */
+export function resetCaches(): void {
+  classCache = null; extraCache = null; audioSet = null; soundCache.clear(); foldCache.clear(); lookSet = null;
+  for (const fn of resetters) fn();
+}
+
+/* ------------------------------------------------------------------ cached sound / look helpers */
+/** Cached wordSoundKey: same key as the core helper, without rebuilding the map for every comparison. */
+export function wSound(w: Word): string {
+  let k = soundCache.get(w.w);
+  if (k === undefined) { k = wordSoundKey(w); soundCache.set(w.w, k); }
+  return k;
+}
+const foldCache = new Map<string, string>();
+/** Word sound key with the same folds as sKey, so two words that sound the same to a child never sit side by side. */
+export function foldKey(w: RW): string {
+  let k = foldCache.get(w.w);
+  if (k === undefined) { k = w.g.map(sKey).join('.'); foldCache.set(w.w, k); }
+  return k;
+}
+function lookPairs(): Set<number> {
+  if (!lookSet) {
+    lookSet = new Set<number>();
+    for (const p of (content.curriculum().lookAlike || [])) {
+      const a = p[0].charCodeAt(0), b = p[1].charCodeAt(0);
+      lookSet.add(a * 128 + b); lookSet.add(b * 128 + a);
+    }
+  }
+  return lookSet;
+}
+function editDist(a: string, b: string): number {
+  const m = Math.min(a.length, 63), n = Math.min(b.length, 63);
+  let prev = editA, cur = editB;
+  for (let j = 0; j <= n; j++) prev[j] = j;
+  for (let i = 1; i <= m; i++) {
+    cur[0] = i;
+    const ca = a.charCodeAt(i - 1);
+    for (let j = 1; j <= n; j++) {
+      const c1 = prev[j] + 1, c2 = cur[j - 1] + 1, c3 = prev[j - 1] + (ca === b.charCodeAt(j - 1) ? 0 : 1);
+      cur[j] = c1 < c2 ? (c1 < c3 ? c1 : c3) : (c2 < c3 ? c2 : c3);
+    }
+    const t = prev; prev = cur; cur = t;
+  }
+  return prev[n];
+}
+/** Same score as core lookScore, on plain strings and without allocating character arrays. */
+function fastLook(t: string, c: string): number {
+  const set = lookPairs();
+  let s = Math.max(0, 4 - editDist(t, c));
+  const n = Math.min(t.length, c.length);
+  for (let i = 0; i < n; i++) {
+    const x = t.charCodeAt(i), y = c.charCodeAt(i);
+    if (x !== y && set.has(x * 128 + y)) s += 2;
+  }
+  if (t.length === c.length) s += 1;
+  return s;
+}
 /**
  * Pick the target word of a question: the one the trip asks for, else due ones, else never-seen ones, else anything;
  * never the same word twice in one form in a session.
@@ -163,17 +231,21 @@ export function groupOpen(p: ProgressView, g: number): boolean { return p.openAl
  * no synonym, none that clash with each other. `look` = looks like the target, `sound` = sounds like it, `random`.
  */
 export function pickText(target: RW, pool: readonly RW[], n: number, strat: 'look' | 'sound' | 'random', rng: Rng, filter?: (w: RW) => boolean): RW[] {
-  const base = pool.filter((c) => c.w !== target.w && !related(c.w, target.w) && wordSoundKey(c) !== wordSoundKey(target) && !altClash(target, c) && (!filter || filter(c)));
+  const tk = wSound(target), tf = foldKey(target);
+  const base = pool.filter((c) => c.w !== target.w && !related(c.w, target.w) && wSound(c) !== tk && foldKey(c) !== tf && !altClash(target, c) && (!filter || filter(c)));
   let list = rng.shuffle(base);
   if (strat !== 'random') {
-    const sc = (c: RW): number => (strat === 'look' ? lookScore(target, c) : soundScore(target, c));
-    const ranked = list.map((c) => ({ c, s: sc(c) })).sort((a, b) => b.s - a.s).slice(0, Math.max(n * 4, 8));
-    list = rng.shuffle(ranked.map((x) => x.c)).concat(list);
+    const useLook = strat === 'look';
+    const tw = target.w;
+    const scored = list.map((c) => ({ c, s: useLook ? fastLook(tw, c.w) : soundScore(target, c) }));
+    scored.sort((a, b) => b.s - a.s);
+    const top = scored.slice(0, Math.max(n * 4, 8)).map((x) => x.c);
+    list = rng.shuffle(top).concat(list);
   }
   const out: RW[] = [];
   for (const c of list) {
     if (out.length >= n) break;
-    if (out.every((x) => x.w !== c.w && wordSoundKey(x) !== wordSoundKey(c) && !related(x.w, c.w))) out.push(c);
+    if (out.every((x) => x.w !== c.w && wSound(x) !== wSound(c) && foldKey(x) !== foldKey(c) && !related(x.w, c.w))) out.push(c);
   }
   return out;
 }

@@ -7,7 +7,7 @@ import { content } from '@/core/content';
 import type { GameDef, GameProps, ProgressView, Sentence } from '@/core/types';
 import { GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { groupOpen, line, sayWord } from './data';
+import { groupOpen, line, norm, onResetCache, sayWord } from './data';
 import { Speaker, tapEl, useAuto, useLater } from './common';
 import { playHighlighted, tokensOf } from './speech';
 import './reading.css';
@@ -17,8 +17,23 @@ export type SQ =
   | { form: 'pick'; s: Sentence; options: ChoiceOption[] }
   | { form: 'order'; s: Sentence; tiles: { key: string; t: string }[] };
 
+let sentCache: { key: string; list: Sentence[] } | null = null;
+onResetCache(() => { sentCache = null; });
 export function openSentences(p: ProgressView): Sentence[] {
-  return content.sentences().filter((s) => groupOpen(p, s.group) && s.t && s.pic && (s.wrongPics || []).length >= 1);
+  const key = (p.openAll ? 'all' : 'g' + p.openGroup);
+  if (sentCache && sentCache.key === key) return sentCache.list;
+  const list = content.sentences().filter((s) => groupOpen(p, s.group) && s.t && s.pic && (s.wrongPics || []).length >= 1);
+  sentCache = { key, list };
+  return list;
+}
+/** Every picture that appears in a sentence (as the right one or as a wrong one), for extra wrong options. */
+function allPics(): string[] {
+  const out: string[] = [];
+  for (const s of content.sentences()) {
+    if (s.pic && out.indexOf(s.pic) < 0) out.push(s.pic);
+    for (const w of s.wrongPics || []) if (out.indexOf(w) < 0) out.push(w);
+  }
+  return out;
 }
 
 export function makeSentence(p: ProgressView, ctx: MakeCtx): RoundItem<SQ> {
@@ -53,7 +68,15 @@ export function makeSentence(p: ProgressView, ctx: MakeCtx): RoundItem<SQ> {
   }
   const n = ctx.level <= 1 ? 2 : ctx.level === 2 ? 3 : 4;
   const pic = s.pic || '';
-  const wrongs = ctx.rng.shuffle(s.wrongPics || []).filter((x) => x !== pic).slice(0, n - 1);
+  // a picture whose name is (part of) a word in the sentence is not a wrong option
+  const named = norm(s.t);
+  const usable = (x: string): boolean => x !== pic && named.indexOf(x) < 0;
+  let wrongs = ctx.rng.shuffle(s.wrongPics || []).filter(usable);
+  if (wrongs.length < n - 1) {
+    const extra = ctx.rng.shuffle(allPics()).filter((x) => usable(x) && wrongs.indexOf(x) < 0);
+    wrongs = wrongs.concat(extra.slice(0, n - 1 - wrongs.length));
+  }
+  wrongs = wrongs.slice(0, n - 1);
   const opts = makeOptions(pic, wrongs, ctx.rng, (x) => x);
   return { item, skill: 'read', q: { form: 'pick', s, options: opts.map((o) => ({ key: o.key, right: o.right, pic: o.value })) }, say: [line(ctx, 'reading.sentence.ask')] };
 }
@@ -65,7 +88,7 @@ function SentenceText(p: { text: string; lit: number; onWord?: (w: string) => vo
     <p class={'rd-sent rb-read ' + (p.class || '')} data-testid="sentence">
       {toks.map((k, i) => (
         <span key={i}>
-          <button type="button" class={'rd-sw' + (p.lit === i ? ' is-lit' : '')} onClick={() => p.onWord && p.onWord(k.t)}>{k.t}</button>{' '}
+          <button type="button" class={'rd-sw' + (p.lit === i ? ' is-lit' : '')} data-small-ok onClick={() => p.onWord && p.onWord(k.t)}>{k.t}</button>{' '}
         </span>
       ))}
     </p>
@@ -115,6 +138,7 @@ function Order(p: { round: RoundApi<SQ>; q: Extract<SQ, { form: 'order' }> }) {
       <div class="rd-order-tiles">
         {q.tiles.map((t) => (
           <button key={t.key} type="button" class={'rd-tile rb-read' + (glowKey === t.key ? ' is-glow' : '') + (round.wrongKeys.indexOf(t.key) >= 0 && t.t !== (need && need.t) ? ' is-dim' : '')}
+            data-answer={need && t.t === need.t ? 'right' : 'wrong'}
             disabled={placed.indexOf(t.key) >= 0} onClick={() => tap(t)}>{t.t}</button>
         ))}
       </div>

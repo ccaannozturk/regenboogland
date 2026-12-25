@@ -73,7 +73,6 @@ ja-ren|x|sight||sight
 mama|de|mensen||irr
 papa|de|mensen||irr
 # numbers
-nul|x|getallen||
 een|x|getallen||irr;num
 elf|x|getallen||
 twaalf|x|getallen||
