@@ -7,7 +7,6 @@ import { getProgress } from '../src/core/progress';
 import { makeRng } from '../src/core/rng';
 import { store } from '../src/core/store';
 import { pickFresh, resetSession } from '../src/core/variety';
-import type { ProgressView } from '../src/core/types';
 import type { MakeCtx, RoundItem } from '../src/ui/useRound';
 import { freshWorld } from './helpers';
 import { extras, firstGrapheme, lastGrapheme, norm, pictured, readable, rhymeKey, rhymes, sKey, textWords, wordClip, altClash, related, blendLevel, cvPattern } from '../src/islands/reading/data';
@@ -205,7 +204,8 @@ describe('first and last sound', () => {
     const forms = new Set<string>();
     for (const it of run<FQ>(500, level, level + 40, (ctx) => makeFirstLast(p, ctx))) {
       checkSay(it, bad);
-      const q = it.q;
+      // the 'same' form is checked here although FQ does not list it
+      const q = it.q as unknown as { form: string; pos: 'first' | 'last'; g: string; letter?: string; target: RW; options: FQ['options'] };
       forms.add(q.form + ('pos' in q ? (q as { pos: string }).pos : ''));
       const right = q.options.filter((o) => o.right);
       if (right.length !== 1) bad.push(q.form + ': not exactly one right');

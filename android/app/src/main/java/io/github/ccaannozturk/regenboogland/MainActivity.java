@@ -75,7 +75,8 @@ public class MainActivity extends Activity implements EventSink {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        WebView.setWebContentsDebuggingEnabled(BuildConfig.DEBUG);
+        // DevTools: debug builds and the QA build (never published), so CI can drive the real page over CDP.
+        WebView.setWebContentsDebuggingEnabled(BuildConfig.DEBUG || DebugConfig.enabled());
         DebugConfig.apply(this, getIntent());
 
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
@@ -195,6 +196,11 @@ public class MainActivity extends Activity implements EventSink {
 
         @Override
         public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+            // QA/debug builds only: the test driver loads ?game=... pages of the same origin. Other origins stay blocked.
+            if (DebugConfig.enabled()) {
+                Uri u = request.getUrl();
+                if ("https".equals(u.getScheme()) && HOST.equalsIgnoreCase(u.getHost())) return false;
+            }
             return true; // no link, redirect or script may navigate away
         }
 
