@@ -334,6 +334,7 @@ public class MainActivity extends Activity implements EventSink {
 
     @Override
     protected void onPause() {
+        speech.stop();
         emitType("pause");
         if (web != null) web.onPause();
         super.onPause();

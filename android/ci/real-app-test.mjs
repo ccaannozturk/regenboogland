@@ -750,6 +750,7 @@ try {
       await waitTestid('map', 20000);
       await openParentGate();
       await tapId('ptab-update');
+      await waitTestid('update', 8000);
       await tapId('update-check');
       await waitTestid('update-error', 30000).catch(() => undefined);
       await sleep(500);
@@ -765,6 +766,8 @@ try {
     // -------------------------------------------------------- h. update 1.0.0 -> 1.0.1
     await runSection('h', 'update from ' + NAME_OLD + ' to ' + NAME_NEW + ' keeps the progress', async () => {
       serverMode = 'bad';
+      adb(['shell', 'cmd', 'connectivity', 'airplane-mode', 'disable']); // also when section g stopped halfway
+      await sleep(2000);
       await startApp(UPDATE_URL);
       await waitTestid('map', 60000);
       const before = await readProgress();

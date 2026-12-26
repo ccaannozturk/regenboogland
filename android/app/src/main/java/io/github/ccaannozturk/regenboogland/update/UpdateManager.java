@@ -110,6 +110,8 @@ public final class UpdateManager {
     }
 
     public String installUpdate() {
+        if (busy) return stateJson(null, null).toString();
+        busy = true;
         worker.execute(() -> {
             try {
                 doInstall();
@@ -117,6 +119,8 @@ public final class UpdateManager {
                 fail(e);
             } catch (RuntimeException e) {
                 fail(new UpdateException("internal", "Er ging iets mis bij het installeren.", e));
+            } finally {
+                busy = false;
             }
         });
         return stateJson(null, null).toString();

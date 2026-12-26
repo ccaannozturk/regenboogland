@@ -235,6 +235,7 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
+  # swangle: the emulator itself crashes with -gpu swiftshader_indirect on rows of bordered circles (sizes of 1280x800 dp)
   real-app:
     name: Real app (${{ matrix.name }})
     needs: web
@@ -249,19 +250,12 @@ jobs:
           - name: api36-1920x1200
             size: 1920x1200
             density: 240
-            gpu: swangle_indirect
-          - name: api36-1920x1200-b
-            size: 1920x1200
-            density: 240
-            gpu: lavapipe
           - name: api36-1280x800
             size: 1280x800
             density: 160
-            gpu: swangle_indirect
           - name: api36-1340x800
             size: 1340x800
             density: 213
-            gpu: swiftshader_indirect
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -324,7 +318,7 @@ jobs:
           disk-size: 8192M
           disable-animations: true
           emulator-boot-timeout: 900
-          emulator-options: -no-window -gpu ${{ matrix.gpu }} -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
+          emulator-options: -no-window -gpu swangle_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
           script: bash android/ci/real-app-test.sh
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
