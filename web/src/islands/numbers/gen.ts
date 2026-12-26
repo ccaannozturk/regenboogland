@@ -131,7 +131,7 @@ export function genFeed(ctx: GenCtx): FeedQ {
     maxPool: max,
     bundleFive: ctx.level >= 3,
     item: numItem('feed', target),
-    say: ['v/numbers.feed.ask' + ((ctx.index % 3) + 1), 'n/' + target, 'v/numbers.feed.carrots'],
+    say: ['v/numbers.feed.ask' + ((ctx.index % 3) + 1), 'n/' + target, target === 1 ? 'v/numbers.feed.carrot' : 'v/numbers.feed.carrots'],
   };
 }
 

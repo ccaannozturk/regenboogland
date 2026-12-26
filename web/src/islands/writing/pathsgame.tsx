@@ -42,7 +42,7 @@ function Paths(props: GameProps) {
           decor={[{ pic: q.theme.from, at: [Math.max(13, a[0] - 20), a[1]], size: 24 }, { pic: q.theme.to, at: [Math.min(187, b[0] + 20), b[1]], size: 24 }]}
           apiRef={(x) => { api.current = x; }}
           onMiss={() => { void audio.fx('nudge'); round.answer(false); }}
-          onDone={() => { void audio.play('w/' + q.theme.to); round.answer(true); }}
+          onDone={() => { round.answer(true, undefined, 'w/' + q.theme.to); }}
         />
       </div>
     </GameFrame>

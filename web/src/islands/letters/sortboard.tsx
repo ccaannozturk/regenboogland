@@ -26,7 +26,7 @@ export interface SortBoardProps {
   cls?: string;
   /** extra decoration inside a bin (e.g. a monster face) */
   decorate?: (b: SortBin, placed: SortItem[]) => ComponentChildren;
-  onPlaced?: (it: SortItem, b: SortBin) => void;
+  onPlaced?: (it: SortItem, b: SortBin, last?: boolean) => void;
   onWrong?: (it: SortItem, b: SortBin) => void;
 }
 
@@ -42,7 +42,7 @@ export function SortBoard(p: SortBoardProps) {
   const hint = r.phase === 'reveal' ? p.items.find((i) => i.bin !== null && !placed.current[i.id]) : undefined;
   const itemOf = (id: string): SortItem | undefined => p.items.find((i) => i.id === id);
 
-  const tryPlace = (itemId: string, binId: string): void => {
+  const tryPlace = (itemId: string, binId: string, say?: string): void => {
     if (r.locked) return;
     const it = itemOf(itemId);
     const bin = p.bins.find((b) => b.id === binId);
@@ -53,15 +53,17 @@ export function SortBoard(p: SortBoardProps) {
       setWiggle(binId);
       void wait(450).then(() => setWiggle((w) => (w === binId ? null : w)));
       audio.fx('pop');
-      if (p.onPlaced) p.onPlaced(it, bin);
+      const isLast = Object.keys(placed.current).length >= need;
+      if (p.onPlaced) p.onPlaced(it, bin, isLast);
       force((n) => n + 1);
-      if (Object.keys(placed.current).length >= need) r.answer(true);
+      if (isLast) r.answer(true, undefined, say || it.say);
+      else if (p.mode === 'feed' && say) void audio.play(say);
     } else {
       setSel(null);
       setShake(it.id);
       void wait(500).then(() => setShake((s) => (s === it.id ? null : s)));
       if (p.onWrong) p.onWrong(it, bin);
-      r.answer(false, it.id);
+      r.answer(false, it.id, say);
     }
   };
 
@@ -71,8 +73,8 @@ export function SortBoard(p: SortBoardProps) {
       const it = itemOf(id);
       if (!it) return;
       if (tap) {
+        if (p.mode === 'feed') { tryPlace(id, p.bins[0].id, it.say); return; }
         if (it.say) void audio.play(it.say);
-        if (p.mode === 'feed') { tryPlace(id, p.bins[0].id); return; }
         setSel((s) => (s === id ? null : id));
         return;
       }

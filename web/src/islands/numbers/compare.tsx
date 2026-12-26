@@ -25,10 +25,10 @@ function CompareBoard(p: { round: RoundApi<CompareQ>; q: CompareQ }) {
           ? 'Evenveel?'
           : 'Welk teken?';
 
-  const pick = (ans: CompareAns): void => {
+  const pick = (ans: CompareAns, say?: string): void => {
     if (r.locked) return;
     audio.fx('tap');
-    r.answer(ans === q.answer, ans);
+    r.answer(ans === q.answer, ans, say);
   };
 
   const stateCls = (ans: CompareAns): string => {
@@ -56,10 +56,7 @@ function CompareBoard(p: { round: RoundApi<CompareQ>; q: CompareQ }) {
             data-answer={q.answer === 'left' ? 'right' : 'wrong'}
             disabled={r.wrongKeys.indexOf('left') >= 0 && q.answer !== 'left'}
             aria-label={'Links: ' + q.left}
-            onClick={() => {
-              void audio.play('n/' + q.left);
-              pick('left');
-            }}
+            onClick={() => pick('left', 'n/' + q.left)}
           >
             {q.mode === 'numerals'
               ? q.left
@@ -92,10 +89,7 @@ function CompareBoard(p: { round: RoundApi<CompareQ>; q: CompareQ }) {
             data-answer={q.answer === 'right' ? 'right' : 'wrong'}
             disabled={r.wrongKeys.indexOf('right') >= 0 && q.answer !== 'right'}
             aria-label={'Rechts: ' + q.right}
-            onClick={() => {
-              void audio.play('n/' + q.right);
-              pick('right');
-            }}
+            onClick={() => pick('right', 'n/' + q.right)}
           >
             {q.mode === 'numerals'
               ? q.right

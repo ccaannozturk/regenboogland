@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { env, wait } from '@/core/env';
 import { getProgress } from '@/core/progress';
@@ -87,7 +87,9 @@ function BlendBoard(p: { round: RoundApi<BQ>; q: BQ }) {
   const [heard, setHeard] = useState(0);        // sounds played so far
   const [lit, setLit] = useState(-1);
   const [melted, setMelted] = useState(false);
-  const st = useRef({ queue: [] as number[], running: false, heard: 0, down: false, last: -1, melted: false });
+  const st = useRef({ queue: [] as number[], running: false, heard: 0, down: false, ptrId: null as number | null, last: -1, melted: false });
+  const phaseRef = useRef(round.phase);
+  phaseRef.current = round.phase;
   const tiles = useRef<(HTMLElement | null)[]>([]);
   const { later, alive } = useLater();
 
@@ -98,7 +100,7 @@ function BlendBoard(p: { round: RoundApi<BQ>; q: BQ }) {
     setMelted(true);
     audio.fx('whoosh');
     await wait(env.fast ? 4 : 600);
-    if (!alive()) return;
+    if (!alive() || phaseRef.current !== 'ask') return;
     if (!env.fast) await audio.playAll(['w/' + q.w.w, line2()]);
   };
   const line2 = (): string => 'v/reading.blend.which' + (1 + (q.w.w.length % 3));
@@ -130,21 +132,41 @@ function BlendBoard(p: { round: RoundApi<BQ>; q: BQ }) {
     for (let k = 0; k < tiles.current.length; k++) { const t = tiles.current[k]; if (t && t.getBoundingClientRect().left <= x) idx = k; }
     return idx;
   };
+  const stopPtr = useRef<(() => void) | null>(null);
+  useEffect(() => () => {
+    if (stopPtr.current) { stopPtr.current(); stopPtr.current = null; }
+    st.current.down = false;
+    st.current.ptrId = null;
+  }, []);
+  const up = (e: PointerEvent): void => {
+    if (e.pointerId !== st.current.ptrId) return;
+    st.current.down = false;
+    st.current.ptrId = null;
+    if (stopPtr.current) { stopPtr.current(); stopPtr.current = null; }
+  };
   const down = (e: PointerEvent): void => {
-    if (melted) return;
+    if (melted || st.current.down) return;
     st.current.down = true;
+    st.current.ptrId = e.pointerId;
     try { (e.currentTarget as Element).setPointerCapture(e.pointerId); } catch { /* synthetic */ }
+    const onWinUp = (ev: PointerEvent): void => up(ev);
+    const onWinCancel = (ev: PointerEvent): void => up(ev);
+    window.addEventListener('pointerup', onWinUp);
+    window.addEventListener('pointercancel', onWinCancel);
+    stopPtr.current = () => {
+      window.removeEventListener('pointerup', onWinUp);
+      window.removeEventListener('pointercancel', onWinCancel);
+    };
     const i = indexAt(e.clientX);
     st.current.last = i;
     go(i);
   };
   const move = (e: PointerEvent): void => {
     const s = st.current;
-    if (!s.down || melted) return;
+    if (!s.down || s.ptrId !== e.pointerId || melted) return;
     const i = indexAt(e.clientX);
     if (i > s.last) { s.last = i; go(i); }
   };
-  const up = (): void => { st.current.down = false; };
   const next = (): void => { const s = st.current; if (!melted) go(s.queue.length ? s.queue[s.queue.length - 1] + 1 : s.heard); };
   const auto = async (): Promise<void> => {
     const row = document.querySelector('.rd-blend-row') as HTMLElement;

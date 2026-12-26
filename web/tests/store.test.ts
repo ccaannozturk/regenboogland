@@ -99,4 +99,40 @@ describe('store', () => {
     expect(await store.importJson(JSON.stringify({ app: 'regenboogland', data: { v: 99 } }))).not.toBe('');
     expect(store.data.stars).toBe(9);
   });
+
+  it('rejects backups with corrupt recordings or invalid gallery without touching existing data', async () => {
+    store.update((d) => { d.stars = 14; });
+    await store.saveRecording('w/kat', new Blob(['hello'], { type: 'audio/webm' }), 500);
+    await store.addGallery({ id: 'g1', kind: 'letter', label: 'a', png: 'data:image/png;base64,AA', at: 1 });
+    const badBase64 = JSON.stringify({
+      app: 'regenboogland',
+      data: freshData(),
+      recordings: { 'w/bad': { ms: 200, at: 1, mime: 'audio/webm', b64: '!!!not-base64!!!' } },
+      gallery: [],
+    });
+    expect(await store.importJson(badBase64)).not.toBe('');
+    expect(store.data.stars).toBe(14);
+    expect(store.hasRecording('w/kat')).toBe(true);
+    expect(store.gallery.length).toBe(1);
+
+    const badRecShape = JSON.stringify({
+      app: 'regenboogland',
+      data: freshData(),
+      recordings: [{ ms: 100, b64: 'YQ==' }],
+    });
+    expect(await store.importJson(badRecShape)).not.toBe('');
+    expect(store.data.stars).toBe(14);
+    expect(store.hasRecording('w/kat')).toBe(true);
+
+    const badGallery = JSON.stringify({
+      app: 'regenboogland',
+      data: freshData(),
+      recordings: {},
+      gallery: [{ id: 'x', kind: 123 }],
+    });
+    expect(await store.importJson(badGallery)).not.toBe('');
+    expect(store.data.stars).toBe(14);
+    expect(store.hasRecording('w/kat')).toBe(true);
+    expect(store.gallery.length).toBe(1);
+  });
 });

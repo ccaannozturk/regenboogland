@@ -136,29 +136,54 @@ function Quiz(p: { book: Book; round: RoundApi<unknown>; onBack(): void; sayRef:
   const [wrong, setWrong] = useState<string[]>([]);
   const [misses, setMisses] = useState(0);
   const [ok, setOk] = useState(false);
+  const okRef = useRef(false);
+  const missesRef = useRef(0);
+  const lockRef = useRef(false);
+  const lockTimer = useRef(0);
   const opts = useRef<{ key: string; right: boolean }[][]>([]);
   const alive = useRef(true);
-  useEffect(() => () => { alive.current = false; }, []);
+  useEffect(() => () => { alive.current = false; window.clearTimeout(lockTimer.current); p.round.cur.say = ['v/reading.library.pick']; }, []);
   const q = qs[i];
   if (!opts.current[i] && q) opts.current[i] = makeOptions(q.right, q.wrong.slice(0, 2), rng(), (x) => x).map((o) => ({ key: o.key, right: o.right }));
   const sayQ = (): void => { if (q) void audio.playAll(questionParts(p.book.id, i, q.q).ids); };
   p.sayRef.current = sayQ;
-  useEffect(() => { setWrong([]); setMisses(0); setOk(false); sayQ(); }, [i]);
+  useEffect(() => {
+    okRef.current = false;
+    missesRef.current = 0;
+    lockRef.current = false;
+    window.clearTimeout(lockTimer.current);
+    setWrong([]); setMisses(0); setOk(false);
+    p.round.cur.say = q ? questionParts(p.book.id, i, q.q).ids : ['v/reading.library.pick'];
+    sayQ();
+  }, [i]);
   const pick = (o: { key: string; right: boolean }): void => {
-    if (ok) return;
-    void audio.play('w/' + wordOfPic(o.key));
+    if (okRef.current || lockRef.current || p.round.locked) return;
+    const say = 'w/' + wordOfPic(o.key);
     if (!o.right) {
+      const nextMiss = missesRef.current + 1;
+      missesRef.current = nextMiss;
+      lockRef.current = true;
+      window.clearTimeout(lockTimer.current);
+      lockTimer.current = window.setTimeout(() => { lockRef.current = false; }, 450);
+      setWrong((w) => (w.indexOf(o.key) < 0 ? w.concat([o.key]) : w));
+      setMisses(nextMiss);
       audio.fx('nudge');
-      setWrong((w) => w.concat([o.key]));
-      setMisses((m) => m + 1);
+      if (nextMiss === 1) void audio.playAll([say, 'v/coach.nudge']);
+      else if (nextMiss === 2) void audio.playAll([say, 'v/coach.reveal']);
+      else void audio.play(say);
       return;
     }
+    okRef.current = true;
     setOk(true);
+    if (i + 1 >= qs.length) {
+      p.round.answer(true, undefined, say);
+      return;
+    }
+    void audio.play(say);
     audio.fx('success');
     void wait(env.fast ? 5 : 1300).then(() => {
       if (!alive.current) return;
-      if (i + 1 >= qs.length) p.round.answer(true);
-      else setI(i + 1);
+      setI(i + 1);
     });
   };
   if (!q) return null;

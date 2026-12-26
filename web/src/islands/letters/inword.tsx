@@ -32,16 +32,16 @@ function Board(p: { round: RoundApi<InwordQ>; q: InwordQ; level: number }) {
     if (r.locked || done.current.indexOf(key) >= 0) return;
     const t = q.tiles.find((x) => x.key === key);
     if (!t) return;
-    void audio.play('ph/' + t.g);
     if (t.right) {
       done.current = done.current.concat(key);
       setFound(done.current);
       audio.fx('pop');
-      if (done.current.length >= total) r.answer(true);
+      if (done.current.length >= total) r.answer(true, undefined, 'ph/' + t.g);
+      else void audio.play('ph/' + t.g);
     } else {
       setWobble(key);
       void wait(450).then(() => setWobble((w) => (w === key ? null : w)));
-      r.answer(false, key);
+      r.answer(false, key, 'ph/' + t.g);
     }
   };
   useAuto(async () => {

@@ -63,8 +63,7 @@ function Spy(props: GameProps) {
 
   const tapItem = (w: Word): void => {
     if (round.locked) return;
-    void audio.play('w/' + w.w);
-    round.answer(w.w === q.target.w, w.w);
+    round.answer(w.w === q.target.w, w.w, 'w/' + w.w);
   };
 
   return (

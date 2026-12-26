@@ -285,9 +285,17 @@ export function picturedWords(): Word[] {
   return content.words().filter((w) => !!w.pic);
 }
 
-/** Nouns that carry an article ('de' or 'het') and a picture. */
+/**
+ * Pictured words whose article is accepted as both 'de' and 'het' in Dutch
+ * (Woordenlijst: m/o, v/o or m/v/o). Never used in words.dehet: either answer would be right.
+ */
+export const DEHET_EXCLUDED: readonly string[] = [
+  'boeket', 'circus', 'doek', 'gum', 'knoflook', 'liniaal', 'luipaard', 'popcorn', 'schilderij', 'shirt', 'snoep',
+];
+
+/** Nouns that carry one article ('de' or 'het') and a picture; dual-article words are left out. */
 export function articleWords(art?: 'de' | 'het'): Word[] {
-  return content.words().filter((w) => !!w.pic && (art ? w.art === art : w.art === 'de' || w.art === 'het'));
+  return content.words().filter((w) => !!w.pic && DEHET_EXCLUDED.indexOf(w.w) < 0 && (art ? w.art === art : w.art === 'de' || w.art === 'het'));
 }
 
 /* ======================= non-overlapping scene slots (left %, top % inside 12.8u x 7.5u body) ======================= */

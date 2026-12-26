@@ -41,7 +41,7 @@ export function makeWordpic(p: ProgressView, ctx: MakeCtx): RoundItem<WQ> {
   const textPool: RW[] = pictured().concat(extras()).filter((c) => readableV(v, c) || !cands.length);
   const wrong = pickText(w, textPool, n - 1, ctx.level >= 4 ? 'look' : ctx.rng.pick(['look', 'random'] as const), ctx.rng);
   const opts = makeOptions(w, wrong, ctx.rng, (x) => x.w);
-  return { item, skill: 'read', q: { form: 'pic', w, options: opts.map((o) => ({ key: o.key, right: o.right, text: o.value.w })) }, say: [line(ctx, 'reading.wordpic.pic')] };
+  return { item, skill: 'read', q: { form: 'pic', w, options: opts.map((o) => ({ key: o.key, right: o.right, text: o.value.w, say: 'w/' + o.value.w })) }, say: [line(ctx, 'reading.wordpic.pic')] };
 }
 
 function Wordpic(props: GameProps) {
@@ -52,7 +52,6 @@ function Wordpic(props: GameProps) {
   });
   const q = round.q;
   const hear = (): void => { void audio.play('w/' + q.w.w); };
-  const after = (right: boolean): void => { if (right) void audio.play('w/' + q.w.w); };
   return (
     <GameFrame round={round as RoundApi<unknown>} title="Lezen" theme="rb-bg-reading">
       <div class="rd-wp">
@@ -65,8 +64,8 @@ function Wordpic(props: GameProps) {
           <div class="rd-wp-top"><PictureCard pic={q.w.pic} size="l" onTap={hear} /><Speaker onTap={hear} /></div>
         )}
         {q.form === 'read'
-          ? <ChoiceGrid round={round as RoundApi<unknown>} options={q.options} onPick={(o) => after(o.right)} />
-          : <WordChoices round={round as RoundApi<unknown>} options={q.options} onPick={(o) => after(o.right)} />}
+          ? <ChoiceGrid round={round as RoundApi<unknown>} options={q.options} />
+          : <WordChoices round={round as RoundApi<unknown>} options={q.options} />}
       </div>
     </GameFrame>
   );

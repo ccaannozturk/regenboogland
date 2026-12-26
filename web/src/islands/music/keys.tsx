@@ -60,7 +60,17 @@ export function Piano(p: PianoProps) {
     });
     return off;
   }, []);
-  useEffect(() => () => { downs.current.forEach((x) => x.voice.stop(0.05)); downs.current.clear(); }, []);
+  useEffect(() => {
+    const onWinUp = (e: PointerEvent): void => { release(e.pointerId); };
+    window.addEventListener('pointerup', onWinUp);
+    window.addEventListener('pointercancel', onWinUp);
+    return () => {
+      window.removeEventListener('pointerup', onWinUp);
+      window.removeEventListener('pointercancel', onWinUp);
+      downs.current.forEach((x) => x.voice.stop(0.05));
+      downs.current.clear();
+    };
+  }, []);
 
   const keyAt = (cx: number, cy: number): number | null => {
     const el = root.current;

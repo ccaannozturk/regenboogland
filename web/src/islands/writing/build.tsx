@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { wait } from '@/core/env';
 import { getProgress } from '@/core/progress';
@@ -19,7 +19,14 @@ function BuildBoard(props: { q: BuildQ; round: RoundApi<BuildQ>; level: number; 
   const slotEls = useRef<(HTMLElement | null)[]>([]);
   const tileEls = useRef<Record<string, HTMLElement | null>>({});
   const drag = useRef<{ key: string; x: number; y: number; on: boolean; id: number } | null>(null);
+  const stopDrag = useRef<(() => void) | null>(null);
   const done = useRef(false);
+  const alive = useRef(true);
+  useEffect(() => () => {
+    alive.current = false;
+    if (stopDrag.current) { stopDrag.current(); stopDrag.current = null; }
+    drag.current = null;
+  }, []);
 
   const nextEmpty = (): number => placedRef.current.indexOf(null);
   const tileG = (key: string): string => (q.tiles.find((t) => t.key === key) as { g: string }).g;
@@ -36,40 +43,29 @@ function BuildBoard(props: { q: BuildQ; round: RoundApi<BuildQ>; level: number; 
     const cur = placedRef.current;
     if (cur[slot] || cur.indexOf(key) >= 0) return;
     const g = tileG(key);
-    void audio.play('ph/' + g);
     if (g === q.slots[slot]) {
       const nx = cur.slice(); nx[slot] = key;
       placedRef.current = nx; setPlaced(nx);
       void audio.fx('tap');
+      void audio.play('ph/' + g);
       if (nx.indexOf(null) < 0) {
         done.current = true;
-        void (async () => { await wait(350); void audio.play('w/' + q.word.w); round.answer(true); })();
+        void (async () => { await wait(350); if (!alive.current) return; round.answer(true, undefined, 'w/' + q.word.w); })();
       }
     } else {
       setBounce(key + ':' + Date.now());
-      round.answer(false, key);
+      round.answer(false, key, 'ph/' + g);
     }
   };
 
-  const onDown = (key: string) => (e: PointerEvent): void => {
-    if (done.current) return;
-    (e.currentTarget as HTMLElement).setPointerCapture && (() => { try { (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId); } catch { /* synthetic */ } })();
-    drag.current = { key, x: e.clientX, y: e.clientY, on: false, id: e.pointerId };
-  };
-  const onMove = (e: PointerEvent): void => {
+  const finishDrag = (e: PointerEvent, cancelled: boolean): void => {
     const d = drag.current;
     if (!d || d.id !== e.pointerId) return;
-    const dx = e.clientX - d.x, dy = e.clientY - d.y;
-    if (!d.on && Math.hypot(dx, dy) > 10) d.on = true;
-    const el = tileEls.current[d.key];
-    if (d.on && el) { el.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(1.1)'; el.style.zIndex = '9'; }
-  };
-  const onUp = (e: PointerEvent): void => {
-    const d = drag.current;
     drag.current = null;
-    if (!d || d.id !== e.pointerId) return;
+    if (stopDrag.current) { stopDrag.current(); stopDrag.current = null; }
     const el = tileEls.current[d.key];
     if (el) { el.style.transform = ''; el.style.zIndex = ''; }
+    if (cancelled) return;
     if (!d.on) { place(d.key, nextEmpty()); return; }
     // dropped: which slot is under the finger (forgiving: slot box grown by 24 px)
     let best = -1, bd = 1e9;
@@ -83,6 +79,32 @@ function BuildBoard(props: { q: BuildQ; round: RoundApi<BuildQ>; level: number; 
     });
     if (best >= 0) place(d.key, best);
   };
+  const onDown = (key: string) => (e: PointerEvent): void => {
+    if (done.current || round.locked || drag.current) return;
+    (e.currentTarget as HTMLElement).setPointerCapture && (() => { try { (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId); } catch { /* synthetic */ } })();
+    drag.current = { key, x: e.clientX, y: e.clientY, on: false, id: e.pointerId };
+    const onWinMove = (ev: PointerEvent): void => onMove(ev);
+    const onWinUp = (ev: PointerEvent): void => finishDrag(ev, false);
+    const onWinCancel = (ev: PointerEvent): void => finishDrag(ev, true);
+    window.addEventListener('pointermove', onWinMove);
+    window.addEventListener('pointerup', onWinUp);
+    window.addEventListener('pointercancel', onWinCancel);
+    stopDrag.current = () => {
+      window.removeEventListener('pointermove', onWinMove);
+      window.removeEventListener('pointerup', onWinUp);
+      window.removeEventListener('pointercancel', onWinCancel);
+    };
+  };
+  const onMove = (e: PointerEvent): void => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (!d.on && Math.hypot(dx, dy) > 10) d.on = true;
+    const el = tileEls.current[d.key];
+    if (d.on && el) { el.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(1.1)'; el.style.zIndex = '9'; }
+  };
+  const onUp = (e: PointerEvent): void => finishDrag(e, false);
+  const onCancel = (e: PointerEvent): void => finishDrag(e, true);
 
   props.autoRef.current = async () => {
     for (let guard = 0; guard < 12 && !done.current; guard++) {
@@ -123,7 +145,7 @@ function BuildBoard(props: { q: BuildQ; round: RoundApi<BuildQ>; level: number; 
           const cls = 'wr-tile' + (t.g.length >= 3 ? ' is-g3' : t.g.length === 2 ? ' is-g2' : '') + (isPlaced ? ' is-placed' : '') + (round.glowing(t.key) && !isPlaced ? ' is-glow' : '') + (bounce.indexOf(t.key + ':') === 0 ? ' is-bounce' : '');
           return (
             <button type="button" key={t.key + (bounce.indexOf(t.key + ':') === 0 ? bounce : '')} class={cls} disabled={isPlaced} data-answer={isPlaced ? undefined : isRight ? 'right' : 'wrong'}
-              ref={(el) => { tileEls.current[t.key] = el; }} onPointerDown={onDown(t.key)} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}>
+              ref={(el) => { tileEls.current[t.key] = el; }} onPointerDown={onDown(t.key)} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onCancel}>
               {t.g}
             </button>
           );

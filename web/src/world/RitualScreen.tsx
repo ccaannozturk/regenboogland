@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { env, wait } from '@/core/env';
 import { unicornsWaiting } from '@/core/rewards';
@@ -17,14 +17,20 @@ export function RitualScreen() {
   const stars = d.starsTotal - Number(d.flags.tripStarsAtStart ?? d.starsTotal);
   const friends = d.rewards.stickers.length - Number(d.flags.tripStickersAtStart ?? d.rewards.stickers.length);
   const eggs = unicornsWaiting();
+  const alive = useRef(true);
   useEffect(() => {
+    alive.current = true;
     finishTrip();
     void audio.playAll(['v/ritual.title']);
+    return () => { alive.current = false; };
   }, []);
   const bye = async (): Promise<void> => {
+    if (sleep) return;
     setSleep(true);
     await audio.playAll(['v/ritual.bye']);
+    if (!alive.current) return;
     await wait(1800);
+    if (!alive.current) return;
     nav.home();
   };
   return (

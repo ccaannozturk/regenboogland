@@ -5,11 +5,12 @@ import { env } from '@/core/env';
 import type { GameDef, GameProps } from '@/core/types';
 import { GameFrame, Pic, useRound } from '@/ui';
 import { judge, say3, useAfterAsk, useAutoplay, withReplay } from './common';
-import { judgeTaps, makePattern, onsets, rhythmLevel } from './rhythm';
+import { judgeAttempt, makePattern, onsets, rhythmLevel } from './rhythm';
 import type { Pattern } from './rhythm';
 import { layoutStaff, StaffView, xOfTime } from './staff';
 import type { Mark } from './staff';
 import { clock, drumHit, tick, timeScale } from './synth';
+import type { Voice } from './synth';
 import { pianoInput } from './input';
 
 /**
@@ -58,9 +59,12 @@ function Rhythm(props: GameProps) {
   const cursor = useRef<SVGLineElement | null>(null);
   const drum = useRef<HTMLDivElement>(null);
   const timers = useRef<number[]>([]);
+  const ticks = useRef<Voice[]>([]);
   const raf = useRef(0);
   const qRef = useRef(q);
   qRef.current = q;
+  const roundRef = useRef(round);
+  roundRef.current = round;
   const doneWaiters = useRef<(() => void)[]>([]);
 
   const setSt = (s: Stage): void => {
@@ -69,6 +73,7 @@ function Rhythm(props: GameProps) {
   };
   const clearAll = (): void => {
     timers.current.forEach((t) => window.clearTimeout(t)); timers.current = [];
+    ticks.current.forEach((v) => v.stop()); ticks.current = [];
     cancelAnimationFrame(raf.current);
     if (cursor.current) cursor.current.setAttribute('opacity', '0');
   };
@@ -104,7 +109,7 @@ function Rhythm(props: GameProps) {
     expectedRef.current = expected;
     setSt('countin');
     setMarks({});
-    if (clock.running()) for (let k = 0; k < countIn; k++) tick(t0 + k * P, k === 0);
+    if (clock.running()) for (let k = 0; k < countIn; k++) ticks.current.push(tick(t0 + k * P, k === 0));
     pianoInput.suppress((countIn + qq.pattern.beats) * P * 1000 + 1200);
     const lastExp = expected.length ? expected[expected.length - 1] : t0 + countIn * P;
     const endAt = lastExp + tol + 0.3;
@@ -126,7 +131,8 @@ function Rhythm(props: GameProps) {
       const allIn = taps.current.length >= expected.length && now > lastExp + tol * 0.5;
       if (now > endAt || (allIn && now > lastExp + Math.min(tol, 0.22))) {
         cancelAnimationFrame(raf.current);
-        const jd = judgeTaps(expected, taps.current, tol);
+        const guidedTry = guided ? Math.max(1, roundRef.current.misses - 1) : 0;
+        const jd = judgeAttempt(expected, taps.current, tol, guidedTry);
         const m: Record<number, Mark> = {};
         jd.hit.forEach((h, i) => { m[itemOfOnset[i]] = h ? 'done' : 'miss'; });
         setMarks(m);
@@ -134,7 +140,7 @@ function Rhythm(props: GameProps) {
         setSt('idle');
         setPulse(-1);
         if (cursor.current) cursor.current.setAttribute('opacity', '0');
-        judge(round, jd.ok);
+        judge(roundRef.current, jd.ok);
         res();
         return;
       }
@@ -153,15 +159,26 @@ function Rhythm(props: GameProps) {
   };
 
   const ask = useAfterAsk(round, () => {
-    const redo = round.misses > 0;
-    void attempt(qRef.current.hear || redo, false);
+    const redo = roundRef.current.misses > 0;
+    const guided = roundRef.current.phase === 'reveal';
+    void attempt(qRef.current.hear || redo, guided);
   });
-  // second miss: the frog drums along and the child joins in
+  // second miss (and any failed guided try): the frog drums along and the child joins in
   useEffect(() => {
-    if (round.phase !== 'reveal') return;
-    const id = window.setTimeout(() => { void attempt(true, true); }, env.fast ? 30 : 1600);
-    return () => window.clearTimeout(id);
-  }, [round.phase]);
+    if (round.phase !== 'reveal' || (round.speech.kind !== 'reveal' && round.speech.kind !== 'say')) return;
+    const s = round.speech;
+    let live = true;
+    let id = 0;
+    void (async () => {
+      await s.done;
+      if (!live || !s.live()) return;
+      id = window.setTimeout(() => {
+        if (!live || !s.live()) return;
+        void attempt(true, true);
+      }, env.fast ? 30 : (round.misses <= 2 ? 1600 : 800));
+    })();
+    return () => { live = false; window.clearTimeout(id); };
+  }, [round.phase, round.misses, round.speech.id]);
 
   const tap = (e: PointerEvent): void => {
     e.preventDefault();

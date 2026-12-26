@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { UNICORN_AT, UNICORN_COUNT, UNICORN_DESIGNS, UNICORN_NAMES_SUGGEST } from '@/core/catalog';
 import { wait } from '@/core/env';
@@ -20,12 +20,18 @@ export function UnicornsScreen() {
   const [party, setParty] = useState(false);
   const have = d.rewards.unicorns;
   const nextId = 'u' + (have.length + 1);
+  const alive = useRef(true);
+  useEffect(() => {
+    alive.current = true;
+    return () => { alive.current = false; };
+  }, []);
   const crack = async (): Promise<void> => {
     if (stage !== 'idle') return;
     setStage('crack');
     audio.fx('pop');
     void audio.playAll(['v/unicorn.hatch']);
     await wait(1200);
+    if (!alive.current) return;
     audio.fx('star');
     setParty(true);
     setStage('name');

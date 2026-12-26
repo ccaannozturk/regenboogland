@@ -32,16 +32,16 @@ function Field(p: { round: RoundApi<BalloonsQ>; q: BalloonsQ }) {
     if (r.locked || done.current.indexOf(key) >= 0) return;
     const b = q.balloons.find((x) => x.key === key);
     if (!b) return;
-    void audio.play('ph/' + b.g);
     if (b.right) {
       done.current = done.current.concat(key);
       setPopped(done.current);
       audio.fx('pop');
-      if (done.current.length >= rights.length) r.answer(true);
+      if (done.current.length >= rights.length) r.answer(true, undefined, 'ph/' + b.g);
+      else void audio.play('ph/' + b.g);
     } else {
       setWobble(key);
       void wait(500).then(() => setWobble((w) => (w === key ? null : w)));
-      r.answer(false, key);
+      r.answer(false, key, 'ph/' + b.g);
     }
   };
 

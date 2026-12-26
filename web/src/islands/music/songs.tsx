@@ -339,7 +339,7 @@ function Songs(props: GameProps) {
 
   return (
     <GameFrame round={round} title={song ? song.title : 'Liedjesboek'} theme="rb-bg-music">
-      <div class="mu-songs">
+      <div class={'mu-songs' + (song && mode ? ' has-back' : '')}>
         {body}
         <ConnectButton />
         {song && mode ? <button type="button" class="mu-back" aria-label="Terug naar het boek" data-testid="song-back" onClick={back}>{'\u2190'}</button> : null}

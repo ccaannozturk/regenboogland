@@ -60,7 +60,7 @@ add('tijger', 'dier', ['oranje', 'zwart'], ['strepen', 'groot', 'scherpetanden']
 add('zebra', 'dier', ['zwart', 'wit'], ['strepen', 'paard'], 'Het lijkt op een paard, maar het heeft zwarte en witte strepen.', ['cat', 'col:zwart', 'col:wit', 't:strepen'])
 add('koe', 'dier', ['zwart', 'wit', 'bruin'], ['boerderij', 'melk', 'groot'], 'Het is een dier op de boerderij. Het geeft melk en zegt boe.', ['cat', 't:melk', 't:boerderij'])
 add('varken', 'dier', ['roze'], ['boerderij'], 'Het is een roze dier op de boerderij. Het rolt graag in de modder.', ['cat', 'col:roze', 't:boerderij'])
-add('schaap', 'dier', ['wit'], ['boerderij', 'wol'], 'Het heeft wol en zegt mee. Je kunt er een trui van maken.', ['cat', 't:wol'])
+add('schaap', 'dier', ['wit'], ['boerderij', 'wol'], 'Het heeft wol en zegt bè. Je kunt er een trui van maken.', ['cat', 't:wol'])
 add('kip', 'dier', ['wit', 'bruin', 'geel'], ['boerderij', 'vogel', 'ei', 'vliegt'], 'Het is een vogel op de boerderij. Het legt eieren en zegt tok.', ['cat', 't:boerderij', 't:ei', 't:vogel'])
 add('paard', 'dier', ['bruin', 'wit', 'zwart'], ['boerderij', 'manen', 'rijden', 'groot'], 'Je kunt erop rijden. Het heeft vier benen en een lange staart.', ['cat', 't:rijden'])
 add('hond', 'dier', ['bruin', 'zwart', 'wit'], ['huisdier', 'blaffen'], 'Het is een huisdier dat blaft. Je gaat ermee wandelen.', ['cat', 't:blaffen'])

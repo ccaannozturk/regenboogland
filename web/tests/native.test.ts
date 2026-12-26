@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import * as native from '../src/native/bridge';
+import { normalizeProgress, startUpdateWatch, updateInfo } from '../src/native/update';
 
 describe('native bridge', () => {
   afterEach(() => { delete window.RegenboogNative; });
@@ -37,5 +38,20 @@ describe('native bridge', () => {
     expect(a).toHaveBeenCalledTimes(1);
     ra();
     expect(() => window.dispatchEvent(new CustomEvent('native', { detail: { type: 'back' } }))).not.toThrow();
+  });
+  it('tracks update progress on a 0..100 scale matching parent/updateState and Android', () => {
+    startUpdateWatch();
+    expect(normalizeProgress(0.5, 'downloading')).toBe(50);
+    expect(normalizeProgress(42, 'downloading')).toBe(42);
+    expect(normalizeProgress(undefined, 'ready')).toBe(100);
+    expect(normalizeProgress(50, 'none')).toBe(0);
+    window.dispatchEvent(new CustomEvent('native', { detail: { type: 'update', state: 'downloading', progress: 42, versionName: '1.2.0', notes: 'test' } }));
+    expect(updateInfo()).toMatchObject({ state: 'downloading', progress: 42, versionName: '1.2.0', notes: 'test' });
+    window.dispatchEvent(new CustomEvent('native', { detail: { type: 'update', state: 'downloading', progress: 0.75 } }));
+    expect(updateInfo().progress).toBe(75);
+    window.dispatchEvent(new CustomEvent('native', { detail: { type: 'update', state: 'ready' } }));
+    expect(updateInfo().progress).toBe(100);
+    window.dispatchEvent(new CustomEvent('native', { detail: { type: 'update', state: 'none' } }));
+    expect(updateInfo()).toMatchObject({ state: 'none', progress: 0, versionName: '', notes: '' });
   });
 });

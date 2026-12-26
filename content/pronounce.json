@@ -1,3 +1,4 @@
 {
-  "_help": "Words the voice says wrong. Key: a word (\"kat\") or an audio id (\"w/kat\", \"s/s012\"). Value: a respelling (\"kat\" -> \"kad\"), or raw phonemes of the voice as \"ipa:k ˈ ɑ t\". Then run: python tools/voice.py --only w/kat"
+  "_help": "Words the voice says wrong. Key: a word (\"kat\") or an audio id (\"w/kat\", \"s/s012\"). Value: a respelling (\"kat\" -> \"kad\"), or raw phonemes of the voice as \"ipa:k ˈ ɑ t\". Then run: python tools/voice.py --only w/kat",
+  "n/1": "één"
 }

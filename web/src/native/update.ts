@@ -2,17 +2,41 @@ import { useEffect, useState } from 'preact/hooks';
 import { appInfo, checkUpdate, onNative, isNative } from './bridge';
 import type { UpdateEvent, UpdateState } from './bridge';
 
-export interface UpdateInfo { state: UpdateState; progress: number; versionName: string; notes: string }
+export interface UpdateInfo {
+  state: UpdateState;
+  /** Progress percentage, 0..100 (matches Android UpdateManager and parent/updateState). */
+  progress: number;
+  versionName: string;
+  notes: string;
+}
 let info: UpdateInfo = { state: 'none', progress: 0, versionName: '', notes: '' };
 const subs = new Set<() => void>();
 let started = false;
+
+/** Accept both native 0..100 percentages and fractional 0..1 progress values. */
+export function normalizeProgress(raw: unknown, state: UpdateState, fallback = 0): number {
+  if (state === 'ready') return 100;
+  if (state === 'none') return 0;
+  if (raw === undefined || raw === null) return fallback;
+  const n = Number(raw);
+  if (!isFinite(n)) return fallback;
+  if (n > 0 && n < 1) return Math.round(n * 100);
+  return Math.max(0, Math.min(100, Math.round(n)));
+}
 
 /** Listen to native 'update' events once. Called from main.tsx. */
 export function startUpdateWatch(): void {
   if (started || typeof window === 'undefined') return;
   started = true;
   onNative<UpdateEvent>('update', (e) => {
-    info = { state: e.state, progress: Math.max(0, Math.min(1, Number(e.progress ?? info.progress ?? 0))), versionName: e.versionName || info.versionName, notes: e.notes || info.notes };
+    const state: UpdateState = e.state || info.state;
+    const keepMeta = state !== 'none';
+    info = {
+      state,
+      progress: normalizeProgress(e.progress, state, info.progress),
+      versionName: typeof e.versionName === 'string' ? e.versionName : (keepMeta ? info.versionName : ''),
+      notes: typeof e.notes === 'string' ? e.notes : (keepMeta ? info.notes : ''),
+    };
     subs.forEach((f) => f());
   });
 }

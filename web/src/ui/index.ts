@@ -9,7 +9,7 @@ export type { ChoiceOption, ChoiceGridProps } from './ChoiceGrid';
 export { GameFrame } from './GameFrame';
 export type { GameFrameProps } from './GameFrame';
 export { useRound } from './useRound';
-export type { RoundApi, RoundItem, MakeCtx, UseRoundOpts, Phase } from './useRound';
+export type { RoundApi, RoundItem, RoundSpeech, MakeCtx, UseRoundOpts, Phase } from './useRound';
 export { ProgressPips } from './ProgressPips';
 export { Dialog } from './Dialog';
 export { Celebration, CELEBRATION_VARIANTS } from './Celebration';

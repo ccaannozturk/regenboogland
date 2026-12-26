@@ -213,6 +213,7 @@
 .mu-songkeys { width: 100%; margin: 0 auto; }
 .mu-score { position: absolute; left: 0; top: 0; padding: calc(var(--u) * 0.08) calc(var(--u) * 0.24); border-radius: calc(var(--u) * 0.3); background: rgba(255, 255, 255, 0.9); font-family: var(--f-title); font-weight: 700; font-size: calc(var(--u) * 0.34); color: var(--purple-dark); }
 .mu-back { position: absolute; right: 0; top: 0; width: var(--touch); height: var(--touch); border-radius: 50%; background: #fff; color: var(--purple-dark); font-family: var(--f-title); font-weight: 700; font-size: calc(var(--u) * 0.56); box-shadow: 0 calc(var(--u) * 0.06) 0 #cfc3f3, var(--shadow); z-index: 7; }
+.mu-songs.has-back .mu-connect { right: calc(var(--touch) + var(--u) * 0.16); }
 
 /* ===== free play (Muziek maken) ===== */
 .mu-free { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }

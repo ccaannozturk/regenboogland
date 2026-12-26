@@ -11,7 +11,7 @@
     { "t": "De kat stapt op de kist. Papa pakt de kat!", "pics": ["kat", "kist"], "scene": "huis" }
   ],
   "questions": [
-    { "q": "Waar zat de kat op?", "right": "huis", "wrong": ["boot", "bus"] },
+    { "q": "Waar zat de kat op?", "right": "dak", "wrong": ["boot", "bus"] },
     { "q": "Wat zette papa bij het dak?", "right": "kist", "wrong": ["tas", "pot"] }
   ]
 }

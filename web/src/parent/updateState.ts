@@ -3,6 +3,9 @@ import { today } from '@/core/clock';
 import { store } from '@/core/store';
 import { appInfo, checkUpdate, isNative, onNative } from '@/native/bridge';
 import type { UpdateEvent, UpdateState } from '@/native/bridge';
+import { normalizeProgress } from '@/native/update';
+
+export { normalizeProgress };
 
 export interface FullUpdateInfo {
   state: UpdateState;
@@ -43,17 +46,6 @@ let info: FullUpdateInfo = { ...EMPTY };
 const subs = new Set<() => void>();
 let started = false;
 let autoChecked = false;
-
-/** Accept both native 0..100 percentages and fractional 0..1 progress values. */
-export function normalizeProgress(raw: unknown, state: UpdateState, fallback = 0): number {
-  if (state === 'ready') return 100;
-  if (state === 'none') return 0;
-  if (raw === undefined || raw === null) return fallback;
-  const n = Number(raw);
-  if (!isFinite(n)) return fallback;
-  if (n > 0 && n < 1) return Math.round(n * 100);
-  return Math.max(0, Math.min(100, Math.round(n)));
-}
 
 export function formatBytes(bytes: number): string {
   if (!bytes || !isFinite(bytes) || bytes <= 0) return '';

@@ -75,7 +75,7 @@ export function isNote(d: Denom): boolean {
 
 /** Dutch number words 1..12 used for clock reading. */
 const DUTCH_HOUR_WORDS: Record<number, string> = {
-  1: 'een',
+  1: 'één',
   2: 'twee',
   3: 'drie',
   4: 'vier',
@@ -101,7 +101,7 @@ export function normHour(h: number): number {
  * Examples:
  * - 3:00 -> "drie uur"
  * - 3:30 -> "half vier"
- * - 12:30 -> "half een"
+ * - 12:30 -> "half één"
  * - 11:30 -> "half twaalf"
  */
 export function dutchTimeLabel(hour: number, minute: 0 | 30): string {

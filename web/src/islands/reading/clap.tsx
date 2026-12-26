@@ -77,8 +77,7 @@ function Clap(p: { round: RoundApi<CQ>; q: Extract<CQ, { form: 'clap' }> }) {
   const { alive } = useLater();
   const tap = (): void => {
     if (busy.current || round.locked) return;
-    if (n >= 9) return;
-    setN(n + 1); setHit((h) => h + 1);
+    setN((x) => (x >= 9 ? x : x + 1)); setHit((h) => h + 1);
     audio.fx('pop'); haptic(10);
   };
   /** the app claps the word in pieces and counts it */
@@ -104,14 +103,15 @@ function Clap(p: { round: RoundApi<CQ>; q: Extract<CQ, { form: 'clap' }> }) {
         if (!env.fast) await audio.play('n/' + (i + 1));
       }
       setDemo(-1);
-      if (alive() && !env.fast) await audio.play('w/' + q.w.w);
+      if (!alive()) return;
       busy.current = false;
-      round.answer(true);
+      round.answer(true, undefined, env.fast ? undefined : 'w/' + q.w.w);
     } else {
       setN(0);
       busy.current = true;
       await wait(250);
       await showWord();
+      if (!alive()) return;
       round.answer(false);
     }
   };
@@ -125,12 +125,13 @@ function Clap(p: { round: RoundApi<CQ>; q: Extract<CQ, { form: 'clap' }> }) {
   };
   useAuto(auto);
   const lit = demo >= 0 ? demo + 1 : n;
+  const glowDrum = round.phase === 'reveal' && n < need;
   const glowDone = round.phase === 'reveal' && n === need;
   return (
     <div class="rd-clap">
       <div class="rd-clap-pic"><PictureCard pic={q.w.pic} size="l" onTap={() => { void audio.play('w/' + q.w.w); }} /><Speaker onTap={() => { void audio.play('w/' + q.w.w); }} /></div>
       <div class="rd-clap-stage">
-        <button type="button" class={'rd-drum' + (hit % 2 ? ' is-hit-a' : ' is-hit-b')} aria-label="Trommel" data-testid="drum" onPointerDown={tap}><DrumArt /></button>
+        <button type="button" class={'rd-drum' + (hit % 2 ? ' is-hit-a' : ' is-hit-b') + (glowDrum ? ' is-glow' : '')} aria-label="Trommel" data-testid="drum" onPointerDown={tap}><DrumArt /></button>
         <Beads n={Math.max(need, n)} lit={lit} />
       </div>
       <div class="rd-clap-btns">

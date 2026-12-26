@@ -12,7 +12,7 @@
     "Draai een rondje mee,",
     "zwaai maar met de zee.",
     "Kijk de regenboog schijnt klaar,",
-    "dans nu hand in hand."
+    "dans nu met elkaar."
   ],
   "notes": [
     { "m": 67, "d": 1, "l": "Draai" },
@@ -38,8 +38,8 @@
 
     { "m": 72, "d": 1, "l": "dans" },
     { "m": 71, "d": 1, "l": "nu" },
-    { "m": 69, "d": 1, "l": "hand" },
-    { "m": 66, "d": 1, "l": "in" },
-    { "m": 67, "d": 2, "l": "hand." }
+    { "m": 69, "d": 1, "l": "met" },
+    { "m": 66, "d": 1, "l": "el-" },
+    { "m": 67, "d": 2, "l": "kaar." }
   ]
 }

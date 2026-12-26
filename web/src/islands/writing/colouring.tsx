@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { wait } from '@/core/env';
 import { getProgress } from '@/core/progress';
@@ -74,6 +74,8 @@ function Board(props: { q: CQ; round: RoundApi<CQ>; autoRef: { current: (() => P
   const selRef = useRef<number | null>(null);
   const els = useRef<Record<string, Element | null>>({});
   const doneRef = useRef(false);
+  const alive = useRef(true);
+  useEffect(() => () => { alive.current = false; }, []);
   const cur = q.colour;
   round.setRightKey(sel === null ? 'pot' + cur : 'area');
 
@@ -86,8 +88,8 @@ function Board(props: { q: CQ; round: RoundApi<CQ>; autoRef: { current: (() => P
   };
   const tapPot = (c: number): void => {
     if (round.locked || doneRef.current) return;
-    void audio.play(page.mode === 'numeral' || page.mode === 'dots' ? 'n/' + page.labels[c] : 'ph/' + page.labels[c]);
-    if (c === cur) { selRef.current = c; setSel(c); } else round.answer(false, 'pot' + c);
+    const potSay = page.mode === 'numeral' || page.mode === 'dots' ? 'n/' + page.labels[c] : 'ph/' + page.labels[c];
+    if (c === cur) { void audio.play(potSay); selRef.current = c; setSel(c); } else round.answer(false, 'pot' + c, potSay);
   };
   const tapArea = (i: number, c: number): void => {
     if (round.locked || doneRef.current || page.filled[i]) return;
@@ -101,8 +103,9 @@ function Board(props: { q: CQ; round: RoundApi<CQ>; autoRef: { current: (() => P
       doneRef.current = true;
       void (async () => {
         const lastOfPage = asked.indexOf(cur) === asked.length - 1;
-        if (lastOfPage) { await finishPage(); void audio.play('w/' + page.pic.word); }
-        round.answer(true);
+        if (lastOfPage) await finishPage();
+        if (!alive.current) return;
+        round.answer(true, undefined, lastOfPage ? 'w/' + page.pic.word : undefined);
       })();
     }
   };
@@ -155,7 +158,7 @@ function Board(props: { q: CQ; round: RoundApi<CQ>; autoRef: { current: (() => P
         {asked.concat([0, 1, 2, 3].filter((c) => asked.indexOf(c) < 0)).sort((a, b) => a - b).map((c) => (
           <button type="button" key={c} class={'wr-pot' + (sel === c ? ' is-sel' : '') + (round.glowing('pot' + c) ? ' is-glow' : '')} style={{ background: page.pic.palette[c] }}
             data-answer={c === cur ? 'right' : 'wrong'} ref={(el) => { els.current['pot' + c] = el; }} onClick={() => tapPot(c)}>
-            {page.mode === 'dots' ? <span class="wr-pot-n">{page.labels[c]}</span> : <span class="wr-pot-t">{page.mode === 'numeral' ? page.labels[c] : page.labels[c]}</span>}
+            {page.mode === 'dots' ? <span class="wr-pot-n">{page.labels[c]}</span> : <span class="wr-pot-t">{page.labels[c]}</span>}
           </button>
         ))}
       </div>

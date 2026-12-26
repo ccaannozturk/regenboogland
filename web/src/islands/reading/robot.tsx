@@ -76,9 +76,11 @@ function RobotBoard(p: { round: RoundApi<OQ>; q: OQ; first: boolean }) {
   const [lamp, setLamp] = useState(-1);
   const run = useRef(0);
   const alive = useRef(true);
+  const phaseRef = useRef(round.phase);
+  phaseRef.current = round.phase;
   const say = async (withAsk: boolean): Promise<void> => {
     const my = ++run.current;
-    const stop = (): boolean => !alive.current || my !== run.current;
+    const stop = (): boolean => !alive.current || my !== run.current || phaseRef.current === 'success' || phaseRef.current === 'done';
     if (withAsk) {
       const ids = p.first ? ['v/reading.robot.intro', q.ask] : [q.ask];
       if (q.form === 'count') ids.push('w/' + q.w.w);
@@ -99,13 +101,20 @@ function RobotBoard(p: { round: RoundApi<OQ>; q: OQ; first: boolean }) {
   const sayRef = useRef(say);
   sayRef.current = say;
   useEffect(() => { alive.current = true; void sayRef.current(true); return () => { alive.current = false; run.current++; }; }, []);
+  useEffect(() => {
+    if (round.phase === 'success' || round.phase === 'done') { run.current++; setLamp(-1); }
+  }, [round.phase]);
   // after a miss the coach speaks first, then the robot repeats
   const m = useRef(round.misses);
   useEffect(() => {
-    if (round.misses > m.current) { void wait(env.fast ? 2 : 2500).then(() => { if (alive.current && round.phase !== 'success') void sayRef.current(true); }); }
+    if (round.misses > m.current) { void wait(env.fast ? 2 : 2500).then(() => { if (alive.current && phaseRef.current !== 'success' && phaseRef.current !== 'done') void sayRef.current(true); }); }
     m.current = round.misses;
   }, [round.misses]);
-  const robotTap = (): void => { void sayRef.current(false); if (q.form === 'count') void audio.play('w/' + q.w.w); };
+  const robotTap = (): void => {
+    if (phaseRef.current === 'success' || phaseRef.current === 'done') return;
+    void sayRef.current(false);
+    if (q.form === 'count') void audio.play('w/' + q.w.w);
+  };
   return (
     <div class="rd-robot-game">
       <button type="button" class="rd-robot-btn" aria-label="Robot" data-testid="robot" onClick={robotTap}>

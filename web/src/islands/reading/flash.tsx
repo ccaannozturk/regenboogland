@@ -1,4 +1,3 @@
-import { audio } from '@/audio';
 import { content } from '@/core/content';
 import { getProgress } from '@/core/progress';
 import { makeOptions } from '@/core/variety';
@@ -81,7 +80,7 @@ function Flash(props: GameProps) {
           const state = round.glowing(c.key) ? 'glow' : round.phase === 'success' && c.right ? 'pop' : wrong ? 'dim' : 'idle';
           return (
             <button key={c.key} type="button" class={'rd-cloud is-' + state + ' d' + (i % 4)} data-answer={c.right ? 'right' : 'wrong'} disabled={state === 'dim'}
-              onClick={() => { if (round.locked) return; round.answer(c.right, c.key); if (c.right) void audio.play('w/' + c.w.w); }}>
+              onClick={() => { if (round.locked) return; round.answer(c.right, c.key, 'w/' + c.w.w); }}>
               <CloudArt />
               <span class="rd-cloud-word rb-read" style={{ fontSize: 'calc(var(--u) * ' + (c.w.w.length <= 3 ? 1.05 : c.w.w.length <= 5 ? 0.9 : c.w.w.length <= 6 ? 0.78 : 0.64) + ')' }}>{c.w.w}</span>
               {state === 'pop' ? <span class="rd-sparks"><i /><i /><i /><i /><i /><i /></span> : null}

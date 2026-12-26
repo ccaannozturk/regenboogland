@@ -108,6 +108,7 @@ export function firstGrapheme(w: RW): string | null {
 export function lastGrapheme(w: RW): string | null {
   const g = w.g[w.g.length - 1];
   if (g === 'e' || g === 'x' || g === 'c' || g === 'q' || g === 'y' || g === 'nk' || g === 'sch') return null;
+  if (g === 'n' && w.g[w.g.length - 2] === 'e' && w.syl.length > 1) return null; // unstressed -en: silent n
   return DEVOICE[g] || g;
 }
 export function firstKey(w: RW): string { const g = firstGrapheme(w); return g ? sKey(g) : '?' + w.w; }

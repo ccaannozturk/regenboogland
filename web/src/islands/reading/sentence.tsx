@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+import { useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { env, wait } from '@/core/env';
 import { getProgress } from '@/core/progress';
@@ -7,7 +7,7 @@ import { content } from '@/core/content';
 import type { GameDef, GameProps, ProgressView, Sentence } from '@/core/types';
 import { GameFrame, PictureCard, useRound } from '@/ui';
 import type { ChoiceOption, MakeCtx, RoundApi, RoundItem } from '@/ui';
-import { groupOpen, line, norm, onResetCache, sayWord } from './data';
+import { groupOpen, line, norm, onResetCache, sayWord, wordClip } from './data';
 import { Speaker, tapEl, useAuto, useLater } from './common';
 import { playHighlighted, tokensOf } from './speech';
 import './reading.css';
@@ -104,8 +104,8 @@ function Order(p: { round: RoundApi<SQ>; q: Extract<SQ, { form: 'order' }> }) {
   const need = toks[placed.length];
   const tap = (tile: { key: string; t: string }): void => {
     if (round.locked || placed.indexOf(tile.key) >= 0 || !need) return;
-    void sayWord(tile.t);
     if (tile.t === need.t) {
+      void sayWord(tile.t);
       const np = placed.concat([tile.key]);
       setPlaced(np);
       audio.fx('pop');
@@ -114,7 +114,11 @@ function Order(p: { round: RoundApi<SQ>; q: Extract<SQ, { form: 'order' }> }) {
           void playHighlighted('s/' + q.s.id, q.s.t, (i) => setLit(i), () => !alive()).then(() => { if (alive()) round.answer(true); });
         }, 300);
       }
-    } else round.answer(false, tile.key);
+    } else {
+      const clip = wordClip(tile.t);
+      if (clip) round.answer(false, tile.key, clip);
+      else { void sayWord(tile.t); round.answer(false, tile.key); }
+    }
   };
   const glowKey = round.phase === 'reveal' && need ? (q.tiles.find((x) => placed.indexOf(x.key) < 0 && x.t === need.t) || { key: '' }).key : '';
   const auto = async (): Promise<void> => {
@@ -149,23 +153,25 @@ function Order(p: { round: RoundApi<SQ>; q: Extract<SQ, { form: 'order' }> }) {
 function Pick(p: { round: RoundApi<SQ>; q: Extract<SQ, { form: 'pick' }> }) {
   const { round, q } = p;
   const [lit, setLit] = useState(-1);
+  const [done, setDone] = useState(false);
+  const doneRef = useRef(false);
   const { alive } = useLater();
   const rk = q.options.find((o) => o.right);
   if (rk && round.rightKey !== rk.key) round.setRightKey(rk.key);
   const pick = (o: ChoiceOption): void => {
-    if (round.locked) return;
+    if (round.locked || doneRef.current) return;
     if (!o.right) { round.answer(false, o.key); return; }
     // right: the whole sentence is read aloud first, then the round goes on
+    doneRef.current = true;
     round.setRightKey(o.key);
-    void playHighlighted('s/' + q.s.id, q.s.t, (i) => setLit(i), () => !alive()).then(() => { if (alive()) round.answer(true, o.key); });
     setDone(true);
+    void playHighlighted('s/' + q.s.id, q.s.t, (i) => setLit(i), () => !alive()).then(() => { if (alive()) round.answer(true, o.key); });
   };
-  const [done, setDone] = useState(false);
   return (
     <div class="rd-sentpick">
       <div class="rd-sent-top">
-        <SentenceText text={q.s.t} lit={lit} onWord={(w) => { void sayWord(w); }} />
-        <Speaker onTap={() => { void audio.play('s/' + q.s.id); }} label="Lees de zin voor" />
+        <SentenceText text={q.s.t} lit={lit} onWord={(w) => { if (!doneRef.current) void sayWord(w); }} />
+        <Speaker onTap={() => { if (!doneRef.current) void audio.play('s/' + q.s.id); }} label="Lees de zin voor" />
       </div>
       <div class="rb-choices cols-4 rd-sent-opts">
         {q.options.map((o) => {
@@ -187,7 +193,7 @@ function Sentences(props: GameProps) {
   const q = round.q;
   return (
     <GameFrame round={round as RoundApi<unknown>} title="Zinnen" theme="rb-bg-reading">
-      {q.form === 'pick' ? <Pick round={round} q={q} /> : <Order round={round} q={q} />}
+      {q.form === 'pick' ? <Pick key={round.index} round={round} q={q} /> : <Order key={round.index} round={round} q={q} />}
     </GameFrame>
   );
 }

@@ -53,9 +53,12 @@ function PatternBoard(p: { round: RoundApi<PatternQ>; q: PatternQ }) {
               aria-label={o.cell.kind === 'pic' ? o.cell.thing.label : String(o.cell.val)}
               onClick={() => {
                 if (r.locked) return;
-                if (o.cell.kind === 'num') void audio.play('n/' + o.cell.val);
-                else audio.fx('tap');
-                r.answer(o.right, o.key);
+                if (o.cell.kind === 'num') {
+                  r.answer(o.right, o.key, 'n/' + o.cell.val);
+                } else {
+                  audio.fx('tap');
+                  r.answer(o.right, o.key);
+                }
               }}
             >
               {renderCell(o.cell)}
