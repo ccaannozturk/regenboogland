@@ -529,7 +529,11 @@ try {
     for (const id of ISLANDS) {
       try {
         await tapId('island-' + id);
-        await waitTestid('island-screen-' + id, 10000);
+        try { await waitTestid('island-screen-' + id, 4000); } catch {
+          note('island ' + id + ': the first tap (right after the screen change) did nothing, tapped again');
+          await tapId('island-' + id);
+          await waitTestid('island-screen-' + id, 10000);
+        }
         await shot('b-island-' + id);
         await tapId('back');
         await waitTestid('map', 10000);
