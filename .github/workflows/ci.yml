@@ -249,9 +249,14 @@ jobs:
           - name: api36-1920x1200
             size: 1920x1200
             density: 240
+            order: letters.bigsmall
           - name: api36-1920x1200-b
             size: 1920x1200
             density: 240
+            order: reverse
+          - name: api36-1280x800
+            size: 1280x800
+            density: 160
           - name: api36-1340x800
             size: 1340x800
             density: 213
@@ -300,6 +305,7 @@ jobs:
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         env:
           WM_SIZE: ${{ matrix.size }}
+          GAMES_ORDER: ${{ matrix.order }}
           WM_DENSITY: ${{ matrix.density }}
           APK_OLD: ${{ runner.temp }}/real-1.0.0.apk
           APK_NEW: ${{ runner.temp }}/real-1.0.1.apk

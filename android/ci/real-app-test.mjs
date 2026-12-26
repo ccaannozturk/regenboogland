@@ -513,6 +513,8 @@ try {
     check('a.profile-saved', p.ls && p.ls.welcomed === true, JSON.stringify(p.ls));
     games = await ev('window.__games');
     check('a.games-registered', Array.isArray(games) && games.length >= 40, 'games: ' + (games ? games.length : 0));
+    if (E.GAMES_ORDER === 'reverse') games = games.slice().reverse();
+    else if (E.GAMES_ORDER) games = games.filter((g) => g.id === E.GAMES_ORDER).concat(games.filter((g) => g.id !== E.GAMES_ORDER));
     if (GAMES_LIMIT) games = games.slice(0, GAMES_LIMIT);
   });
   if (!games.length) {
