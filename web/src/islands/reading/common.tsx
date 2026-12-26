@@ -70,7 +70,7 @@ export function WordChoices(p: { round: RoundApi<unknown>; options: WordOpt[]; o
         const state = r.glowing(o.key) ? 'glow' : r.phase === 'success' && o.right ? 'right' : wrong ? 'dim' : 'idle';
         return (
           <button key={o.key} type="button" class={'rd-wtile rb-read is-' + state} data-answer={o.right ? 'right' : 'wrong'} disabled={state === 'dim'}
-            onClick={() => { if (r.locked) return; if (o.say) void audio.play(o.say); r.answer(o.right, o.key); if (p.onPick) p.onPick(o); }}>
+            onClick={() => { if (r.locked) return; r.answer(o.right, o.key, o.say); if (p.onPick) p.onPick(o); }}>
             {o.text}
           </button>
         );

@@ -29,7 +29,7 @@ function Baskets(props: GameProps) {
       <SortBoard round={round as RoundApi<unknown>} mode="sort" cls={'lt-baskets is-' + q.pos}
         items={q.items.map((i) => ({ id: i.id, bin: i.basket, pic: i.word.pic, say: 'w/' + i.word.w }))}
         bins={q.baskets.map((g) => ({ id: g, label: g, say: 'ph/' + g }))}
-        onPlaced={(it, b) => { void audio.playAll(['w/' + it.id, 'ph/' + b.id]); }} />
+        onPlaced={(it, b, last) => { if (!last) void audio.playAll(['w/' + it.id, 'ph/' + b.id]); }} />
     </GameFrame>
   );
 }

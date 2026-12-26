@@ -73,10 +73,8 @@ function Shadow(props: GameProps) {
 
   const pick = (key: string, right: boolean, word: Word): void => {
     if (round.locked) return;
-    if (q.mode !== 'pickShadow' || right) {
-      void audio.play('w/' + word.w);
-    }
-    round.answer(right, key);
+    const say = q.mode !== 'pickShadow' || right ? 'w/' + word.w : undefined;
+    round.answer(right, key, say);
   };
 
   const stageCls = 'wo-sh-stage'

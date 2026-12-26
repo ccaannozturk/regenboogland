@@ -162,9 +162,9 @@ export function drumHit(when?: number, accent = false): void {
 }
 
 /** a soft wooden tick for the count-in and the pulse */
-export function tick(when?: number, strong = false): void {
+export function tick(when?: number, strong = false): Voice {
   const b = getBuses();
-  if (!b || env.mute) return;
+  if (!b || env.mute) return NONE;
   const { ctx, fx } = b;
   if (ctx.state !== 'running') void ctx.resume();
   const t0 = when !== undefined ? when : ctx.currentTime + 0.003;
@@ -176,6 +176,16 @@ export function tick(when?: number, strong = false): void {
   g.gain.linearRampToValueAtTime(0.28, t0 + 0.002);
   g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.06);
   o.connect(g); g.connect(fx); o.start(t0); o.stop(t0 + 0.08);
+  return {
+    stop() {
+      try {
+        g.gain.cancelScheduledValues(0);
+        g.gain.setValueAtTime(0.0001, ctx.currentTime);
+        g.disconnect();
+        o.stop(ctx.currentTime);
+      } catch { /* already stopped or ended */ }
+    },
+  };
 }
 
 /** high bell-like blink for "listen" examples: pitch tones in the first game */

@@ -240,6 +240,20 @@ describe('first and last sound', () => {
     expect(bad.slice(0, 5)).toEqual([]);
     if (level >= 3) expect(forms.size).toBeGreaterThanOrEqual(4);
   });
+  it('lastGrapheme excludes unstressed multi-syllable -en endings and keeps monosyllables', () => {
+    for (const w of ['pen', 'den']) {
+      const entry = content.word(w) as RW | undefined;
+      expect(entry, w).toBeTruthy();
+      expect(lastGrapheme(entry as RW), w).toBe('n');
+    }
+    const ben: RW = { w: 'ben', g: ['b', 'e', 'n'], syl: ['ben'], pic: 'ben', theme: [], group: 2 };
+    expect(lastGrapheme(ben)).toBe('n');
+    for (const w of ['dansen', 'vissen', 'rennen', 'kijken', 'fietsen', 'varken', 'kuiken', 'knuffelen', 'schrijven', 'tankwagen']) {
+      const entry = content.word(w) as RW | undefined;
+      expect(entry, w).toBeTruthy();
+      expect(lastGrapheme(entry as RW), w).toBeNull();
+    }
+  });
 });
 
 describe('blend', () => {

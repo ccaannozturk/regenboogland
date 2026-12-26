@@ -1,6 +1,5 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import './music.css';
-import { audio } from '@/audio';
 import { env } from '@/core/env';
 import type { Rng } from '@/core/rng';
 import type { GameDef, GameProps } from '@/core/types';
@@ -117,9 +116,14 @@ function Listen(props: GameProps) {
   });
   const q = round.q;
   const handle = useRef<{ stop(): void } | null>(null);
+  const waitTimer = useRef(0);
   const [heard, setHeard] = useState(0);
   const [chosen, setChosen] = useState<string>('');
-  const busy = useRef(false);
+
+  useEffect(() => () => {
+    if (handle.current) { handle.current.stop(); handle.current = null; }
+    window.clearTimeout(waitTimer.current);
+  }, []);
 
   const play = async (): Promise<void> => {
     if (handle.current) handle.current.stop();
@@ -138,21 +142,19 @@ function Listen(props: GameProps) {
       handle.current = playSequence(soundNotes(s), s.inst);
     }
     setHeard((n) => n + 1);
-    await new Promise<void>((r) => setTimeout(r, env.fast ? 20 : soundSeconds(s) * 1000));
+    await new Promise<void>((r) => {
+      window.clearTimeout(waitTimer.current);
+      waitTimer.current = window.setTimeout(r, env.fast ? 20 : soundSeconds(s) * 1000);
+    });
   };
   const ask = useAfterAsk(round, play);
 
   const tap = (o: ListenOpt): void => {
-    if (round.locked || busy.current) return;
-    busy.current = true;
+    if (round.locked) return;
     ask.cancel();
-    if (handle.current) handle.current.stop();
+    if (handle.current) { handle.current.stop(); handle.current = null; }
     setChosen(o.key);
-    void (async () => {
-      await audio.play(o.say);
-      busy.current = false;
-      judge(round, o.right, o.key);
-    })();
+    judge(round, o.right, o.key, o.say);
   };
 
   return (

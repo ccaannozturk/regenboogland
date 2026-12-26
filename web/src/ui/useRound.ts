@@ -11,6 +11,18 @@ import type { GameProps, IslandId, ItemResult } from '@/core/types';
 
 export type Phase = 'ask' | 'nudge' | 'reveal' | 'success' | 'done';
 
+/** Active spoken line from useRound; replaced on every question, nudge, reveal, replay, success, done, exit or unmount. */
+export interface RoundSpeech {
+  /** Monotonic id of the latest speech (incremented whenever speech changes or is cancelled). */
+  id: number;
+  /** What started this speech. */
+  kind: 'ask' | 'nudge' | 'reveal' | 'say' | 'success' | 'done' | 'none';
+  /** Resolves when the speech ends (immediately if there is no clip, no TTS, env.mute, or env.fast). */
+  done: Promise<void>;
+  /** True while this speech is still the active one (not cut off by a newer speech, answer, replay, exit or unmount). */
+  live(): boolean;
+}
+
 /** One question. `q` is your own data for rendering. */
 export interface RoundItem<Q> {
   /** mastery item id, e.g. 'gr:m' or 'word:kat' */
@@ -66,8 +78,12 @@ export interface RoundApi<Q> {
   summary: RoundSummary | null;
   /** correct answer shown glowing? Use for custom answer elements: `r.glowing(key)` */
   glowing(key: string): boolean;
-  /** Report an answer. `key` identifies the tapped option (to dim wrong ones). Returns what happened. */
-  answer(ok: boolean, key?: string): 'success' | 'nudge' | 'reveal' | 'ignored';
+  /**
+   * Report an answer. `key` identifies the tapped option (to dim wrong ones).
+   * `say` is the audio id of the option the child tapped; it is spoken first, then the coach line.
+   * Returns what happened, or `'ignored'` if locked, finished, or unmounted.
+   */
+  answer(ok: boolean, key?: string, say?: string): 'success' | 'nudge' | 'reveal' | 'ignored';
   /** Replay the instruction. */
   replay(): void;
   /** Frame buttons */
@@ -76,6 +92,8 @@ export interface RoundApi<Q> {
   /** register the right answer key for glow (ChoiceGrid does it) */
   setRightKey(k: string): void;
   rightKey: string | undefined;
+  /** latest spoken prompt from useRound (replaced on every question, nudge, reveal, replay, answer, exit and unmount) */
+  speech: RoundSpeech;
   /** set by the game to tell the frame what to look like: 'think' etc. is automatic; this is for extra reactions */
   mood: 'idle' | 'happy' | 'think' | 'cheer';
 }
@@ -115,11 +133,51 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
   st.current.cur = cur;
   const lockedRef = useRef(false);
   const cheer = useRef(0);
+  const speechSeq = useRef(0);
+  const speechRef = useRef<RoundSpeech>({ id: 0, kind: 'none', done: Promise.resolve(), live: () => false });
+  const [, setSpeechTick] = useState(0);
+
+  const setP = (p: Phase): void => { st.current.phase = p; setPhase(p); };
+
+  const stopSpeech = (): void => {
+    speechSeq.current += 1;
+    speechRef.current = { id: speechSeq.current, kind: 'none', done: Promise.resolve(), live: () => false };
+    audio.stop();
+  };
+
+  const beginSpeech = (kind: RoundSpeech['kind'], ids: string[], delayMs = 0): Promise<void> => {
+    const id = ++speechSeq.current;
+    if (ids.length || delayMs > 0 || kind === 'success' || kind === 'done' || kind === 'none') {
+      audio.stop();
+    }
+    const done = (async (): Promise<void> => {
+      if (delayMs > 0) {
+        await wait(delayMs);
+        if (!st.current.alive || speechSeq.current !== id) return;
+        if (kind === 'nudge') {
+          if (st.current.phase !== 'nudge') return;
+          setP('ask');
+        }
+      }
+      if (!st.current.alive || speechSeq.current !== id) return;
+      if (ids.length) await audio.playAll(ids);
+    })();
+    speechRef.current = {
+      id,
+      kind,
+      done,
+      live: () => st.current.alive && speechSeq.current === id,
+    };
+    setSpeechTick(id);
+    return done;
+  };
 
   const speakItem = useCallback((withIntro: boolean) => {
+    if (!st.current.alive || st.current.phase === 'done' || st.current.phase === 'success') return;
+    if (st.current.phase === 'nudge') setP('ask');
     const say = st.current.cur.say || [];
     const ids = withIntro && o.intro ? o.intro.concat(say) : say;
-    if (ids.length) void audio.playAll(ids);
+    void beginSpeech('ask', ids);
     // decode the next question's clips while this one plays is the game's job via audio.prefetch
   }, []);
 
@@ -129,12 +187,15 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
     rightKeyRef.current = cur.rightKey;
     speakItem(index === 0);
   }, [index]);
-  useEffect(() => () => { st.current.alive = false; audio.stop(); }, []);
+  useEffect(() => {
+    st.current.alive = true;
+    return () => { st.current.alive = false; stopSpeech(); };
+  }, []);
 
-  const setP = (p: Phase): void => { st.current.phase = p; setPhase(p); };
-
-  const nextOrFinish = async (): Promise<void> => {
-    await wait(env.fast ? 5 : 1100);
+  const nextOrFinish = async (speech?: Promise<void>): Promise<void> => {
+    if (env.fast) await wait(5);
+    else if (speech) await Promise.race([Promise.all([wait(1100), speech]), wait(4000)]);
+    else await wait(1100);
     if (!st.current.alive) return;
     const done = st.current.results.length >= total;
     if (done) {
@@ -144,7 +205,7 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
       setMood('cheer');
       setP('done');
       audio.fx('fanfare');
-      void audio.playAll(['v/coach.done']);
+      void beginSpeech('done', ['v/coach.done']);
       return;
     }
     const i = st.current.results.length;
@@ -157,9 +218,9 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
     setCur(nxt); setIndex(i); setP('ask');
   };
 
-  const answer = (ok: boolean, key?: string): 'success' | 'nudge' | 'reveal' | 'ignored' => {
+  const answer = (ok: boolean, key?: string, say?: string): 'success' | 'nudge' | 'reveal' | 'ignored' => {
     const s = st.current;
-    if (lockedRef.current || s.phase === 'done' || s.phase === 'success') return 'ignored';
+    if (!s.alive || lockedRef.current || s.phase === 'done' || s.phase === 'success') return 'ignored';
     if (ok) {
       lockedRef.current = true;
       const m = s.misses;
@@ -170,8 +231,9 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
       setMood('cheer');
       audio.fx('success');
       cheer.current = (cheer.current + 1) % 6;
-      void audio.playAll(['v/coach.cheer' + (cheer.current + 1)]);
-      void nextOrFinish();
+      const cheerId = 'v/coach.cheer' + (cheer.current + 1);
+      const speech = beginSpeech('success', say ? [say, cheerId] : [cheerId]);
+      void nextOrFinish(speech);
       return 'success';
     }
     s.misses += 1;
@@ -188,12 +250,8 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
       setMood('think');
       brief();
       audio.fx('nudge');
-      void (async () => {
-        await wait(120);
-        if (!st.current.alive || st.current.phase !== 'nudge') return;
-        setP('ask');
-        void audio.playAll(['v/coach.nudge'].concat(st.current.cur.say || []));
-      })();
+      const head = say ? [say, 'v/coach.nudge'] : ['v/coach.nudge'];
+      void beginSpeech('nudge', head.concat(st.current.cur.say || []), 120);
       return 'nudge';
     }
     if (s.misses === 2) {
@@ -201,10 +259,11 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
       setMood('think');
       brief();
       audio.fx('nudge');
-      void audio.playAll(['v/coach.reveal']);
+      void beginSpeech('reveal', say ? [say, 'v/coach.reveal'] : ['v/coach.reveal']);
       return 'reveal';
     }
     audio.fx('nudge');
+    void beginSpeech('say', say ? [say] : []);
     force((n) => n + 1);
     return 'reveal';
   };
@@ -212,11 +271,11 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
   const finish = (): void => {
     const sm = summary;
     if (!sm) return;
-    audio.stop();
+    stopSpeech();
     o.onDone({ stars: sm.stars, items: st.current.results });
   };
   const exit = (): void => {
-    audio.stop();
+    stopSpeech();
     const s = st.current;
     if (!s.finished && s.results.length) {
       recordResults(s.results);
@@ -231,6 +290,7 @@ export function useRound<Q>(o: UseRoundOpts<Q>): RoundApi<Q> {
     locked: phase === 'success' || phase === 'done' || lockedRef.current,
     rightKey: rightKeyRef.current,
     setRightKey: (k) => { rightKeyRef.current = k; },
+    speech: speechRef.current,
     glowing: (key) => (st.current.phase === 'reveal' || phase === 'reveal') && rightKeyRef.current === key,
     answer,
     replay: () => speakItem(false),

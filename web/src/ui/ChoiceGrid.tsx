@@ -1,4 +1,3 @@
-import { audio } from '@/audio';
 import { PictureCard } from './PictureCard';
 import { Tile } from './Tile';
 import type { RoundApi } from './useRound';
@@ -45,8 +44,7 @@ export function ChoiceGrid(p: ChoiceGridProps) {
         const state = r.glowing(o.key) ? 'glow' : r.phase === 'success' && o.right ? 'right' : wrong ? 'dim' : 'idle';
         const tap = (): void => {
           if (r.locked) return;
-          if (o.say) void audio.play(o.say);
-          r.answer(o.right, o.key);
+          r.answer(o.right, o.key, o.say);
           if (p.onPick) p.onPick(o);
         };
         const ans = o.right ? 'right' : 'wrong';

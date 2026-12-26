@@ -71,7 +71,8 @@
 .lt-bs .lt-sb-minitext { color: var(--pink-dark); font-size: calc(var(--u) * 0.9); margin-top: calc(var(--u) * 0.05); }
 .lt-bs .lt-sb-item { width: calc(var(--u) * 1.7); height: calc(var(--u) * 1.7); }
 .lt-bs .lt-sb-text { font-size: calc(var(--u) * 1.15); }
-.lt-bs .lt-sb-bins { padding-bottom: calc(var(--u) * 0.3); background: linear-gradient(0deg, transparent calc(var(--u) * 0.1), rgba(58, 42, 106, 0.25) calc(var(--u) * 0.1), rgba(58, 42, 106, 0.25) calc(var(--u) * 0.2), transparent calc(var(--u) * 0.2)); }
+.lt-bs .lt-sb-bins { position: relative; padding-bottom: calc(var(--u) * 0.3); }
+.lt-bs .lt-sb-bins::before { content: ''; position: absolute; left: 0; right: 0; bottom: calc(var(--u) * 0.1); height: calc(var(--u) * 0.1); background: rgba(58, 42, 106, 0.25); pointer-events: none; }
 .lt-bs-trein .lt-sb-bin:nth-child(5n+1) { --bsc: #d94a85; --bsd: #ff9fc4; } .lt-bs-trein .lt-sb-bin:nth-child(5n+2) { --bsc: #1b8fd6; --bsd: #9ad8ff; } .lt-bs-trein .lt-sb-bin:nth-child(5n+3) { --bsc: #1fa974; --bsd: #9eeac5; } .lt-bs-trein .lt-sb-bin:nth-child(5n+4) { --bsc: #d9741a; --bsd: #ffcd9a; } .lt-bs-trein .lt-sb-bin:nth-child(5n) { --bsc: #5238d6; --bsd: #c3b5ff; }
 .lt-bs-trein .lt-sb-bin::before, .lt-bs-trein .lt-sb-bin::after { content: ''; position: absolute; bottom: calc(var(--u) * -0.22); width: calc(var(--u) * 0.45); height: calc(var(--u) * 0.45); border-radius: 50%; background: #3a2a6a; border: calc(var(--u) * 0.08) solid #8a7bb8; z-index: 2; pointer-events: none; }
 .lt-bs-trein .lt-sb-bin::before { left: 16%; } .lt-bs-trein .lt-sb-bin::after { right: 16%; }

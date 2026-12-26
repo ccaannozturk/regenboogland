@@ -35,7 +35,8 @@ function MoneyBoard(p: { round: RoundApi<MoneyQ>; q: MoneyQ }) {
   const totalPaid = paid.reduce((acc, c) => acc + c.denom, 0);
 
   const addCoin = (d: Denom): void => {
-    if (r.locked || paidRef.current.length >= 20) return;
+    if (r.locked) return;
+    if (paidRef.current.length >= 28) { audio.fx('nudge'); return; }
     const item: PaidCoin = { uid: nextUid.current++, denom: d };
     paidRef.current = paidRef.current.concat(item);
     setPaid(paidRef.current);

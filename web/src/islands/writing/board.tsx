@@ -38,6 +38,8 @@ export interface BoardProps {
   onStroke?(i: number, glyphDone: boolean, glyph: number): void;
   onDone?(): void;
   onMiss?(kind: string): void;
+  /** free mode: a stroke started (pointerdown) */
+  onStrokeStart?(): void;
   /** free mode: a stroke was finished (number of strokes so far) */
   onInk?(count: number): void;
   apiRef?(api: BoardApi | null): void;
@@ -357,7 +359,7 @@ export function Board(pp: BoardProps) {
     if (kind === 'down') {
       S.touched = true;
       stopDemo();
-      if (p.free) { S.free.push([u]); S.ink.push([[x, y]]); drawInkRange(ctxOf(inkRef.current) as CanvasRenderingContext2D, S.ink[S.ink.length - 1], S.ink.length - 1, 0); return; }
+      if (p.free) { p.onStrokeStart && p.onStrokeStart(); S.free.push([u]); S.ink.push([[x, y]]); drawInkRange(ctxOf(inkRef.current) as CanvasRenderingContext2D, S.ink[S.ink.length - 1], S.ink.length - 1, 0); return; }
       const tr = S.tracer as Tracer;
       const idx = tr.cur;
       const ev = tr.pointerDown(u);
@@ -433,6 +435,8 @@ export function Board(pp: BoardProps) {
     el.addEventListener('pointermove', move);
     el.addEventListener('pointerup', up);
     el.addEventListener('pointercancel', up);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
     const onResize = (): void => measure();
     window.addEventListener('resize', onResize);
     // level 4: hide the guide after a short look
@@ -505,6 +509,7 @@ export function Board(pp: BoardProps) {
       S.alive = false;
       window.clearTimeout(hideT); window.clearInterval(idleT);
       el.removeEventListener('pointerdown', down); el.removeEventListener('pointermove', move); el.removeEventListener('pointerup', up); el.removeEventListener('pointercancel', up);
+      window.removeEventListener('pointerup', up); window.removeEventListener('pointercancel', up);
       window.removeEventListener('resize', onResize);
       if (S.raf) cancelAnimationFrame(S.raf);
       p.apiRef && p.apiRef(null);

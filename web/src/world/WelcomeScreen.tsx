@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
 import { wait } from '@/core/env';
 import { store, useStore } from '@/core/store';
@@ -12,20 +12,28 @@ export function WelcomeScreen() {
   const [edit, setEdit] = useState(false);
   const [name, setName] = useState(d.profile.name);
   const [party, setParty] = useState(false);
+  const alive = useRef(true);
+  const started = useRef(false);
   useEffect(() => {
-    let alive = true;
-    void (async () => { await wait(400); if (alive) { await audio.playAll(['v/welcome.1', 'v/welcome.2']); } })();
-    return () => { alive = false; audio.stop(); };
+    alive.current = true;
+    void (async () => { await wait(400); if (alive.current && !started.current) { await audio.playAll(['v/welcome.1', 'v/welcome.2']); } })();
+    return () => { alive.current = false; audio.stop(); };
   }, []);
   const start = async (): Promise<void> => {
+    if (started.current) return;
+    started.current = true;
     const n = name.trim().slice(0, 14) || 'Mila';
-    store.update((x) => { x.profile.name = n; x.profile.welcomed = true; });
-    await store.flush();
+    store.update((x) => { x.profile.name = n; });
     setParty(true);
     setStep(1);
     audio.fx('fanfare');
     await audio.playAll(['v/name.hi', '@name', 'v/welcome.3']);
+    if (!alive.current) return;
     await wait(300);
+    if (!alive.current) return;
+    store.update((x) => { x.profile.welcomed = true; });
+    await store.flush();
+    if (!alive.current) return;
     nav.reset({ name: 'map' });
   };
   return (

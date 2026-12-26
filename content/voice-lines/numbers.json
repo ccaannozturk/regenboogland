@@ -14,6 +14,7 @@
   { "id": "numbers.feed.ask1", "text": "Geef Sparky precies" },
   { "id": "numbers.feed.ask2", "text": "Sparky wil precies" },
   { "id": "numbers.feed.ask3", "text": "Leg voor Sparky neer:" },
+  { "id": "numbers.feed.carrot", "text": "wortel!" },
   { "id": "numbers.feed.carrots", "text": "wortels!" },
 
   { "id": "numbers.line.intro", "text": "Kijk naar de getallenlijn!" },

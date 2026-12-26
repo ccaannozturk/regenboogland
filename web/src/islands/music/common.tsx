@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
-import { audio } from '@/audio';
-import { env } from '@/core/env';
 import { useStore } from '@/core/store';
 import type { Rng } from '@/core/rng';
 import type { RoundApi } from '@/ui';
@@ -22,41 +20,41 @@ export function useNotes(fn: (e: NoteEvent) => void): void {
 }
 
 /** report an answer. The app plays feedback sounds, so the microphone must not hear them as notes. */
-export function judge(round: RoundApi<unknown>, ok: boolean, key?: string): string {
+export function judge(round: RoundApi<unknown>, ok: boolean, key?: string, say?: string): string {
   pianoInput.suppress(ok ? 2200 : 1600);
-  return round.answer(ok, key);
+  return round.answer(ok, key, say);
 }
 
 /**
- * Run `fn` once for every question (and again after a nudge), after the spoken instruction ended. Returns a cancel
- * function. Used for "listen to this sound" parts: the instruction plays first, then the sound, then the child answers.
+ * Run `fn` once after each question or nudge speech from `useRound` really ends (and never if that speech was cut off
+ * by a newer speech, an answer, a replay, or leaving). Used for "listen to this sound" parts: `useRound` speaks first,
+ * then the sound plays, then the child answers.
  */
 export function useAfterAsk(round: RoundApi<unknown>, run: () => Promise<void> | void, deps: unknown[] = []): { replay(): void; cancel(): void } {
   const gen = useRef(0);
   const alive = useRef(true);
   const runRef = useRef(run);
   runRef.current = run;
-  const go = (lead: string[]): void => {
+  const roundRef = useRef(round);
+  roundRef.current = round;
+  useEffect(() => {
+    alive.current = true;
+    return () => { alive.current = false; gen.current++; };
+  }, []);
+  const s = round.speech;
+  useEffect(() => {
     const my = ++gen.current;
+    if (s.kind !== 'ask' && s.kind !== 'nudge') return;
+    pianoInput.suppressWhile(s.done);
     void (async () => {
-      const ids = lead.concat(round.cur.say || []);
-      const t0 = Date.now();
-      if (ids.length) {
-        const p = audio.playAll(ids);
-        pianoInput.suppressWhile(p);
-        await p;
-      }
-      // a tap or a new question cancelled the voice: do not play on top of that
-      if (my !== gen.current || !alive.current) return;
-      if (!env.fast && Date.now() - t0 < 120 && ids.length && !env.mute) return;
+      await s.done;
+      // a newer speech, a tap, a replay, or leaving cancelled this speech: do not play on top of that
+      if (my !== gen.current || !alive.current || !s.live()) return;
       await runRef.current();
     })();
-  };
-  useEffect(() => { alive.current = true; go([]); return () => { alive.current = false; gen.current++; }; }, [round.index]);
-  // after a nudge the voice repeats the instruction: play the sound again as well
-  useEffect(() => { if (round.misses > 0 && round.phase !== 'reveal') go(['v/coach.nudge']); }, [round.misses]);
+  }, [s.id]);
   void deps;
-  return { replay: () => go([]), cancel: () => { gen.current++; } };
+  return { replay: () => { roundRef.current.replay(); }, cancel: () => { gen.current++; } };
 }
 
 /** a RoundApi whose replay button also plays the sound of the question */

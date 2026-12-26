@@ -281,19 +281,61 @@ class Store {
 
   /** Replace everything with an exported file. Returns an error text, or '' when fine. Nothing is touched when it fails. */
   async importJson(text: string): Promise<string> {
-    let o: { app?: string; data?: unknown; recordings?: Record<string, { ms: number; at: number; mime: string; b64: string }>; gallery?: GalleryItem[] };
+    let o: { app?: unknown; data?: unknown; recordings?: unknown; gallery?: unknown };
     try { o = JSON.parse(text); } catch { return 'Dit is geen geldig bestand.'; }
-    if (!o || o.app !== 'regenboogland') return 'Dit bestand hoort niet bij Regenboogland.';
+    if (!o || typeof o !== 'object' || o.app !== 'regenboogland') return 'Dit bestand hoort niet bij Regenboogland.';
     const d = migrate(o.data);
     if (!d) return 'De voortgang in dit bestand is niet te lezen.';
+
+    const decodedRecs: { id: string; blob: Blob; ms: number }[] = [];
+    if (o.recordings !== undefined && o.recordings !== null) {
+      if (typeof o.recordings !== 'object' || Array.isArray(o.recordings)) {
+        return 'De opnames in dit bestand zijn niet te lezen.';
+      }
+      const recs = o.recordings as Record<string, unknown>;
+      for (const id of Object.keys(recs)) {
+        const r = recs[id] as { ms?: unknown; mime?: unknown; b64?: unknown } | null;
+        if (!r || typeof r !== 'object' || typeof r.b64 !== 'string' || typeof r.ms !== 'number' || !isFinite(r.ms) || r.ms < 0) {
+          return 'De opnames in dit bestand zijn niet te lezen.';
+        }
+        if (r.mime !== undefined && typeof r.mime !== 'string') {
+          return 'De opnames in dit bestand zijn niet te lezen.';
+        }
+        let blob: Blob;
+        try {
+          blob = base64ToBlob(r.b64, r.mime || '');
+        } catch {
+          return 'De opnames in dit bestand zijn beschadigd.';
+        }
+        decodedRecs.push({ id, blob, ms: r.ms });
+      }
+    }
+
+    const decodedGallery: GalleryItem[] = [];
+    if (o.gallery !== undefined && o.gallery !== null) {
+      if (!Array.isArray(o.gallery)) {
+        return 'De galerij in dit bestand is niet te lezen.';
+      }
+      for (const item of o.gallery) {
+        const g = item as Partial<GalleryItem> | null;
+        if (!g || typeof g !== 'object' || typeof g.id !== 'string' || !g.id || typeof g.kind !== 'string' || typeof g.label !== 'string' || typeof g.png !== 'string' || typeof g.at !== 'number' || !isFinite(g.at)) {
+          return 'De galerij in dit bestand is niet te lezen.';
+        }
+        decodedGallery.push({ id: g.id, kind: g.kind, label: g.label, png: g.png, at: g.at });
+      }
+    }
+
     this.data = d;
     this.dirty = true;
     await this.clearRecordings();
-    for (const id of Object.keys(o.recordings || {})) {
-      const r = (o.recordings as Record<string, { ms: number; at: number; mime: string; b64: string }>)[id];
-      await this.saveRecording(id, base64ToBlob(r.b64, r.mime), r.ms);
+    for (const r of decodedRecs) {
+      await this.saveRecording(r.id, r.blob, r.ms);
     }
-    for (const g of o.gallery || []) await this.addGallery(g);
+    if (o.gallery !== undefined && o.gallery !== null) {
+      for (const old of this.gallery) await idbDel('gallery', old.id);
+      this.gallery = [];
+      for (let i = decodedGallery.length - 1; i >= 0; i--) await this.addGallery(decodedGallery[i]);
+    }
     await this.flush();
     this.emit();
     return '';

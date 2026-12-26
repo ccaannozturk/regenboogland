@@ -5,6 +5,7 @@ import { getProgress } from '@/core/progress';
 import { usableWords, grItem, wordItem } from '@/core/lexicon';
 import type { GameDef, GameProps, ProgressView, Word } from '@/core/types';
 import { BigButton, GameFrame, Pic, useRound } from '@/ui';
+import type { MakeCtx, RoundItem } from '@/ui';
 import { Board } from './board';
 import type { BoardApi } from './board';
 import { GalleryButton, line, Speaker, useAuto } from './common';
@@ -31,6 +32,39 @@ function freeSpec(letters: string[]): { spec: BoardSpec; dx: number; lay: BoardS
   return { spec: { ...lay, strokes: [], owner: [], w, count: 0 }, dx: (w - lay.w) / 2, lay };
 }
 
+export function hearPool(p: ProgressView, level: number): { kind: 'letter' | 'grapheme'; pool: string[] } {
+  const letters1 = singleLetters(p);
+  const di = digraphs(p);
+  if (level === 2 && di.length) {
+    return { kind: 'grapheme', pool: di.length >= 3 ? di : di.concat(letters1) };
+  }
+  return { kind: 'letter', pool: letters1.length ? letters1 : ['i', 'k', 'm', 's'] };
+}
+
+/** One question. Exported for the unit tests. */
+export function makeHear(p: ProgressView, ctx: MakeCtx): RoundItem<HQ> {
+  const level = ctx.level;
+  const f = ctx.focus();
+  if (level >= 3 && writableWords(p, level >= 4 ? 6 : 4).length) {
+    const pool = writableWords(p, level >= 4 ? 6 : 4, level >= 4 ? 4 : 3);
+    const base = pool.length ? pool : writableWords(p, 6);
+    const fw = f && f.indexOf('word:') === 0 ? base.filter((w) => wordItem(w) === f)[0] : undefined;
+    const w = fw || ctx.fresh(base, 'hear.word', (x) => x.w);
+    return { item: wordItem(w), skill: 'spell', q: { kind: 'word', target: w.w, letters: w.w.split(''), pic: w.pic, word: w.w }, say: [line('writing.hear.askword', 3, ctx.rng), 'w/' + w.w] };
+  }
+  const { kind, pool } = hearPool(p, level);
+  const prev = ctx.taken.length ? ctx.taken[ctx.taken.length - 1].item : '';
+  const rawFg = f && f.indexOf('gr:') === 0 && pool.indexOf(f.slice(3)) >= 0 ? f.slice(3) : undefined;
+  const fg = rawFg && (grItem(rawFg) !== prev || pool.length <= 1) ? rawFg : undefined;
+  const due = p.due(pool.map(grItem), 'write').map((x) => x.slice(3));
+  const fresh = p.unseen(pool.map(grItem), 'write').map((x) => x.slice(3));
+  const raw = due.length ? due : fresh.length ? fresh : pool;
+  const noRepeat = pool.length > 1 ? raw.filter((x) => grItem(x) !== prev) : raw;
+  const cands = noRepeat.length ? noRepeat : pool.length > 1 ? pool.filter((x) => grItem(x) !== prev) : pool;
+  const g = fg || ctx.fresh(cands, 'hear.' + kind, (x) => x);
+  return { item: grItem(g), skill: 'write', q: { kind, target: g, letters: g.split(''), pic: undefined }, say: [line('writing.hear.ask', 3, ctx.rng), 'ph/' + g] };
+}
+
 function Hear(props: GameProps) {
   const p = getProgress();
   const api = useRef<BoardApi | null>(null);
@@ -38,26 +72,7 @@ function Hear(props: GameProps) {
   const [traceIdx, setTraceIdx] = useState(-1);
   const round = useRound<HQ>({
     gameId: 'writing.hear', rounds: props.rounds, level: props.level, focusItems: props.focusItems, onDone: props.onDone, onExit: props.onExit,
-    make: (ctx) => {
-      const level = ctx.level;
-      const letters1 = singleLetters(p);
-      const di = digraphs(p);
-      const f = ctx.focus();
-      const kind: HQ['kind'] = level >= 3 && writableWords(p, level >= 4 ? 6 : 4).length ? 'word' : level === 2 && di.length ? 'grapheme' : 'letter';
-      if (kind === 'word') {
-        const pool = writableWords(p, level >= 4 ? 6 : 4, level >= 4 ? 4 : 3);
-        const base = pool.length ? pool : writableWords(p, 6);
-        const fw = f && f.indexOf('word:') === 0 ? base.filter((w) => wordItem(w) === f)[0] : undefined;
-        const w = fw || ctx.fresh(base, 'hear.word', (x) => x.w);
-        return { item: wordItem(w), skill: 'spell', q: { kind, target: w.w, letters: w.w.split(''), pic: w.pic, word: w.w }, say: [line('writing.hear.askword', 3, ctx.rng), 'w/' + w.w] };
-      }
-      const pool = kind === 'grapheme' ? di : letters1.length ? letters1 : ['i', 'k', 'm', 's'];
-      const fg = f && f.indexOf('gr:') === 0 && pool.indexOf(f.slice(3)) >= 0 ? f.slice(3) : undefined;
-      const due = p.due(pool.map(grItem), 'write').map((x) => x.slice(3));
-      const fresh = p.unseen(pool.map(grItem), 'write').map((x) => x.slice(3));
-      const g = fg || ctx.fresh(due.length ? due : fresh.length ? fresh : pool, 'hear.' + kind, (x) => x);
-      return { item: grItem(g), skill: 'write', q: { kind, target: g, letters: g.split(''), pic: undefined }, say: [line('writing.hear.ask', 3, ctx.rng), 'ph/' + g] };
-    },
+    make: (ctx) => makeHear(p, ctx),
   });
   const q = round.q;
   useEffect(() => () => { window.clearTimeout(timer.current); }, [round.index]);
@@ -108,7 +123,7 @@ function Hear(props: GameProps) {
           <Speaker onTap={() => round.replay()} />
         </div>
         {mode === 'free' ? (
-          <Board key={'f' + round.index} spec={fs.spec} level={4} free locked={round.locked} apiRef={(a) => { api.current = a; }} onInk={(n) => { if (n >= expected) later(); }} />
+          <Board key={'f' + round.index} spec={fs.spec} level={4} free locked={round.locked} apiRef={(a) => { api.current = a; }} onStrokeStart={() => { window.clearTimeout(timer.current); }} onInk={(n) => { if (n >= expected) later(); }} />
         ) : (
           <Board key={'t' + round.index} spec={traceSpec} level={1} locked={round.locked} apiRef={(a) => { api.current = a; }}
             onMiss={() => { void audio.fx('nudge'); }} onDone={() => round.answer(true)} />

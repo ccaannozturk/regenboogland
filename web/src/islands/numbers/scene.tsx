@@ -267,7 +267,7 @@ function pointToClock(svg: SVGSVGElement, clientX: number, clientY: number): { a
 
 export function CastleClock(p: ClockFaceProps) {
   const svgRef = useRef<SVGSVGElement | null>(null);
-  const dragging = useRef<'hour' | 'min' | null>(null);
+  const dragging = useRef<{ mode: 'hour' | 'min'; pointerId: number } | null>(null);
   const onChangeRef = useRef(p.onChange);
   onChangeRef.current = p.onChange;
   const stateRef = useRef({ hour: normHour(p.hour), minute: p.minute, allowHalf: !!p.allowHalf });
@@ -275,12 +275,12 @@ export function CastleClock(p: ClockFaceProps) {
 
   useEffect(() => {
     const move = (ev: PointerEvent): void => {
-      const mode = dragging.current;
+      const dr = dragging.current;
       const svg = svgRef.current;
-      if (!mode || !svg || !onChangeRef.current) return;
+      if (!dr || dr.pointerId !== ev.pointerId || !svg || !onChangeRef.current) return;
       const { angle } = pointToClock(svg, ev.clientX, ev.clientY);
       const cur = stateRef.current;
-      if (mode === 'min') {
+      if (dr.mode === 'min') {
         const nextMin: 0 | 30 = cur.allowHalf && angle >= 90 && angle < 270 ? 30 : 0;
         if (nextMin !== cur.minute) onChangeRef.current(cur.hour, nextMin);
       } else {
@@ -290,7 +290,9 @@ export function CastleClock(p: ClockFaceProps) {
         if (h !== cur.hour) onChangeRef.current(h, cur.minute);
       }
     };
-    const up = (): void => { dragging.current = null; };
+    const up = (ev: PointerEvent): void => {
+      if (dragging.current && dragging.current.pointerId === ev.pointerId) dragging.current = null;
+    };
     window.addEventListener('pointermove', move);
     window.addEventListener('pointerup', up);
     window.addEventListener('pointercancel', up);
@@ -309,12 +311,13 @@ export function CastleClock(p: ClockFaceProps) {
     if (!p.interactive) return;
     ev.stopPropagation();
     ev.preventDefault();
-    dragging.current = kind;
+    if (dragging.current) return;
+    dragging.current = { mode: kind, pointerId: ev.pointerId };
     try { (ev.currentTarget as Element).setPointerCapture(ev.pointerId); } catch { /* synthetic */ }
   };
 
   const tapFace = (ev: PointerEvent): void => {
-    if (!p.interactive || !svgRef.current || !p.onChange) return;
+    if (!p.interactive || dragging.current || !svgRef.current || !p.onChange) return;
     const { angle, dist } = pointToClock(svgRef.current, ev.clientX, ev.clientY);
     if (dist < 0.25) return;
     // Direct tap near bottom (6) toggles half hour when allowHalf and tapping outer ring

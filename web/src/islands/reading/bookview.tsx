@@ -125,7 +125,7 @@ export function BookView(p: Props) {
   const run = useRef(0);
   const alive = useRef(true);
   const fin = useRef(false);
-  const swipe = useRef<{ x: number; y: number } | null>(null);
+  const swipe = useRef<{ x: number; y: number; id: number } | null>(null);
   const pageOf = (k: number): number => k - 1;
 
   const stopReading = (): void => { run.current++; audio.stop(); setLit(-1); setPlaying(false); };
@@ -188,13 +188,39 @@ export function BookView(p: Props) {
   const onPageSpread = cur >= 1 && cur <= n && !flip;
   const glowNext = onPageSpread && readDone;
 
-  const down = (e: PointerEvent): void => { swipe.current = { x: e.clientX, y: e.clientY }; };
-  const up = (e: PointerEvent): void => {
-    const s = swipe.current; swipe.current = null;
-    if (!s) return;
+  const turnRef = useRef<(dir: 1 | -1) => void>(() => undefined);
+  turnRef.current = turn;
+  const stopSwipe = useRef<(() => void) | null>(null);
+  useEffect(() => () => {
+    if (stopSwipe.current) { stopSwipe.current(); stopSwipe.current = null; }
+    swipe.current = null;
+  }, []);
+
+  const finishSwipe = (e: PointerEvent, cancelled: boolean): void => {
+    const s = swipe.current;
+    if (!s || s.id !== e.pointerId) return;
+    swipe.current = null;
+    if (stopSwipe.current) { stopSwipe.current(); stopSwipe.current = null; }
+    if (cancelled) return;
     const dx = e.clientX - s.x, dy = e.clientY - s.y;
-    if (Math.abs(dx) > 70 && Math.abs(dy) < 90) turn(dx < 0 ? 1 : -1);
+    if (Math.abs(dx) > 70 && Math.abs(dy) < 90) turnRef.current(dx < 0 ? 1 : -1);
   };
+  const down = (e: PointerEvent): void => {
+    if (swipe.current) return;
+    const t = e.target as HTMLElement | null;
+    if (t && t.closest && t.closest('button')) return;
+    swipe.current = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    const onWinUp = (ev: PointerEvent): void => finishSwipe(ev, false);
+    const onWinCancel = (ev: PointerEvent): void => finishSwipe(ev, true);
+    window.addEventListener('pointerup', onWinUp);
+    window.addEventListener('pointercancel', onWinCancel);
+    stopSwipe.current = () => {
+      window.removeEventListener('pointerup', onWinUp);
+      window.removeEventListener('pointercancel', onWinCancel);
+    };
+  };
+  const up = (e: PointerEvent): void => finishSwipe(e, false);
+  const cancelSwipe = (e: PointerEvent): void => finishSwipe(e, true);
   // the automatic player jumps to the end of the book
   useEffect(() => {
     (window as unknown as { __bookJump?: () => void }).__bookJump = () => { stopReading(); setFlip(null); setCur(last); };
@@ -214,7 +240,7 @@ export function BookView(p: Props) {
         {cur > 0 ? <button type="button" class="rb-icon-btn rd-bk-prev" aria-label="Vorige bladzijde" data-testid="prev" onClick={() => turn(-1)}><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg></button> : null}
         {cur < last ? <button type="button" class={'rb-icon-btn rd-bk-next' + (glowNext ? ' is-glow' : '')} aria-label="Volgende bladzijde" data-testid="next" onClick={() => turn(1)}><svg viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.500" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg></button> : null}
 
-        <div class={'rd-bk' + (closed ? ' is-closed' : '')} onPointerDown={down} onPointerUp={up} data-testid="book">
+        <div class={'rd-bk' + (closed ? ' is-closed' : '')} onPointerDown={down} onPointerUp={up} onPointerCancel={cancelSwipe} data-testid="book">
           <div class="rd-bk-shadow" />
           <div class="rd-bk-half rd-bk-l">{faceL(leftIdx)}</div>
           <div class="rd-bk-half rd-bk-r">{faceR(rightIdx)}</div>

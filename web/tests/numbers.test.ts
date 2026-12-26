@@ -159,13 +159,26 @@ describe('Telkasteel (numbers island)', () => {
   });
 
   it('3. feed: 500+ valid questions with reachable target and n/<target> audio', () => {
+    let sawOne = false;
+    let sawMany = false;
     const n = each(3, 180, (ctx, lvl) => {
       const q = genFeed(ctx);
       expect(q.target).toBeGreaterThanOrEqual(1);
       expect(q.target).toBeLessThanOrEqual(lvl === 1 ? 5 : lvl === 2 ? 10 : 20);
       expect(q.say).toContain('n/' + q.target);
+      if (q.target === 1) {
+        expect(q.say).toContain('v/numbers.feed.carrot');
+        expect(q.say).not.toContain('v/numbers.feed.carrots');
+        sawOne = true;
+      } else {
+        expect(q.say).toContain('v/numbers.feed.carrots');
+        expect(q.say).not.toContain('v/numbers.feed.carrot');
+        sawMany = true;
+      }
     });
     expect(n).toBeGreaterThanOrEqual(500);
+    expect(sawOne).toBe(true);
+    expect(sawMany).toBe(true);
   });
 
   it('4. line: 500+ valid sequences with exact step +/-1', () => {

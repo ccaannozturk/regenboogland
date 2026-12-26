@@ -93,4 +93,23 @@ export function judgeTaps(expected: number[], taps: number[], tol: number): Judg
   return { hit, extra, offsets, ok: hit.every((h) => h) && extra === 0 };
 }
 
+/**
+ * Progressive judging for guided tries so a rhythm never repeats forever:
+ * - guidedTry <= 0: strict judgeTaps (every onset within `tol`, no extra taps).
+ * - guidedTry === 1 (first guided try, after the second miss): right when at least half of the onsets are hit within `tol`.
+ * - guidedTry >= 2 (later guided tries): right as soon as there is at least one tap.
+ * No tap at all is never right when there is at least one expected onset.
+ */
+export function judgeAttempt(expected: number[], taps: number[], tol: number, guidedTry: number): Judged {
+  const j = judgeTaps(expected, taps, tol);
+  if (guidedTry <= 0) return j;
+  if (expected.length === 0) return { ...j, ok: true };
+  if (taps.length === 0) return { ...j, ok: false };
+  if (guidedTry === 1) {
+    const hits = j.hit.filter((h) => h).length;
+    return { ...j, ok: hits * 2 >= expected.length };
+  }
+  return { ...j, ok: true };
+}
+
 export function wordText(w: Word): string { return w === 'ta' ? 'ta' : w === 'titi' ? 'ti-ti' : w === 'taa' ? 'ta-a' : 'rust'; }

@@ -180,5 +180,9 @@ export function fx(name: FxName): void {
 export function cacheStats(): { clips: number; mb: number } { return { clips: cache.count, mb: cache.bytes / 1048576 }; }
 export function setCacheBudgetMb(mb: number): void { cache.budget = mb * 1048576; }
 
+if (typeof window !== 'undefined') {
+  native.onNative('pause', () => { stop(); });
+}
+
 export const audio = { play, playAll, stop, prefetch, fx, unlock, speechText, missing: missingAudio, invalidate, clipUrl };
 export default audio;

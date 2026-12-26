@@ -117,8 +117,7 @@ function CountBoard(p: { round: RoundApi<CountQ>; q: CountQ }) {
                 disabled={wrong}
                 onClick={() => {
                   if (r.locked) return;
-                  void audio.play('n/' + o.value);
-                  r.answer(o.right, o.key);
+                  r.answer(o.right, o.key, 'n/' + o.value);
                 }}
               >
                 {o.value}

@@ -54,10 +54,12 @@ class PianoInput {
     this.suppressUntil = Math.max(this.suppressUntil, performance.now() + ms);
     if (this.tracker) this.tracker.suppress(ms / 1000);
   }
-  /** suppress until a promise ends, plus a tail */
+  private suppressSeq = 0;
+  /** suppress until a promise ends, plus a tail; only the latest call may open the microphone again */
   suppressWhile(p: Promise<unknown>, tailMs = 450): void {
     this.suppress(60000);
-    const clear = (): void => { this.suppressUntil = performance.now() + tailMs; if (this.tracker) this.tracker.suppress(tailMs / 1000); };
+    const my = ++this.suppressSeq;
+    const clear = (): void => { if (my !== this.suppressSeq) return; this.suppressUntil = performance.now() + tailMs; if (this.tracker) this.tracker.suppress(tailMs / 1000); };
     void p.then(clear, clear);
   }
 

@@ -161,10 +161,10 @@ function Pairs(p: { round: RoundApi<RQ>; q: Extract<RQ, { form: 'pairs' }> }) {
     if (round.locked) return;
     const c = q.cards.find((x) => x.key === key);
     if (!c || doneRef.indexOf(c.pair) >= 0 || key === sel) return;
-    void audio.play('w/' + c.w.w);
-    if (sel === null) { setSel(key); return; }
+    if (sel === null) { void audio.play('w/' + c.w.w); setSel(key); return; }
     const first = q.cards.find((x) => x.key === sel) as { pair: number };
     if (first.pair === c.pair) {
+      void audio.play('w/' + c.w.w);
       const nd = done.concat([c.pair]);
       setDone(nd); setSel(null);
       audio.fx('pop');
@@ -172,7 +172,7 @@ function Pairs(p: { round: RoundApi<RQ>; q: Extract<RQ, { form: 'pairs' }> }) {
     } else {
       setShake([sel, key]); setSel(null);
       later(() => setShake([]), 450);
-      round.answer(false);
+      round.answer(false, undefined, 'w/' + c.w.w);
     }
   };
   const hint = round.phase === 'reveal' ? q.cards.find((c) => done.indexOf(c.pair) < 0) : undefined;
@@ -206,8 +206,8 @@ function Chain(p: { round: RoundApi<RQ>; q: Extract<RQ, { form: 'chain' }> }) {
   const { later } = useLater();
   const pick = (o: { key: string; w: RW; ok: boolean }): void => {
     if (round.locked || placed.indexOf(o.key) >= 0) return;
+    if (!o.ok) { round.answer(false, o.key, 'w/' + o.w.w); return; }
     void audio.play('w/' + o.w.w);
-    if (!o.ok) { round.answer(false, o.key); return; }
     const np = placed.concat([o.key]);
     setPlaced(np);
     audio.fx('pop');

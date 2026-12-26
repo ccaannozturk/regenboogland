@@ -30,7 +30,7 @@ function BigSmall(props: GameProps) {
       <SortBoard round={round as RoundApi<unknown>} mode="couple" cls={'lt-bs lt-bs-' + q.variant}
         items={q.pairs.map((x) => ({ id: x.g, bin: x.g, text: x.g, say: 'ph/' + x.g }))}
         bins={q.pairs.map((x) => ({ id: x.g, label: x.cap, say: 'ph/' + x.g }))}
-        onPlaced={(it) => { void audio.play('ph/' + it.id); }} />
+        onPlaced={(it, _b, last) => { if (!last) void audio.play('ph/' + it.id); }} />
     </GameFrame>
   );
 }

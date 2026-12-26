@@ -1,4 +1,3 @@
-import { audio } from '@/audio';
 import type { GameDef, GameProps } from '@/core/types';
 import { GameFrame, Pic, useRound } from '@/ui';
 import type { RoundApi } from '@/ui';
@@ -76,8 +75,7 @@ function PlusMinBoard(p: { round: RoundApi<PlusMinQ>; q: PlusMinQ }) {
               disabled={wrong}
               onClick={() => {
                 if (r.locked) return;
-                void audio.play('n/' + o.value);
-                r.answer(o.right, o.key);
+                r.answer(o.right, o.key, 'n/' + o.value);
               }}
             >
               {o.value}

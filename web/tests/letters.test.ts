@@ -6,8 +6,10 @@ import { store } from '../src/core/store';
 import { makeRng } from '../src/core/rng';
 import { pickFresh, resetSession, soundKey } from '../src/core/variety';
 import { genBalloons, genBaskets, genBigSmall, genInword, genMeet, genMemory, genMonster, knownLetters } from '../src/islands/letters/gen';
-import { confusable, endKey, fam, hasSoundAnywhere, startKey, wordsAt } from '../src/islands/letters/kit';
+import { confusable, endKey, fam, hasSoundAnywhere, startKey, startOk, wordsAt } from '../src/islands/letters/kit';
 import type { GenCtx } from '../src/islands/letters/kit';
+import { makeSoundhunt } from '../src/islands/letters/soundhunt';
+import type { MakeCtx, RoundItem } from '../src/ui/useRound';
 import type { Word } from '../src/core/types';
 import { freshWorld } from './helpers';
 import { games } from '../src/islands/letters';
@@ -175,6 +177,42 @@ describe('letters generators', () => {
       if (knownLetters(p).length >= 5) for (const x of q.pairs) expect(knownLetters(p)).toContain(x.g);
     });
     expect(n).toBeGreaterThan(300);
+  });
+
+  it('soundhunt uses startOk, excludes sjaal and soft c, and avoids confusable pairs', () => {
+    for (const bad of ['sjaal', 'shirt', 'chocolade', 'circus', 'cirkel', 'citroen', 'yoghurt', 'xylofoon']) {
+      const w = content.word(bad);
+      if (w) expect(startOk(w), bad).toBe(false);
+    }
+    expect(wordsAt('s', 'start').some((w) => w.w === 'sjaal')).toBe(false);
+    let n = 0;
+    for (const g of [0, 5, 8, 'all'] as (number | 'all')[]) {
+      setup(g);
+      const p = getProgress();
+      for (let level = 1; level <= 3; level++) {
+        resetSession();
+        const taken: RoundItem<unknown>[] = [];
+        for (let i = 0; i < N; i++) {
+          const rng = makeRng(2000 * level + i + 11);
+          const ctx: MakeCtx = { rng, level, index: i % 4, total: 6, taken, focus: () => undefined, fresh: (c, f, id) => pickFresh(c, f, id, rng) };
+          const it = makeSoundhunt(p, ctx);
+          taken.push(it as RoundItem<unknown>);
+          const q = it.q;
+          expect(q.options.filter((o) => o.right).length).toBe(1);
+          const picWords = q.options.filter((o) => !!o.pic).map((o) => content.word(o.key) as Word);
+          expect(noPairConfusable(picWords)).toBe(true);
+          for (const o of q.options) {
+            if (!o.pic) continue;
+            const w = content.word(o.key) as Word;
+            expect(startOk(w), w.w).toBe(true);
+            expect(w.w).not.toBe('sjaal');
+            if (!o.right) expect(startKey(w)).not.toBe(fam(q.g, 'start'));
+          }
+          n++;
+        }
+      }
+    }
+    expect(n).toBeGreaterThan(100);
   });
 
   it('no game crashes or reports itemsFor with only group Start open, and ids are unique', () => {

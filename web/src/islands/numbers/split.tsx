@@ -1,4 +1,3 @@
-import { audio } from '@/audio';
 import type { GameDef, GameProps } from '@/core/types';
 import { GameFrame, useRound } from '@/ui';
 import type { RoundApi } from '@/ui';
@@ -82,8 +81,7 @@ function SplitBoard(p: { round: RoundApi<SplitQ>; q: SplitQ }) {
               disabled={wrong}
               onClick={() => {
                 if (r.locked) return;
-                void audio.play('n/' + o.value);
-                r.answer(o.right, o.key);
+                r.answer(o.right, o.key, 'n/' + o.value);
               }}
             >
               {o.value}

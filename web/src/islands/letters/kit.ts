@@ -32,7 +32,7 @@ const SINGLE_VOWEL = ['a', 'e', 'i', 'o', 'u'];
 const VOWEL_G = ['a', 'e', 'i', 'o', 'u', 'y', 'aa', 'ee', 'oo', 'uu', 'ie', 'oe', 'eu', 'ui', 'ij', 'ei', 'au', 'ou'];
 const NO_START = ['c', 'q', 'x', 'y', 'ch'];
 /** words where a letter does not sound as the letter says (sj, ks, schwa...) */
-const SJ = ['shirt', 'chocolade', 'douche', 'parachute'];
+const SJ = ['shirt', 'chocolade', 'douche', 'parachute', 'sjaal'];
 /** c-words that start with the k sound */
 const K_C = ['cactus', 'cadeau', 'camera', 'computer', 'clown', 'croissant', 'cupcake'];
 const PREFIX = ['ge', 'be', 'ver', 'ont', 'her', 'er'];
@@ -273,7 +273,7 @@ export function useDrag(opts: DragOpts): (id: string) => { onPointerDown: (e: Po
   useEffect(() => () => { if (stop.current) stop.current(); }, []);
   return (id: string) => ({
     onPointerDown: (e: PointerEvent) => {
-      if (!o.current.canDrag(id) || (e.button !== undefined && e.button > 0)) return;
+      if (stop.current !== null || !o.current.canDrag(id) || (e.button !== undefined && e.button > 0)) return;
       const el = e.currentTarget as HTMLElement;
       const sx = e.clientX, sy = e.clientY, pid = e.pointerId;
       const u = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--u')) || 60;
@@ -315,6 +315,7 @@ export function useDrag(opts: DragOpts): (id: string) => { onPointerDown: (e: Po
       window.addEventListener('pointerup', up);
       window.addEventListener('pointercancel', cancel);
       stop.current = () => {
+        stop.current = null;
         window.removeEventListener('pointermove', move);
         window.removeEventListener('pointerup', up);
         window.removeEventListener('pointercancel', cancel);

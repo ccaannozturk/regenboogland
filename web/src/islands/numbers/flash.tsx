@@ -84,8 +84,7 @@ function FlashBoard(p: { round: RoundApi<FlashQ>; q: FlashQ }) {
               disabled={wrong}
               onClick={() => {
                 if (r.locked) return;
-                void audio.play('n/' + o.value);
-                r.answer(o.right, o.key);
+                r.answer(o.right, o.key, 'n/' + o.value);
               }}
             >
               {o.value}

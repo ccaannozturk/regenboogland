@@ -105,8 +105,7 @@ function ClockBoard(p: { round: RoundApi<ClockQ>; q: ClockQ; level: number }) {
                   disabled={wrong}
                   onClick={() => {
                     if (r.locked) return;
-                    void audio.play(o.audioId);
-                    r.answer(o.right, o.key);
+                    r.answer(o.right, o.key, o.audioId);
                   }}
                 >
                   <span>{o.label}</span>

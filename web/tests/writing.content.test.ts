@@ -4,6 +4,13 @@ import { describe, expect, it } from 'vitest';
 import { areasOf, PICTURES, roomForLabel } from '../src/islands/writing/pictures';
 import { KINDS, THEMES, pathVariants } from '../src/islands/writing/paths';
 import { makeRng } from '../src/core/rng';
+import { setEnv } from '../src/core/env';
+import { getProgress } from '../src/core/progress';
+import { store } from '../src/core/store';
+import { pickFresh, resetSession } from '../src/core/variety';
+import { digraphs, hearPool, makeHear } from '../src/islands/writing/hear';
+import type { MakeCtx, RoundItem } from '../src/ui/useRound';
+import { freshWorld } from './helpers';
 
 describe('colouring pictures', () => {
   it('has at least 12 pictures, each with 4 colours and room for a label in every area', () => {
@@ -54,5 +61,53 @@ describe('picture sheet (set DUMP_PICS=<file> to write an html review sheet)', (
       return '<div style="display:inline-block;margin:4px;font:12px sans-serif"><svg width="230" height="230" viewBox="0 0 200 200" style="background:#fff">' + parts.join('') + labels.join('') + '</svg><br>' + pic.id + '</div>';
     };
     fs.writeFileSync(out, '<html><body style="margin:4px;width:1500px">' + PICTURES.map(cell).join('') + '</body></html>');
+  });
+});
+
+describe('writing.hear level 2 pool', () => {
+  it('mixes digraphs with single letters when fewer than 3 digraphs are open, and never repeats in a row', async () => {
+    await freshWorld(false);
+    setEnv({ openAll: false });
+    store.data.openedGroups = [0, 1];
+    resetSession();
+    const p = getProgress();
+    const di = digraphs(p);
+    expect(di.length).toBeGreaterThan(0);
+    expect(di.length).toBeLessThan(3);
+    const hp = hearPool(p, 2);
+    expect(hp.kind).toBe('grapheme');
+    expect(hp.pool).toEqual(expect.arrayContaining(di));
+    expect(hp.pool.some((g) => g.length === 1)).toBe(true);
+    const rng = makeRng(42);
+    const taken: RoundItem<unknown>[] = [];
+    for (let i = 0; i < 20; i++) {
+      const ctx: MakeCtx = { rng, level: 2, index: i, total: 20, taken, focus: () => undefined, fresh: (c, f, id) => pickFresh(c, f, id, rng) };
+      const it = makeHear(p, ctx);
+      if (i > 0) expect(it.item).not.toBe(taken[i - 1].item);
+      taken.push(it as RoundItem<unknown>);
+    }
+  });
+
+  it('uses only digraphs when at least 3 digraphs are open, and never repeats in a row', async () => {
+    await freshWorld(false);
+    setEnv({ openAll: true });
+    store.data.openedGroups = [];
+    resetSession();
+    const p = getProgress();
+    const di = digraphs(p);
+    expect(di.length).toBeGreaterThanOrEqual(3);
+    const hp = hearPool(p, 2);
+    expect(hp.kind).toBe('grapheme');
+    expect(hp.pool).toEqual(di);
+    expect(hp.pool.every((g) => g.length >= 2)).toBe(true);
+    const rng = makeRng(7);
+    const taken: RoundItem<unknown>[] = [];
+    for (let i = 0; i < 20; i++) {
+      const ctx: MakeCtx = { rng, level: 2, index: i, total: 20, taken, focus: () => undefined, fresh: (c, f, id) => pickFresh(c, f, id, rng) };
+      const it = makeHear(p, ctx);
+      expect(it.q.target.length).toBeGreaterThanOrEqual(2);
+      if (i > 0) expect(it.item).not.toBe(taken[i - 1].item);
+      taken.push(it as RoundItem<unknown>);
+    }
   });
 });
