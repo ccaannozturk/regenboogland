@@ -133,7 +133,7 @@ jobs:
             for v in v2 v3; do
               grep -q "Verified using $v scheme.*: true" <<< "$out" || { echo "$label: missing $v signature"; exit 1; }
             done
-            cert="$(awk -F': ' '/Signer #1 certificate SHA-256 digest:/ {gsub(/\r/,"",$2); print tolower($2); exit}' <<< "$out")"
+            cert="$(awk -F': ' '/Signer( #1)?: certificate SHA-256 digest:|Signer #1 certificate SHA-256 digest:/ {gsub(/\r/,"",$NF); print tolower($NF); exit}' <<< "$out")"
             if ! [[ "$cert" =~ ^[0-9a-f]{64}$ ]]; then
               echo "$label: could not extract Signer #1 certificate SHA-256 digest"; exit 1
             fi
