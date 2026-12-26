@@ -8,7 +8,7 @@ import { BigButton, GameFrame, Pic, useRound } from '@/ui';
 import type { MakeCtx, RoundItem } from '@/ui';
 import { Board } from './board';
 import type { BoardApi } from './board';
-import { GalleryButton, line, Speaker, useAuto } from './common';
+import { GalleryButton, glyphItem, line, openLetters, pickLetter, Speaker, useAuto } from './common';
 import type { Pt } from './engine';
 import { hasGlyph, layoutText, strokeFile } from './layout';
 import type { BoardSpec } from './layout';
@@ -23,7 +23,12 @@ const writable = (s: string): boolean => s.length > 0 && s.split('').every(hasGl
 export function writableWords(p: ProgressView, maxLen: number, minLen = 2): Word[] {
   return usableWords(p).filter((w) => !(w as Word & { irr?: boolean }).irr && !!w.pic && w.w.length >= minLen && w.w.length <= maxLen && writable(w.w) && w.w === w.g.join(''));
 }
-export function singleLetters(p: ProgressView): string[] { return p.graphemes().filter((g) => g.length === 1 && hasGlyph(g)); }
+export function singleLetters(p: ProgressView): string[] {
+  const out: string[] = [];
+  for (const g of p.graphemes()) if (g.length === 1 && hasGlyph(g) && out.indexOf(g) < 0) out.push(g);
+  for (const l of openLetters(p)) if (out.indexOf(l) < 0 && p.bestBox(glyphItem(l)) >= 1) out.push(l);
+  return out;
+}
 export function digraphs(p: ProgressView): string[] { return p.graphemes().filter((g) => g.length >= 2 && writable(g)); }
 
 function freeSpec(letters: string[]): { spec: BoardSpec; dx: number; lay: BoardSpec } {
@@ -53,15 +58,7 @@ export function makeHear(p: ProgressView, ctx: MakeCtx): RoundItem<HQ> {
     return { item: wordItem(w), skill: 'spell', q: { kind: 'word', target: w.w, letters: w.w.split(''), pic: w.pic, word: w.w }, say: [line('writing.hear.askword', 3, ctx.rng), 'w/' + w.w] };
   }
   const { kind, pool } = hearPool(p, level);
-  const prev = ctx.taken.length ? ctx.taken[ctx.taken.length - 1].item : '';
-  const rawFg = f && f.indexOf('gr:') === 0 && pool.indexOf(f.slice(3)) >= 0 ? f.slice(3) : undefined;
-  const fg = rawFg && (grItem(rawFg) !== prev || pool.length <= 1) ? rawFg : undefined;
-  const due = p.due(pool.map(grItem), 'write').map((x) => x.slice(3));
-  const fresh = p.unseen(pool.map(grItem), 'write').map((x) => x.slice(3));
-  const raw = due.length ? due : fresh.length ? fresh : pool;
-  const noRepeat = pool.length > 1 ? raw.filter((x) => grItem(x) !== prev) : raw;
-  const cands = noRepeat.length ? noRepeat : pool.length > 1 ? pool.filter((x) => grItem(x) !== prev) : pool;
-  const g = fg || ctx.fresh(cands, 'hear.' + kind, (x) => x);
+  const g = pickLetter(p, ctx, pool, grItem, 'write', 'hear.' + kind);
   return { item: grItem(g), skill: 'write', q: { kind, target: g, letters: g.split(''), pic: undefined }, say: [line('writing.hear.ask', 3, ctx.rng), 'ph/' + g] };
 }
 

@@ -56,7 +56,7 @@ export function Settings() {
       <h3>Spelen</h3>
       <div class="rb-row"><span class="rb-lab">Speeltijd per dag</span><Seg value={s.sessionMin} testid="session" options={[10, 15, 20, 30, 45].map((n) => ({ v: n, label: n + ' min' }))} onChange={(v) => set('sessionMin', v)} /></div>
       <div class="rb-row"><span class="rb-lab">Volgorde letters</span><Seg value={s.letterOrder} testid="order" options={[{ v: 'class', label: 'Zoals op school' }, { v: 'alpha', label: 'Alfabet' }]} onChange={(v) => set('letterOrder', v)} /></div>
-      <div class="rb-row"><span class="rb-lab">Notennamen</span><Seg value={s.noteNames} testid="notes" options={[{ v: 'abc', label: 'C D E F G A B' }, { v: 'doremi', label: 'do re mi' }]} onChange={(v) => set('noteNames', v)} /></div>
+      <div class="rb-row"><span class="rb-lab">Notennamen</span><Seg value={s.noteNames} testid="notes" options={[{ v: 'doremi', label: 'do re mi' }, { v: 'abc', label: 'C D E F G A B' }]} onChange={(v) => set('noteNames', v)} /></div>
       <h3>Geluid</h3>
       {vol('Stem', 'voiceVol')}{vol('Muziek', 'musicVol')}{vol('Geluidjes', 'effectsVol')}
       <h3>Toegankelijk</h3>

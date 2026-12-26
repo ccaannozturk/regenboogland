@@ -9,6 +9,7 @@ import { soundKey } from '@/core/variety';
 import { GameFrame, useRound } from '@/ui';
 import type { RoundApi } from '@/ui';
 import { line, useAuto } from './common';
+import { singleLetters } from './hear';
 import { areasOf, PICTURES, roomForLabel } from './pictures';
 import type { Picture } from './pictures';
 
@@ -27,13 +28,21 @@ export function pickLabels(p: ProgressView, mode: Mode, rng: Rng, fresh: <T>(c: 
     while (out.length < 4) { const n = fresh(all.filter((x) => out.indexOf(x) < 0), 'colour.num', (x) => x); out.push(n); }
     return out;
   }
-  const pool = p.graphemes().length >= 4 ? p.graphemes() : ['i', 'k', 'm', 's'];
+  const rawPool: string[] = [];
+  for (const g of p.graphemes().concat(singleLetters(p))) if (rawPool.indexOf(g) < 0) rawPool.push(g);
+  const pool = rawPool.length >= 4 ? rawPool : ['i', 'k', 'm', 's'];
   const out: string[] = [];
   const due = p.due(pool.map(grItem), 'hear').map((x) => x.slice(3));
+  const nonDue = pool.filter((g) => due.indexOf(g) < 0);
+  let dueCount = 0;
   for (let guard = 0; out.length < 4 && guard < 40; guard++) {
-    const cands = (guard < 8 && due.length ? due : pool).filter((g) => out.indexOf(g) < 0 && out.every((o) => soundKey(o) !== soundKey(g)));
+    const wantDue = guard < 8 && dueCount < 2 && due.length > 0;
+    const src = wantDue ? due : nonDue.length > 0 ? nonDue : pool;
+    const cands = src.filter((g) => out.indexOf(g) < 0 && out.every((o) => soundKey(o) !== soundKey(g)));
     if (!cands.length) continue;
-    out.push(fresh(cands, 'colour.letter', (x) => x));
+    const picked = fresh(cands, 'colour.letter', (x) => x);
+    out.push(picked);
+    if (due.indexOf(picked) >= 0) dueCount++;
   }
   for (const g of pool) { if (out.length >= 4) break; if (out.indexOf(g) < 0 && out.every((o) => soundKey(o) !== soundKey(g))) out.push(g); }
   return out.slice(0, 4);

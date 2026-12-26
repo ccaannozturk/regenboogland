@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+- Letters schrijven: steeds nieuwe letters, tot en met het hele alfabet.
+- De piano gebruikt nu do re mi fa sol la si do.
+
 ## 1.0.2
 - De letters k, c, q, p, t, b en d zijn nu goed te horen.
 

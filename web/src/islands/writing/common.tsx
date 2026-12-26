@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { audio } from '@/audio';
+import { groups } from '@/core/curriculum';
 import { store } from '@/core/store';
 import type { GalleryItem } from '@/core/store';
 import type { ProgressView } from '@/core/types';
 import { Dialog } from '@/ui';
+import type { MakeCtx } from '@/ui';
 import type { BoardApi } from './board';
 import { hasGlyph } from './layout';
 
@@ -38,12 +40,56 @@ export const glyphItem = (key: string): string => {
   return (key === key.toLowerCase() ? 'glyph:lower:' : 'glyph:upper:') + key;
 };
 
-/** Letters she may write: single-letter graphemes that are open. */
+/** Letters she may write: single-letter graphemes of open groups, plus the next ones in school order until 8 are not yet written well. */
 export function openLetters(p: ProgressView): string[] {
   const out: string[] = [];
   for (const g of p.graphemes()) if (g.length === 1 && hasGlyph(g) && out.indexOf(g) < 0) out.push(g);
-  // letters inside open digraphs (aa -> a) only when the letter itself is open or everything is open
+  if (p.openAll) return out;
+  let unmastered = out.filter((l) => p.bestBox(glyphItem(l)) < 2).length;
+  if (unmastered >= 8) return out;
+  for (const grp of groups()) {
+    for (const g of grp.graphemes) {
+      if (unmastered >= 8) return out;
+      if (g.length === 1 && hasGlyph(g) && out.indexOf(g) < 0) {
+        out.push(g);
+        if (p.bestBox(glyphItem(g)) < 2) unmastered++;
+      }
+    }
+  }
   return out;
+}
+
+/**
+ * Pick the next letter/grapheme for a writing round: never one already asked in this round while others are left,
+ * never the same twice in a row; odd questions prefer unseen, even questions prefer the trip's focus letter or due;
+ * then the rest; finally `ctx.fresh` for session variety.
+ */
+export function pickLetter(
+  p: ProgressView,
+  ctx: MakeCtx,
+  pool: readonly string[],
+  itemOf: (x: string) => string,
+  skill: string,
+  form: string,
+): string {
+  const takenIds = new Set(ctx.taken.map((t) => t.item));
+  const prev = ctx.taken.length ? ctx.taken[ctx.taken.length - 1].item : '';
+  const unused = pool.filter((x) => !takenIds.has(itemOf(x)));
+  const avail = unused.length ? unused : pool.length > 1 ? pool.filter((x) => itemOf(x) !== prev) : pool;
+  const availIds = avail.map(itemOf);
+  const byId = new Map<string, string>();
+  for (const x of avail) byId.set(itemOf(x), x);
+  const fresh = p.unseen(availIds, skill).map((id) => byId.get(id) as string);
+  const due = p.due(availIds, skill).map((id) => byId.get(id) as string);
+  const odd = ctx.index % 2 === 0;
+  if (!odd) {
+    const f = ctx.focus();
+    if (f && byId.has(f)) return ctx.fresh([byId.get(f) as string], form, (x) => x);
+    const c = due.length ? due : fresh.length ? fresh : avail;
+    return ctx.fresh(c, form, (x) => x);
+  }
+  const c = fresh.length ? fresh : due.length ? due : avail;
+  return ctx.fresh(c, form, (x) => x);
 }
 /** Capitals only for letters she knows (lower case written well or the sound known), or when a parent opened everything. */
 export function knownCapitals(p: ProgressView): string[] {

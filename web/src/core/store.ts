@@ -13,7 +13,7 @@ export function freshData(): SaveData {
     savedAt: 0,
     profile: { name: 'Mila', welcomed: false, birthday: '' },
     settings: {
-      sessionMin: 20, letterOrder: 'class', openAll: false, noteNames: 'abc',
+      sessionMin: 20, letterOrder: 'class', openAll: false, noteNames: 'doremi',
       musicVol: 0.7, voiceVol: 1, effectsVol: 0.8, reducedMotion: false, leftHanded: false, recording: false, midi: false,
     },
     openedGroups: [0],
@@ -25,7 +25,7 @@ export function freshData(): SaveData {
     gameState: {},
     rewards: { owned: ['colour.white'], worn: {}, colour: 'white', unicorns: [], garden: [], stickers: [], rainbow: 0, pendingUnicorn: false, milestones: [] },
     trip: { day: -1, stop: 0, done: false, stops: [] },
-    flags: {},
+    flags: { notesDoremi: true },
   };
 }
 
@@ -49,6 +49,10 @@ export function migrate(raw: unknown): SaveData | null {
     openedGroups: Array.isArray(o.openedGroups) && o.openedGroups.length ? o.openedGroups : [0],
     v: SAVE_VERSION,
   };
+  if (!d.flags.notesDoremi) {
+    d.settings.noteNames = 'doremi';
+    d.flags.notesDoremi = true;
+  }
   if (typeof d.profile.name !== 'string' || !d.profile.name) d.profile.name = 'Mila';
   if (!isFinite(d.stars)) d.stars = 0;
   return d;

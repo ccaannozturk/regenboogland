@@ -16,6 +16,32 @@ describe('store', () => {
     expect(d?.openedGroups).toEqual([0]);
   });
 
+  it('defaults noteNames to doremi, migrates old saves once, and keeps a later abc choice', async () => {
+    expect(freshData().settings.noteNames).toBe('doremi');
+    expect(freshData().flags.notesDoremi).toBe(true);
+
+    const oldSave = migrate({ v: 1, settings: { ...freshData().settings, noteNames: 'abc' }, flags: {} });
+    expect(oldSave?.settings.noteNames).toBe('doremi');
+    expect(oldSave?.flags.notesDoremi).toBe(true);
+
+    const chosenAbc = migrate({ v: 1, settings: { ...freshData().settings, noteNames: 'abc' }, flags: { notesDoremi: true } });
+    expect(chosenAbc?.settings.noteNames).toBe('abc');
+    expect(chosenAbc?.flags.notesDoremi).toBe(true);
+
+    // round-trip through localStorage/IDB after parent chooses 'abc'
+    store.update((d) => { d.settings.noteNames = 'abc'; });
+    await store.flush();
+    store.data = freshData();
+    await store.init();
+    expect(store.data.settings.noteNames).toBe('abc');
+
+    // importing an old backup without the flag switches it to doremi
+    const backup = JSON.stringify({ app: 'regenboogland', data: { v: 1, settings: { ...freshData().settings, noteNames: 'abc' }, flags: {} } });
+    expect(await store.importJson(backup)).toBe('');
+    expect(store.data.settings.noteNames).toBe('doremi');
+    expect(store.data.flags.notesDoremi).toBe(true);
+  });
+
   it('saves and loads again (IndexedDB + localStorage mirror)', async () => {
     store.update((d) => { d.stars = 7; d.profile.name = 'Lotte'; });
     await store.flush();
