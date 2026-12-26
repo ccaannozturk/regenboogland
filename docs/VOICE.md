@@ -18,7 +18,7 @@ All speech is generated offline and shipped as small mp3 files; the app never se
   50 ms lead, threshold -50 dB, 4 ms fade-in, 60 ms fade-out. Measured on 26 failing words: carrier variants 0 of 6 clean,
   word-then-dummy about 3 of 10 clean on first try with clearly better margins, so this is the base recipe.
 - The voice makes p sound like b ("pen" -> "ben"). Variant with an `h` after the p/t/k (aspiration) fixes most of those.
-- `tools/voice.py` `WORD_VARIANTS` lists 12 recipes (length, noise, dummy sentence, aspiration, carrier). The manifest attempt
+- `tools/voice.py` `WORD_VARIANTS` lists 27 recipes (length, noise, dummy sentence, aspiration, carrier). The manifest attempt
   number `a` is the recipe index. `tools/voice_best.py` renders all of them for the words that fail recognition, scores each
   (whisper small hears the word; margin = log-probability of the word minus the best confusable such as aan/haan; start-click and
   lead-silence penalty) and keeps the best. Run: `python tools/voice_best.py --from-report` after `voice_check.py`.

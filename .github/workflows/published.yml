@@ -1,0 +1,210 @@
+name: Published release test
+
+# Manually started check of the real, signed, published APKs on an Android 16 emulator
+# (release build: no DevTools, no update_url override).
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "Published release version to install first (e.g. 1.0.0)"
+        required: true
+        default: "1.0.0"
+        type: string
+      to:
+        description: "Target release version to update to (leave empty for the latest version.json)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  JAVA_VERSION: "21"
+
+jobs:
+  published:
+    name: Published release (API 36)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - name: Download published APKs and verify sha256 and signatures
+        env:
+          INPUT_FROM: ${{ inputs.from }}
+          INPUT_TO: ${{ inputs.to }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          PKG="io.github.ccaannozturk.regenboogland"
+          FROM_NAME="${INPUT_FROM#v}"
+          TO_IN="${INPUT_TO#v}"
+          if ! [[ "$FROM_NAME" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Input 'from' ($INPUT_FROM) must be MAJOR.MINOR.PATCH"; exit 1
+          fi
+          if [ -n "$TO_IN" ] && ! [[ "$TO_IN" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Input 'to' ($INPUT_TO) must be MAJOR.MINOR.PATCH or empty"; exit 1
+          fi
+
+          LATEST_JSON="$RUNNER_TEMP/version.json"
+          echo "Downloading latest version.json..."
+          curl -fsSL "https://github.com/$REPO/releases/latest/download/version.json" -o "$LATEST_JSON"
+          cat "$LATEST_JSON"
+
+          # Read and validate version.json; resolve target version.
+          eval "$(python3 - "$LATEST_JSON" "$REPO" "$TO_IN" <<'PY'
+          import json, re, shlex, sys
+          path, repo, to_in = sys.argv[1], sys.argv[2], sys.argv[3]
+          d = json.load(open(path, encoding="utf-8"))
+          name = str(d["versionName"]).strip()
+          code = int(d["versionCode"])
+          sha = str(d["sha256"]).strip().lower()
+          size = int(d["size"])
+          apk = str(d["apk"]).strip()
+          if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", name):
+              sys.exit(f"Invalid versionName in version.json: {name!r}")
+          if code <= 0:
+              sys.exit(f"Invalid versionCode in version.json: {code!r}")
+          if not re.fullmatch(r"[0-9a-f]{64}", sha):
+              sys.exit(f"Invalid sha256 in version.json: {sha!r}")
+          if size <= 0:
+              sys.exit(f"Invalid size in version.json: {size!r}")
+          prefix = f"https://github.com/{repo}/releases/download/"
+          if not apk.startswith(prefix):
+              sys.exit(f"Unexpected apk URL in version.json: {apk!r} (expected prefix {prefix!r})")
+          if to_in and to_in != name:
+              sys.exit(
+                  f"Input 'to' ({to_in}) does not match latest version.json ({name}). "
+                  "Release builds hardcode UPDATE_URL to releases/latest/download/version.json, "
+                  "so leave 'to' empty or set it to the latest published version."
+              )
+          for k, v in [("TO_NAME", name), ("TO_CODE", str(code)), ("TO_SHA", sha), ("TO_SIZE", str(size)), ("TO_URL", apk)]:
+              print(f"{k}={shlex.quote(v)}")
+          PY
+          )"
+
+          FROM_URL="https://github.com/$REPO/releases/download/v$FROM_NAME/Regenboogland-$FROM_NAME.apk"
+          FROM_APK="$RUNNER_TEMP/from.apk"
+          TO_APK="$RUNNER_TEMP/to.apk"
+          echo "Downloading 'from' APK: $FROM_URL"
+          curl -fsSL "$FROM_URL" -o "$FROM_APK"
+          echo "Downloading 'to' APK: $TO_URL"
+          curl -fsSL "$TO_URL" -o "$TO_APK"
+
+          ACTUAL_SIZE="$(stat -c %s "$TO_APK")"
+          ACTUAL_SHA="$(sha256sum "$TO_APK" | awk '{print tolower($1)}')"
+          if [ "$ACTUAL_SIZE" != "$TO_SIZE" ]; then
+            echo "Size mismatch for 'to' APK: got $ACTUAL_SIZE, version.json says $TO_SIZE"; exit 1
+          fi
+          if [ "$ACTUAL_SHA" != "$TO_SHA" ]; then
+            echo "SHA-256 mismatch for 'to' APK: got $ACTUAL_SHA, version.json says $TO_SHA"; exit 1
+          fi
+          echo "Verified 'to' APK sha256 ($ACTUAL_SHA) and size ($ACTUAL_SIZE) against version.json."
+
+          if [ -z "${ANDROID_HOME:-}" ] || [ ! -d "$ANDROID_HOME/build-tools" ]; then
+            echo "ANDROID_HOME/build-tools not found"; exit 1
+          fi
+          APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
+          AAPT2="$(find "$ANDROID_HOME/build-tools" -name aapt2 | sort -V | tail -1)"
+          if [ -z "$APKSIGNER" ] || [ -z "$AAPT2" ]; then
+            echo "apksigner or aapt2 not found under $ANDROID_HOME/build-tools"; exit 1
+          fi
+
+          verify_apk() {
+            local label="$1" file="$2"
+            local out cert
+            out="$("$APKSIGNER" verify --verbose --print-certs --min-sdk-version 24 "$file")"
+            echo "=== apksigner ($label) ==="
+            echo "$out"
+            for v in v2 v3; do
+              grep -q "Verified using $v scheme.*: true" <<< "$out" || { echo "$label: missing $v signature"; exit 1; }
+            done
+            cert="$(awk -F': ' '/Signer #1 certificate SHA-256 digest:/ {gsub(/\r/,"",$2); print tolower($2); exit}' <<< "$out")"
+            if ! [[ "$cert" =~ ^[0-9a-f]{64}$ ]]; then
+              echo "$label: could not extract Signer #1 certificate SHA-256 digest"; exit 1
+            fi
+            eval "${label}_CERT='$cert'"
+          }
+          verify_apk FROM "$FROM_APK"
+          verify_apk TO "$TO_APK"
+          if [ "$FROM_CERT" != "$TO_CERT" ]; then
+            echo "Signer certificate mismatch: from=$FROM_CERT to=$TO_CERT"; exit 1
+          fi
+          echo "Both APKs share signer certificate SHA-256: $FROM_CERT (v2+v3 verified)."
+
+          badging_field() {
+            local line="$1" key="$2"
+            sed -nE "s/.*[[:space:]]${key}='([^']*)'.*/\1/p" <<< "$line"
+          }
+          FROM_LINE="$("$AAPT2" dump badging "$FROM_APK" | grep -m1 "^package:")"
+          TO_LINE="$("$AAPT2" dump badging "$TO_APK" | grep -m1 "^package:")"
+          echo "from badging: $FROM_LINE"
+          echo "to badging:   $TO_LINE"
+          FROM_PKG="$(badging_field "$FROM_LINE" name)"
+          FROM_CODE="$(badging_field "$FROM_LINE" versionCode)"
+          FROM_BADGE_NAME="$(badging_field "$FROM_LINE" versionName)"
+          TO_PKG="$(badging_field "$TO_LINE" name)"
+          TO_BADGE_CODE="$(badging_field "$TO_LINE" versionCode)"
+          TO_BADGE_NAME="$(badging_field "$TO_LINE" versionName)"
+
+          if ! [[ "$FROM_CODE" =~ ^[0-9]+$ ]] || ! [[ "$TO_BADGE_CODE" =~ ^[0-9]+$ ]]; then
+            echo "Could not parse numeric versionCode from badging: from=$FROM_CODE to=$TO_BADGE_CODE"; exit 1
+          fi
+          if [ "$FROM_PKG" != "$PKG" ] || [ "$TO_PKG" != "$PKG" ]; then
+            echo "Unexpected package name: from=$FROM_PKG to=$TO_PKG (expected $PKG)"; exit 1
+          fi
+          if [ "$FROM_BADGE_NAME" != "$FROM_NAME" ]; then
+            echo "'from' APK versionName ($FROM_BADGE_NAME) does not match input ($FROM_NAME)"; exit 1
+          fi
+          if [ "$TO_BADGE_NAME" != "$TO_NAME" ] || [ "$TO_BADGE_CODE" != "$TO_CODE" ]; then
+            echo "'to' APK ($TO_BADGE_NAME / $TO_BADGE_CODE) does not match version.json ($TO_NAME / $TO_CODE)"; exit 1
+          fi
+
+          {
+            echo "FROM_APK=$FROM_APK"
+            echo "TO_APK=$TO_APK"
+            echo "FROM_NAME=$FROM_NAME"
+            echo "FROM_CODE=$FROM_CODE"
+            echo "TO_NAME=$TO_NAME"
+            echo "TO_CODE=$TO_CODE"
+          } >> "$GITHUB_ENV"
+
+      - name: Run published release test on the emulator
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        env:
+          WM_SIZE: "1280x800"
+          WM_DENSITY: "160"
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: 10.1in WXGA (Tablet)
+          ram-size: 4096M
+          heap-size: 576M
+          disk-size: 8192M
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swangle_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
+          script: bash android/ci/published-test.sh
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: published-release-test
+          path: android/build/ci-artifacts-published
+          retention-days: 14
+          if-no-files-found: ignore
