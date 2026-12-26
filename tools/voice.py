@@ -209,10 +209,11 @@ LEGACY = 12
 
 def item_hash(item_id, item, override, attempt, slow=False):
     import voice_lib as L
-    from voice_ph import PH_VERSION
+    from voice_ph import PH_VERSION, PLOS_VERSION, SOUNDS
     key = json.dumps([L.ENGINE_VERSION, PH_VERSION if item["kind"] == "ph" else 0, L.VOICE["model"], L.VOICE.get("speaker"),
                       L.LENGTH, L.CARRIER, item_id, item["text"], item.get("ipa"), override, attempt, slow]
-                     + ([L.WORD_VERSION] if item["kind"] in ("w", "l") else []),    # words only: sentences/books/v/ph keep their hashes
+                     + ([L.WORD_VERSION] if item["kind"] in ("w", "l") else [])
+                     + ([PLOS_VERSION] if item["kind"] == "ph" and SOUNDS[item["text"]][0] == "plos" else []),    # words only: sentences/books/v/ph keep their hashes
                      ensure_ascii=False)
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
 

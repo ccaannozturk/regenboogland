@@ -25,3 +25,17 @@ All speech is generated offline and shipped as small mp3 files; the app never se
 - `voice_check.py` `word_ok` accepts equal-sounding spellings listed in `SAME_SOUND` (clown/klon, vlok/vlog, ...) and fixes the
   diaeresis of numbers (tweeëntwintig). Words that still fail are listed in the check report; respell them in `content/pronounce.json`.
 - n/1 is spoken "één" (pronounce.json), not the article "een".
+
+## Letter sounds of the plosives (ph/ k c q p t b d)
+- Dropped: the bare release (a burst of 35-90 ms, cut from the voice or made from shaped noise). It was only a tick on a
+  tablet speaker: inaudible or unclear. A parent listened to samples and chose the real voice with a very short "uh".
+- Now (`PLOS_VERSION` 2): `voice_ph.spoken_plos` = the consonant plus a schwa spoken by Piper, cut after 0.20 s, 0.12 s silence
+  before and 0.08 s after (0.40 s in total), normalised to -17 dB. p, t (k) get an `h` (aspiration), b and d do not (prevoiced,
+  short). k, c and q are the same file (byte for byte); `nk` and `x` still use the bare release of k.
+- Piper varies per run, so the clip is the best of several takes: `python tools/voice_plos.py takes p t b d --n 20`, then
+  `judge p t b d --top 4`, put the chosen take numbers in `tools/.cache/plos/chosen.json` and run `install`. Pick on measurements:
+  p and t aspirated (>= 25 ms from burst to vowel), b and d short or prevoiced (< 20 ms); t burst high (centroid > 3.5 kHz), p and b low
+  (< 2 kHz); burst loud against the vowel, audible length 150-250 ms, no clipping, no click. Whisper small is only advisory
+  (it favours "duh"; the script subtracts the column mean over a set balanced between the letters). Piper's d has a soft burst
+  (centroid 1.2-1.7 kHz at best, still above b); the recogniser does not separate d well either.
+- `voice_check.py --ph` checks: duration 0.25-0.55 s, audible part >= 120 ms, silence at both ends, burst before the vowel.

@@ -25,6 +25,7 @@ SOUNDS = {
     "nk": ("combo", ["ng", "k"]), "x": ("combo", ["k", "s"]), "sch": ("combo", ["s", "ch"]),
 }
 PH_VERSION = 1       # bump when the sound recipes change
+PLOS_VERSION = 2     # the same for the plosives only (2 = spoken with a very short "uh")
 GRAPHEMES = list(SOUNDS)
 UNIQUE = {g: g for g in GRAPHEMES}
 # target durations in seconds
@@ -617,47 +618,20 @@ def make_voiceless(eng, g):
     return y, dict(score=round(float(use[0][4]["audible_ms"]), 1), src=src, ctx=desc, cand=f"{len(good)}/{len(pool)} pass")
 
 
-def plos_candidates(eng, tokens):
-    for ctx in [("ɑ", None), ("ɑ", "ɑ"), ("ɛ", None), ("ɔ", None), ("u", None), ("i", None), ("ɪ", None)]:
-        for length in (1.2, 1.8):
-            for t in range(2):
-                ph = [ctx[0]] + tokens + ([ctx[1]] if ctx[1] else []) + ["."]
-                a, b = eng.run(ph, length)
-                s, e = _span(b, 1, len(tokens))
-                yield dict(ctx=ctx, length=length, audio=a, span=(s, e), t=t)
-
-
-def make_voiced(eng, g, tokens):
-    """b, d: prevoicing + burst + at most about 28 ms of what follows (no schwa tail), chosen by the burst shape of words."""
-    sr = eng.sr
-    rshape, spread = ref_shape(eng, tokens, burst=True)
-    pre, post = 0.012, 0.028
-    best = None
-    for c in plos_candidates(eng, tokens):
-        s, e = c["span"]
-        a = c["audio"]
-        win = a[max(0, s - int(0.01 * sr)): e + int(0.06 * sr)]
-        o = burst_onset(win, sr)
-        clip = win[max(0, o - int(pre * sr)): o + int(post * sr)]
-        if len(clip) < int(0.03 * sr):
-            continue
-        bshape = shape(clip, sr)
-        d = shape_dist(bshape, rshape) / spread if rshape is not None else 0
-        H, _ = _hi_env(clip, sr, 1200)
-        jump = float(max((H[i] - H[max(0, i - 3)] for i in range(1, len(H))), default=0.0))
-        score = d - 0.08 * min(jump, 25)
-        if best is None or score < best[0]:
-            best = (score, clip, c)
-    score, clip, c = best
-    y = L.fade(clip, sr, 0.004, 0.018)
-    y = np.concatenate([np.zeros(int(PLOS_LEAD * sr), np.float32), y.astype(np.float32)])
-    return y, dict(score=round(score, 3), ctx="".join(x for x in c["ctx"] if x), length=c["length"])
-
-
 def make_plos(eng, g, tokens):
-    if tokens[0] in ("b", "d"):
-        return make_voiced(eng, g, tokens)
+    """Bare release of a plosive; only the combos (nk, x) use it. The letter sounds themselves: spoken_plos."""
     return make_voiceless(eng, tokens[0])
+
+
+def spoken_plos(eng, g, vowel="ə", length=1.0, noise=None, noise_w=None):
+    """p t k b d (c q) alone: the real voice with a very short "uh" (chosen by ear by a parent: the bare release was only a
+    tick on a tablet speaker). Returns the clip with 0.12 s lead silence. Combos (nk, x) keep the bare release."""
+    tok, sr = SOUNDS[g][1][0], eng.sr
+    voiced = tok in ("b", "d")
+    y = np.asarray(eng.word_ph([tok, "ˈ", vowel], length, noise, noise_w, asp=not voiced), np.float32)
+    y = L.trim(y, sr, -45.0, 0.01, 0.04)[: int(0.20 * sr)]
+    y = np.concatenate([np.zeros(int(0.12 * sr), np.float32), L.fade(y, sr, 0.002, 0.08), np.zeros(int(0.08 * sr), np.float32)])
+    return y.astype(np.float32)
 
 
 def make_ph(eng, g, built=None):
@@ -669,12 +643,12 @@ def make_ph(eng, g, built=None):
     elif kind == "cont":
         y, info = make_cont(eng, g, tokens)
     elif kind == "plos":
-        y, info = make_plos(eng, g, tokens)
+        y, info = spoken_plos(eng, g), dict(score=0.0, src="voice")
     else:  # combo: parts joined with a short crossfade, shortened
         parts = []
         for sub in tokens:
             if sub not in built:
-                built[sub] = make_ph(eng, sub, built)
+                built[sub] = make_plos(eng, sub, SOUNDS[sub][1]) if SOUNDS[sub][0] == "plos" else make_ph(eng, sub, built)
             part = built[sub][0]
             if SOUNDS[sub][0] == "plos":
                 part = part[int(PLOS_LEAD * eng.sr):]        # the lead silence belongs only at the start of a sound
@@ -695,10 +669,9 @@ def make_ph(eng, g, built=None):
 
 def finish_ph(y, sr, g):
     kind = SOUNDS[g][0]
-    y = L.highpass(y, sr, 400.0 if kind == "plos" and SOUNDS[g][1][0] in ("p", "t", "k") else 60.0)
     if kind == "plos":
-        voiced = SOUNDS[g][1][0] in ("b", "d")             # very short, weak burst: a few dB hotter to be heard
-        return L.normalise(y, sr, L.TARGET_RMS_DB - 1.0 + (4.0 if voiced else PLOS_GAIN_DB.get(SOUNDS[g][1][0], 0.0)))   # lead silence is kept
+        return L.normalise(y, sr, -17.0)      # lead silence is kept
+    y = L.highpass(y, sr, 60.0)
     return L.normalise(y, sr, L.TARGET_RMS_DB - 1.0)
 
 
@@ -717,7 +690,7 @@ def analyse(eng, g, y):
     if abs(float(y[0])) > 0.02 or abs(float(y[-1])) > 0.02:
         probs.append("ends not at zero")
     if kind == "plos":
-        lim = (0.03, 0.30)    # decoded mp3 incl. its ~60 ms padding: 40 ms lead silence + up to 130 ms release (was 0.14, for a cut without lead)
+        lim = (0.25, 0.55)    # 0.12 s silence + consonant with a very short "uh" (about 0.2 s) + 0.08 s silence
     elif kind == "combo":
         lim = (0.5, 1.0)
     else:
@@ -737,21 +710,21 @@ def analyse(eng, g, y):
                 probs.append("tail differs from sound")
         r["f0"] = round(f0_median(y, sr)) if kind != "cont" or tokens[0] in ("m", "n", "ŋ", "l", "r", "z", "v", "j", "ʋ") else None
     if kind == "plos":
-        o = burst_onset(y, sr)
-        post = y[o + int(0.04 * sr):]
-        r["after_burst_db"] = round(L.gated_rms_db(post, sr) - 20 * np.log10(np.abs(y).max() + 1e-9), 1) if len(post) > int(0.012 * sr) else -90.0
-        r["tail_voicing"] = round(voicing(y[-int(0.03 * sr):], sr), 2)
-        if tokens[0] in ("p", "t", "k") and r["tail_voicing"] > 0.5 and r["after_burst_db"] > -30:
-            probs.append("vowel tail")
         bm = burst_metrics(y, sr)
-        r.update(voiced=bm["voiced"], low500=bm["low500"], centroid=bm["centroid"], audible_ms=bm["audible_ms"])
-        if tokens[0] in ("p", "t", "k"):
-            if bm["voiced"] > 0.0 or bm["low500"] > PLOS_TARGET[tokens[0]][2] * 1.5:
-                probs.append("voiced / low-frequency release (uh)")
-            if not (PLOS_TARGET[tokens[0]][0] <= bm["centroid"] <= PLOS_TARGET[tokens[0]][1]):
-                probs.append("release spectrum out of range")
-            if not (PLOS_RANGE[tokens[0]][0] * 1000 - 5 <= bm["audible_ms"] <= PLOS_RANGE[tokens[0]][1] * 1000 + 10):
-                probs.append("release length")
+        r.update(audible_ms=bm["audible_ms"], centroid=bm["centroid"], jump_db=bm["jump_db"])
+        if bm["audible_ms"] < 120:
+            probs.append("audible part shorter than 120 ms")
+        k = int(0.03 * sr)
+        pk = np.abs(y).max() + 1e-9
+        r["lead_db"] = round(20 * np.log10(np.sqrt((y[:k] ** 2).mean()) / pk + 1e-9), 1)
+        r["end_db"] = round(20 * np.log10(np.sqrt((y[-k:] ** 2).mean()) / pk + 1e-9), 1)
+        if r["lead_db"] > -40 or r["end_db"] > -40:
+            probs.append("no silence at the start or end")
+        o = burst_onset(y, sr)
+        loud = int(np.argmax(np.convolve(y ** 2, np.ones(int(0.02 * sr)), "same")))
+        r["burst_ms_before_peak"] = round((loud - o) / sr * 1000)
+        if bm["jump_db"] < 10 or o >= loud:
+            probs.append("no burst before the vowel")
     # match to the same sound inside words of the same voice (envelope distance, in units of the spread between words)
     if kind == "vowel":
         rs, spread = ref_formants(eng, tokens)
@@ -774,14 +747,6 @@ def analyse(eng, g, y):
         r["shape_dist"] = round(shape_dist(shape(y[int(n * 0.25): int(n * 0.75)], sr), rs) / spread, 2) if rs is not None else None
         if r["shape_dist"] is not None and r["shape_dist"] > 3.0:
             probs.append("differs from the sound in words")
-    elif kind == "plos":
-        rs, spread = ref_shape(eng, tokens, burst=True)
-        if tokens[0] in ("p", "t", "k"):
-            rs = None       # the in-word reference is burst + vowel onset; for p/t/k the release is checked by burst_metrics above
-        o = burst_onset(y, sr)
-        r["shape_dist"] = round(shape_dist(shape(y[max(0, o - int(0.004 * sr)): o + int(0.045 * sr)], sr), rs) / spread, 2) if rs is not None else None
-        if r["shape_dist"] is not None and r["shape_dist"] > 3.0:
-            probs.append("burst differs from words")
     r["problems"] = probs
     return r
 

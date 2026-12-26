@@ -64,7 +64,7 @@ Automation hook: every interactive answer element carries `data-answer="right"` 
 
 ## Audio ids (path under assets/audio, without .mp3)
 
-- `ph/<grapheme>`: the pure sound. Never followed by "uh".
+- `ph/<grapheme>`: the pure sound. Never followed by "uh", except k c q p t b d: those have a very short one, because the bare tick was inaudible on a tablet (docs/VOICE.md).
 - `w/<word>`: a word. `w/<word>_slow`: optional slow version.
 - `s/<sentence id>`: sentences. `b/<book id>/<page>`: a book page.
 - `v/<line id>`: coach and instruction lines from `content/voice-lines.json`.
