@@ -352,6 +352,7 @@ async function autoplayRound(g, level, rounds, shotName) {
   await sleep(500);
   if (shotName) await shot(shotName);
   let settled = null;
+  let retries = 0;
   for (let guard = 0; ; guard++) {
     if (guard > 400) { problem(`${label}: round did not finish (loop guard)`); return false; }
     const st = await frameState();
@@ -373,7 +374,11 @@ async function autoplayRound(g, level, rounds, shotName) {
     const idx = st.index;
     try {
       await waitFor(() => frameState().then((s) => !s || s.phase === 'done' || (s.phase === 'ask' && s.index !== idx)), 15000, 'next item', 40);
-    } catch { problem(`${label}: stuck at item ${idx} (${await diagnose()})`); return false; }
+    } catch {
+      // the robot can be too late on a slow emulator (rhythm): the game then shows the example again and waits for a new try
+      if (auto && retries < 4 && (await frameState())) { retries++; note(`${label}: item ${idx} answered wrong by the robot, trying again (${await diagnose()})`); continue; }
+      problem(`${label}: stuck at item ${idx} (${await diagnose()})`); return false;
+    }
   }
   try { await tapId('continue'); } catch { problem(`${label}: no continue button after the round`); }
   try { await progressSaved(); } catch { problem(`${label}: no progress saved`); }
