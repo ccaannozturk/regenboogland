@@ -89,6 +89,7 @@ async function playRound(run: Run, label: string, problems: string[], checkMiss:
         if ((await wrong2.count()) > 0) {
           await wrong2.first().click({ timeout: 5000, force: true });
           await expect(frame).toHaveAttribute('data-phase', 'reveal', { timeout: 5000 });
+          await expect(frame).toHaveAttribute('data-locked', '0', { timeout: 5000 }); // the short double-tap lock ignores answers
           const glow = await page.locator('[data-testid="game-frame"] .is-glow').count();
           if (glow < 1) problems.push(label + ': right answer does not glow after the second miss');
         }
