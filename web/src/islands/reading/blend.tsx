@@ -61,10 +61,15 @@ export function makeBlend(p: ProgressView, ctx: MakeCtx): RoundItem<BQ> {
   let w: RW | undefined;
   if (focus && focus.indexOf('word:') === 0) w = pool.find((x) => x.w === focus.slice(5));
   if (!w) {
+    // every second question new words before due ones, on the others due before new
     const items = pool.map((x) => 'word:' + x.w);
     const due = p.due(items, 'read');
     const un = p.unseen(items, 'read');
-    const sub = due.length ? pool.filter((x) => due.indexOf('word:' + x.w) >= 0) : un.length ? pool.filter((x) => un.indexOf('word:' + x.w) >= 0) : pool;
+    const withIds = (ids: string[]): RW[] => ids.length ? pool.filter((x) => ids.indexOf('word:' + x.w) >= 0) : [];
+    const freshFirst = ctx.index % 2 === 1;
+    let sub = freshFirst ? withIds(un) : withIds(due);
+    if (!sub.length) sub = freshFirst ? withIds(due) : withIds(un);
+    if (!sub.length) sub = pool;
     w = ctx.fresh(sub, 'blend.word', (x) => x.w);
   }
   const target = w;

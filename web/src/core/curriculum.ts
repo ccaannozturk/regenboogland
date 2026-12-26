@@ -54,7 +54,7 @@ export function groupProgress(id: number): number {
 }
 
 /**
- * Opening rule: group n+1 opens when 80% of group n's graphemes reached box 3 (highest of their skills).
+ * Opening rule: group n+1 opens when 75% of group n's graphemes reached box 2 (highest of their skills).
  * Opened groups are remembered and never close. Returns the newly opened group ids.
  */
 export function refreshOpening(): number[] {

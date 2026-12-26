@@ -110,7 +110,7 @@ export function Dashboard() {
           </button>
         ))}
       </div>
-      <p class="rb-pt-note">De volgende groep gaat vanzelf open als 80% van de klanken van de groep daarvoor goed zit. {content.words().length} woorden in de app.</p>
+      <p class="rb-pt-note">De volgende groep gaat vanzelf open als de meeste klanken van de groep daarvoor twee keer goed gingen. {content.words().length} woorden in de app.</p>
     </div>
   );
 }

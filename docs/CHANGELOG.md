@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4
+- Nieuwe letters komen sneller, in alle spelletjes.
+
 ## 1.0.3
 - Letters schrijven: steeds nieuwe letters, tot en met het hele alfabet.
 - De piano gebruikt nu do re mi fa sol la si do.

@@ -42,11 +42,17 @@ describe('30 simulated days', () => {
           // a word-reading item as well when words exist
           const words = usableWords(p);
           if (words.length) results.push(answer(rng, wordItem(rng.pick(words)), 'read'));
-          const before = openGroupIds().length;
+          const beforeIds = openGroupIds();
           const s = finishRound('sim.game', 'letters', 1, 3, results, 120000);
           expect(s.stars).toBeGreaterThanOrEqual(1);
           expect(s.stars).toBe(starsFor(results));
-          if (openGroupIds().length > before) { openedAt[openGroupIds().length - 1] = day; expect(groupProgress(groups()[openGroupIds().length - 2].id)).toBeGreaterThanOrEqual(content.curriculum().openShare); }
+          const afterIds = openGroupIds();
+          for (const id of afterIds) if (beforeIds.indexOf(id) < 0) {
+            openedAt[id] = day;
+            const prev = groups().find((g) => g.id === id - 1);
+            if (prev) expect(groupProgress(prev.id)).toBeGreaterThanOrEqual(content.curriculum().openShare);
+          }
+          expect(afterIds).toEqual(groups().slice(0, afterIds.length).map((g) => g.id));
         }
       }
       log.push({ day, open: openGroupIds().length, stars: store.data.stars });
@@ -54,14 +60,15 @@ describe('30 simulated days', () => {
     }
     // progress is monotonic: groups and stars never go down
     for (let i = 1; i < log.length; i++) { expect(log[i].open).toBeGreaterThanOrEqual(log[i - 1].open); expect(log[i].stars).toBeGreaterThanOrEqual(log[i - 1].stars); }
-    // she gets through at least 3 groups in a month, but not all 9
+    // she gets through many groups in a month
     const open = openGroupIds().length;
     expect(open).toBeGreaterThanOrEqual(3);
-    // not faster than one group per day: a group needs a return visit (box 2 -> 3 is due after a day)
-    const opens = Object.values(openedAt).sort((a, b) => a - b);
-    for (let i = 1; i < opens.length; i++) expect(opens[i] - opens[i - 1]).toBeGreaterThanOrEqual(1);
-    expect(opens[0]).toBeGreaterThanOrEqual(1);
-    // opening rule held: every group before the highest open one is at least 80% done (it is how they opened)
+    // a normal child gets at most about two new groups on one day; the first can open on day 0 (box 2 needs no return day)
+    const perDay: Record<number, number> = {};
+    for (const id of Object.keys(openedAt)) perDay[openedAt[Number(id)]] = (perDay[openedAt[Number(id)]] || 0) + 1;
+    for (const d of Object.keys(perDay)) expect(perDay[Number(d)]).toBeLessThanOrEqual(2);
+    expect(Math.min(...Object.keys(openedAt).map((id) => openedAt[Number(id)]))).toBe(0);
+    // opening rule held: every group before the highest open one is at least 75% done (it is how they opened)
     expect(openGroupIds()).toEqual(groups().slice(0, open).map((g) => g.id));
     // words of closed groups never appeared
     for (const k of Object.keys(store.data.mastery)) {

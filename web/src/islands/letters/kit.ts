@@ -188,14 +188,16 @@ export function pickMany(fresh: Fresh, cands: readonly Word[], n: number, form: 
   return out;
 }
 
-/** Choose the letter of a question: the trip's focus letter, else due, else never seen, else anything from `cands` (graphemes). */
+/** Choose the letter of a question: the trip's focus letter; on every second question never seen before due, on the others due before never seen; else anything from `cands` (graphemes). */
 export function pickLetter(p: ProgressView, ctx: GenCtx, cands: string[], form: string, skill = 'hear'): string {
   const f = ctx.focus();
   if (f && f.indexOf('gr:') === 0 && cands.indexOf(f.slice(3)) >= 0) return f.slice(3);
   const items = cands.map(grItem);
   const due = p.due(items, skill).map((x) => x.slice(3));
   const unseen = p.unseen(items, skill).map((x) => x.slice(3));
-  const pool = due.length ? due : unseen.length ? unseen : cands;
+  const pool = ctx.index % 2 === 1
+    ? (unseen.length ? unseen : due.length ? due : cands)
+    : (due.length ? due : unseen.length ? unseen : cands);
   return ctx.fresh(pool, form, (x) => x);
 }
 

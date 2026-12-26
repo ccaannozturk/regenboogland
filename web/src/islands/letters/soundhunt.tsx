@@ -26,7 +26,7 @@ function huntable(p: ProgressView, n: number): string[] {
 export function makeSoundhunt(p: ProgressView, ctx: MakeCtx): RoundItem<Q> {
   const words = usableWords(p).filter((w) => startOk(w));
   const withPics = huntable(p, 1);
-  // which letter: the one the trip asks for, else due ones first, then new ones, then anything open
+  // which letter: the one the trip asks for; on every second question new ones before due ones, on the others due ones first; then anything open
   const focus = ctx.focus();
   let pool = withPics;
   if (!pool.length) pool = p.graphemes();
@@ -35,7 +35,9 @@ export function makeSoundhunt(p: ProgressView, ctx: MakeCtx): RoundItem<Q> {
   else {
     const due = p.due(pool.map(grItem), 'hear').map((x) => x.slice(3));
     const fresh = p.unseen(pool.map(grItem), 'hear').map((x) => x.slice(3));
-    const cands = due.length ? due : fresh.length ? fresh : pool;
+    const cands = ctx.index % 2 === 1
+      ? (fresh.length ? fresh : due.length ? due : pool)
+      : (due.length ? due : fresh.length ? fresh : pool);
     g = ctx.fresh(cands, 'soundhunt.letter', (x) => x);
   }
   const nOpt = Math.min(5, 2 + ctx.level);

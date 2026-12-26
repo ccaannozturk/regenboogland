@@ -54,8 +54,8 @@ Mila's Samsung tablet runs **Android 16 with One UI 8**. The exact model is not 
 - 7: ch ng nk sch
 - 8: c q x y, and long words
 
-Group Start is open at the beginning. The next group opens when 80% of the current graphemes reach box 3, or when a
-parent opens it. A parent can also open everything.
+Group Start is open at the beginning. The next group opens when 75% of the current graphemes reach box 2 (twice right
+without help), or when a parent opens it. A parent can also open everything.
 
 ## 4. The six islands
 

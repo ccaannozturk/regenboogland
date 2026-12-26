@@ -48,10 +48,15 @@ export function makeSentence(p: ProgressView, ctx: MakeCtx): RoundItem<SQ> {
   let s: Sentence | undefined;
   if (focus && focus.indexOf('word:') === 0) s = cands.find((x) => x.pic === focus.slice(5));
   if (!s) {
+    // every second question new sentences before due ones, on the others due before new
     const items = cands.map((x) => 'word:' + x.pic);
     const due = p.due(items, 'read');
     const un = p.unseen(items, 'read');
-    const sub = due.length ? cands.filter((x) => due.indexOf('word:' + x.pic) >= 0) : un.length ? cands.filter((x) => un.indexOf('word:' + x.pic) >= 0) : cands;
+    const withIds = (ids: string[]): Sentence[] => ids.length ? cands.filter((x) => ids.indexOf('word:' + x.pic) >= 0) : [];
+    const freshFirst = ctx.index % 2 === 1;
+    let sub = freshFirst ? withIds(un) : withIds(due);
+    if (!sub.length) sub = freshFirst ? withIds(due) : withIds(un);
+    if (!sub.length) sub = cands;
     s = ctx.fresh(sub, order ? 'sentence.order' : 'sentence.pick', (x) => x.id);
   }
   const item = 'word:' + s.pic;

@@ -9,7 +9,8 @@ import { store } from '../src/core/store';
 import { pickFresh, resetSession } from '../src/core/variety';
 import type { MakeCtx, RoundItem } from '../src/ui/useRound';
 import { freshWorld } from './helpers';
-import { extras, firstGrapheme, lastGrapheme, norm, pictured, readable, rhymeKey, rhymes, sKey, textWords, wordClip, altClash, related, blendLevel, cvPattern } from '../src/islands/reading/data';
+import { extras, firstGrapheme, lastGrapheme, norm, pictured, readable, rhymeKey, rhymes, sKey, textWords, wordClip, altClash, related, blendLevel, cvPattern, chooseWord } from '../src/islands/reading/data';
+import { recordResult } from '../src/core/mastery';
 import type { RW } from '../src/islands/reading/data';
 import { makeRhyme } from '../src/islands/reading/rhyme';
 import type { RQ } from '../src/islands/reading/rhyme';
@@ -340,6 +341,21 @@ describe('read the word and pick the picture', () => {
       }
     }
     expect(bad.slice(0, 5)).toEqual([]);
+  });
+
+  it('chooseWord alternates: new words on every second question while older ones are due', () => {
+    setOpen({ name: 'all', open: 'all' });
+    const p = getProgress();
+    const cands = pictured().slice(0, 6);
+    const due = cands.slice(0, 2);
+    for (const w of due) recordResult({ item: 'word:' + w.w, skill: 'read', ok: true, hinted: false, ms: 5 });
+    for (let i = 0; i < 6; i++) {
+      resetSession();
+      const ctx = ctxFor(1, i, makeRng(700 + i));
+      const w = chooseWord(ctx, p, cands, 'test.word.' + i, 'read');
+      if (i % 2 === 0) expect(due.map((x) => x.w)).toContain(w.w);
+      else { expect(due.map((x) => x.w)).not.toContain(w.w); expect(p.seen('word:' + w.w, 'read')).toBe(0); }
+    }
   });
 });
 

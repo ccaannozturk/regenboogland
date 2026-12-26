@@ -207,16 +207,19 @@ function fastLook(t: string, c: string): number {
   return s;
 }
 /**
- * Pick the target word of a question: the one the trip asks for, else due ones, else never-seen ones, else anything;
- * never the same word twice in one form in a session.
+ * Pick the target word of a question: the one the trip asks for; on every second question never-seen ones before due
+ * ones, on the others due ones before never-seen ones; else anything; never the same word twice in one form in a session.
  */
 export function chooseWord<T extends RW>(ctx: MakeCtx, p: ProgressView, cands: T[], form: string, skill: string): T {
   const focus = ctx.focus();
   if (focus && focus.indexOf('word:') === 0) { const f = cands.find((w) => w.w === focus.slice(5)); if (f) return f; }
   const items = cands.map((w) => 'word:' + w.w);
   const due = p.due(items, skill);
-  let pool = due.length ? cands.filter((w) => due.indexOf('word:' + w.w) >= 0) : [];
-  if (!pool.length) { const un = p.unseen(items, skill); pool = un.length ? cands.filter((w) => un.indexOf('word:' + w.w) >= 0) : []; }
+  const un = p.unseen(items, skill);
+  const withIds = (ids: string[]): T[] => ids.length ? cands.filter((w) => ids.indexOf('word:' + w.w) >= 0) : [];
+  const freshFirst = ctx.index % 2 === 1;
+  let pool = freshFirst ? withIds(un) : withIds(due);
+  if (!pool.length) pool = freshFirst ? withIds(due) : withIds(un);
   if (!pool.length) pool = cands;
   return ctx.fresh(pool, form, (w) => w.w);
 }

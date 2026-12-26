@@ -6,9 +6,11 @@ import { store } from '../src/core/store';
 import { makeRng } from '../src/core/rng';
 import { pickFresh, resetSession, soundKey } from '../src/core/variety';
 import { genBalloons, genBaskets, genBigSmall, genInword, genMeet, genMemory, genMonster, knownLetters } from '../src/islands/letters/gen';
-import { confusable, endKey, fam, hasSoundAnywhere, startKey, startOk, wordsAt } from '../src/islands/letters/kit';
+import { confusable, endKey, fam, hasSoundAnywhere, pickLetter, startKey, startOk, wordsAt } from '../src/islands/letters/kit';
 import type { GenCtx } from '../src/islands/letters/kit';
 import { makeSoundhunt } from '../src/islands/letters/soundhunt';
+import { grItem } from '../src/core/lexicon';
+import { recordResult } from '../src/core/mastery';
 import type { MakeCtx, RoundItem } from '../src/ui/useRound';
 import type { Word } from '../src/core/types';
 import { freshWorld } from './helpers';
@@ -177,6 +179,27 @@ describe('letters generators', () => {
       if (knownLetters(p).length >= 5) for (const x of q.pairs) expect(knownLetters(p)).toContain(x.g);
     });
     expect(n).toBeGreaterThan(300);
+  });
+
+  it('alternates: a new letter on every second question while older ones are due', () => {
+    store.data.openedGroups = [0, 1, 2];
+    const due = ['s', 'k', 'm'];
+    for (const g of due) recordResult({ item: 'gr:' + g, skill: 'hear', ok: true, hinted: false, ms: 5 });
+    const p = getProgress();
+    for (let i = 0; i < 6; i++) {
+      resetSession();
+      const g = pickLetter(p, ctxFor(100 + i, 1, i), p.graphemes(), 'test.letter.' + i);
+      if (i % 2 === 0) expect(due).toContain(g);
+      else { expect(due).not.toContain(g); expect(p.seen(grItem(g), 'hear')).toBe(0); }
+    }
+    for (let i = 0; i < 6; i++) {
+      resetSession();
+      const rng = makeRng(300 + i);
+      const ctx: MakeCtx = { rng, level: 1, index: i, total: 6, taken: [], focus: () => undefined, fresh: (c, f, id) => pickFresh(c, f, id, rng) };
+      const q = makeSoundhunt(p, ctx).q;
+      if (i % 2 === 0) expect(due).toContain(q.g);
+      else { expect(due).not.toContain(q.g); expect(p.seen(grItem(q.g), 'hear')).toBe(0); }
+    }
   });
 
   it('soundhunt uses startOk, excludes sjaal and soft c, and avoids confusable pairs', () => {

@@ -19,8 +19,8 @@ const DEFAULT_CURRICULUM: Curriculum = {
     { id: 0, name: 'Start', graphemes: ['i', 'k', 'm', 's'] },
     { id: 1, name: 'Groep 1', graphemes: ['p', 'aa', 'r', 'e', 'v'] },
   ],
-  openShare: 0.8,
-  openBox: 3,
+  openShare: 0.75,
+  openBox: 2,
   sight: ['de', 'het', 'een', 'en', 'is', 'ik', 'in', 'op', 'van', 'zij', 'hij', 'wij', 'je'],
   lookAlike: [['b', 'd'], ['p', 'q'], ['m', 'n']],
 };

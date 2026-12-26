@@ -6,6 +6,7 @@ import './ui/ui.css';
 import './world/world.css';
 import { installUnlock } from './audio';
 import { env } from './core/env';
+import { refreshOpening } from './core/curriculum';
 import { installFlushHooks, store } from './core/store';
 import { seedShared } from './core/rng';
 import { installBack } from './native/bridge';
@@ -26,6 +27,7 @@ async function boot(): Promise<void> {
   window.addEventListener('orientationchange', () => setTimeout(fit, 100));
   if (env.seed !== undefined) seedShared(env.seed);
   await store.init();
+  refreshOpening();
   if (env.fast) store.debounceMs = 30;
   (window as unknown as { __games: unknown }).__games = allGames().map((g) => ({ id: g.id, island: g.island, levels: g.levels, title: g.title }));
   installFlushHooks();
